@@ -8,12 +8,12 @@
       slug: 'the-gioi.html',
       cat: 'the-gioi',
       catLabel: 'Thế Giới & SimBot',
-      tag: 'Cổng 3 Thế Giới',
+      tag: 'Tam Giới Mới',
       title: 'Chọn Thế Giới Phù Hợp: Phàm Giới · Linh Giới · Tiên Giới',
-      desc: 'Phàm Giới chơi đồ Xanh–Tím giới hạn cấp 120; Linh Giới chinh phục trang bị Hoàng Kim; Tiên Giới mở thế giới mới với bộ animation đặc thù & hệ sinh thái SimBot riêng biệt.',
-      img: './assets/world_tien_gioi.webp',
+      desc: 'Phàm Giới nhẹ nhàng chơi đồ Tím & thú cưỡi Tím; Linh Giới cân bằng săn Hoàng Kim, Bạch Kim & Ngũ Hành Ám; Tiên Giới mở trọn Bộ 7 Vũ Khí Thần Long, 8 Tuyệt Kỹ Tiên Nhân, Cổ Địa Hoa Sơn & Hư Vô Chi Địa.',
+      img: './assets/tamgioi_tien_gioi.webp',
       featured: true,
-      date: 'Cốt lõi'
+      date: 'Tam Giới'
     },
     {
       slug: 'cay-vang.html',
@@ -225,39 +225,39 @@
     const WORLDS = {
       pham: {
         emblem: '凡',
-        badge: 'CẢNH GIỚI NHẬP MÔN · CỔ ĐIỂN NGUYÊN BẢN',
+        badge: 'CẢNH GIỚI NHẬP MÔN · NHẸ NHÀNG ĐỒ TÍM CỔ ĐIỂN',
         title: 'Phàm Giới',
-        desc: 'Không gian Võ Lâm thuần khiết dành cho người chơi yêu nhịp độ cổ điển: chinh phục hành trình Lv.1 đến giới hạn cấp 120 hoàn toàn miễn phí với hệ thống trang bị Xanh – Tím kích hoạt Ngũ Hành, cường hóa vừa tay và kho Tu Vi Tích Trữ.',
-        stats: ['Trang bị chủ lực: Xanh & Tím', 'Giới hạn cấp: Lv.120', 'Quái: 20% HP · 50% Công', 'SimBot: Tân thủ & Chợ thôn (50%)'],
+        desc: 'Không gian Võ Lâm thuần khiết, nhẹ nhàng dành cho người thích chơi đồ Tím, thú cưỡi Tím & mặt nạ chuẩn cổ điển. Mở toàn bộ bản đồ dưới cấp 130 cùng các phó bản quen thuộc (Bán Nguyệt, Sa Mạc, Linh Chu, Tống Kim, Thông Thiên Tháp); đồ vượt bậc được tự cất nguyên vẹn về Túi hoặc Hộp Thư, không bao giờ mất.',
+        stats: ['Trang bị: Đồ Tím · Thú cưỡi Tím · Mặt nạ', 'Quái: 15% Máu · 30% Công', 'Boss: 8% Máu · 25% Công', 'Nhân vật ảo: 35% Máu · 35% Lực'],
         href: '#chi-tiet-pham',
         btnText: 'Xem Chi Tiết Phàm Giới'
       },
       linh: {
         emblem: '靈',
-        badge: 'CẢNH GIỚI THẦN BINH · TRANG BỊ HOÀNG KIM',
+        badge: 'CẢNH GIỚI THẦN BINH · HOÀNG KIM & BẠCH KIM',
         title: 'Linh Giới',
-        desc: 'Thế giới dành riêng cho đại hiệp đam mê săn lùng và hoàn thiện bộ trang bị Hoàng Kim, Định Quốc, An Bang và Bạch Kim. Mở khóa trọn vẹn tinh hoa Thợ Rèn Thần Bí: đục 4 lỗ, mạ lỗ Ngũ Sắc, khảm/tách ngọc bảo toàn 100%, săn Boss Mốc Dã Tẩu và chiến trường Tống Kim 25v25.',
-        stats: ['Trang bị chủ lực: Hoàng Kim · Bạch Kim', 'Full Thợ Rèn & Thợ Rèn Thần Bí', 'Quái: 50% HP · 75% Công', 'SimBot: Tổ đội Phó Bản & Nemesis (75%)'],
+        desc: 'Thế giới cân bằng dành cho đại hiệp thích săn lùng và hoàn thiện trang bị Hoàng Kim, Bạch Kim, Ngũ Hành Ám, thú cưỡi Rồng, Hào Quang, Ấn và Trang Sức. Mở rộng sang các bản đồ cấp 130+, Lạc Diệp Cổ Lâm và Khu VIP.',
+        stats: ['Trang bị: Hoàng Kim · Bạch Kim · Ám · Rồng', 'Quái: 50% Máu · 70% Công', 'Boss: 45% Máu · 65% Công', 'Nhân vật ảo: 70% Máu · 70% Lực'],
         href: '#chi-tiet-linh',
         btnText: 'Xem Chi Tiết Linh Giới'
       },
       tien: {
         emblem: '仙',
-        badge: 'THẾ GIỚI HOÀN TOÀN MỚI · BỘ ANIMATION ĐẶC THÙ',
+        badge: 'CẢNH GIỚI ĐỈNH CAO · 7 THẦN LONG & 8 TUYỆT KỸ',
         title: 'Tiên Giới',
-        desc: 'Bước vào cảnh giới hoàn toàn mới vượt khỏi khuôn mẫu võ lâm truyền thống: sở hữu bộ chuyển động & animation chiến đấu đặc thù (Kiếm Sĩ BnS, Thú Cưỡi Bay 3D Bạch Long, Hào Quang Thiên Cơ, Rig 55 xương & Tuyệt Kỹ Thiên Ngoại Nhất Chưởng), chinh phục Cổ Địa Hoa Sơn và Chuyển Sinh Lv.200.',
-        stats: ['Bộ Animation & Chiêu Thức Đặc Thù', 'Cổ Địa Hoa Sơn 51 · Kiếm Thần Long', 'Quái & Boss: 100% Nguyên Bản', 'SimBot V4 Cao Thủ 10 Phái (100%)'],
+        desc: 'Bước vào thế giới đỉnh cao 100% sức mạnh: mở trọn Bộ 7 Vũ Khí Thần Long phẩm [Thần], phát huy 100% uy lực 8 Tuyệt Kỹ Tiên Nhân, khám phá Cổ Địa Hoa Sơn (đã bỏ điều kiện cấp 200) và vùng đất mới Hư Vô Chi Địa.',
+        stats: ['Bộ 7 Vũ Khí Thần Long · 8 Tuyệt Kỹ 100%', 'Cổ Địa Hoa Sơn & Hư Vô Chi Địa', 'Quái & Boss: 100% Máu · 100% Công', 'Nhân vật ảo: 100% Sức Mạnh'],
         href: '#chi-tiet-tien',
         btnText: 'Xem Chi Tiết Tiên Giới'
       },
       simbot: {
         emblem: '俠',
-        badge: 'CỘNG ĐỒNG AI ĐẶC THÙ TỪNG CẢNH GIỚI',
-        title: 'SimBot Từng Thế Giới',
-        desc: 'Mỗi thế giới vận hành một hệ sinh thái SimBot riêng biệt từ ngoại hình, trang bị, cách bày bán mặc cả cho tới trí tuệ chiến đấu: từ bạn đồng hành tân thủ ở Phàm Giới, đội kéo phó bản nhân ×4 rơi đồ ở Linh Giới cho tới Cao Thủ V4 đánh hội đồng & đại chiến Tống Kim ở Tiên Giới.',
-        stats: ['Phàm Giới: 50% chỉ số · Sạp Xanh–Tím', 'Linh Giới: 75% chỉ số · Kéo Phó Bản ×4', 'Tiên Giới: 100% V4 · 10 Phái 23 Nhánh', 'Tương tác: Bạn Tâm Giao & Nemesis'],
+        badge: 'NHÂN VẬT ẢO ĐẶC THÙ TỪNG CẢNH GIỚI',
+        title: 'Nhân Vật Ảo Từng Thế Giới',
+        desc: 'Mỗi thế giới vận hành một hệ thống nhân vật ảo riêng biệt từ ngoại hình, trang bị, cách bày sạp cho tới sức mạnh chiến đấu: 35% ở Phàm Giới, 70% ở Linh Giới và 100% cao thủ 10 phái ở Tiên Giới — nhớ cẩn thận Huyết Sát Truy Hồn Sứ nếu bạn hạ hơn 20 nhân vật ảo liên tiếp!',
+        stats: ['Phàm Giới: 35% sức mạnh · Dễ làm quen', 'Linh Giới: 70% sức mạnh · Kéo Phó Bản ×4', 'Tiên Giới: 100% cao thủ · Đủ 10 môn phái', 'Huyết Sát Truy Hồn Sứ: Thưởng 10 Vạn Vàng'],
         href: '#simbot-cac-the-gioi',
-        btnText: 'Xem Hệ Thống SimBot'
+        btnText: 'Xem Hệ Thống Nhân Vật Ảo'
       }
     };
 
