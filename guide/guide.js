@@ -71,11 +71,11 @@
       slug: 'cuong-hoa.html',
       cat: 'trang-bi',
       catLabel: 'Trang Bị & Rèn',
-      tag: 'Thợ Rèn',
-      title: 'Tóm Tắt Cường Hóa Trang Bị, 5 Loại Bùa Chống Tụt Cấp & Kế Thừa Cường Hóa',
-      desc: 'Mốc tụt cấp từ +4 đến +15, cách chọn Thiên Duyên Thạch, Cát Tinh Thạch hay Phù Bảo Hộ và cách chuyển cấp cường hóa sang đồ mới bằng Truyền Thừa Thạch.',
+      tag: '28 Nguyên Liệu',
+      title: 'Cường Hóa & Cách Tìm Toàn Bộ 28 Nguyên Liệu (Danh Sách Ảnh Bấm Nhảy)',
+      desc: 'Danh sách đầy đủ 28 nguyên liệu cường hóa, bùa chống tụt, truyền thừa, hồn tinh tiềm năng, đá tẩy luyện & nâng Ấn/Trang Sức bằng ảnh thật trong game — bấm vào ảnh nhảy thẳng tới cách tìm & chỗ mua.',
       img: './assets/guide_thoren_live.webp',
-      date: 'Tóm tắt'
+      date: 'Có ảnh thật'
     },
     {
       slug: 'tay-luyen.html',
@@ -362,7 +362,26 @@
     renderWx('kim');
   }
 
-  /* 8. Accessible Lightbox for All Clickable Figures */
+  /* 8. Clickable Material Group Filter (cuong-hoa.html) */
+  const matFilterBtns = Array.from(document.querySelectorAll('[data-mat-filter]'));
+  const matTiles = Array.from(document.querySelectorAll('[data-mat-group]'));
+  if (matFilterBtns.length && matTiles.length) {
+    matFilterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const g = btn.getAttribute('data-mat-filter') || 'all';
+        matFilterBtns.forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        matTiles.forEach((tile) => {
+          tile.hidden = g !== 'all' && tile.getAttribute('data-mat-group') !== g;
+        });
+      });
+    });
+  }
+
+  /* 9. Accessible Lightbox for All Clickable Figures */
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
   const lbCap = document.getElementById('lightbox-cap');

@@ -458,6 +458,97 @@ kbd {
 .wx-summary > div { background: var(--paper-bg); border: 1px solid #e5ddce; border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
 .wx-k { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); }
 
+/* Clickable Visual Enhancement Material Catalog & Jump-Target Detail Cards (cuong-hoa.html) */
+.mat-shelf-wrap {
+  margin: 20px 0 26px; padding: 20px 20px 22px; border-radius: 12px;
+  scroll-margin-top: 84px;
+  background: linear-gradient(165deg, #161b26 0%, #10141d 100%);
+  border: 1px solid rgba(212, 175, 90, 0.42); color: var(--ink-light);
+  box-shadow: 0 14px 34px rgba(10, 14, 22, 0.22);
+}
+.mat-shelf-head h3 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.18rem; color: var(--gold-bright); }
+.mat-shelf-head p { margin: 0 0 14px; font-size: 0.87rem; color: var(--ink-light-sub); }
+.mat-shelf-head strong { color: #ffffff; }
+.mat-filter-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
+.mat-filter-btn {
+  padding: 6px 12px; border-radius: 999px; font-size: 0.79rem; font-weight: 600;
+  background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(212, 175, 90, 0.28);
+  color: var(--ink-light-sub); transition: all 0.16s ease;
+}
+.mat-filter-btn:hover { color: #ffffff; border-color: var(--gold-bright); }
+.mat-filter-btn.active { background: linear-gradient(135deg, #edd082, #c79a38); color: #191308; border-color: #fff0c2; }
+.mat-shelf-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+}
+.mat-tile {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
+  padding: 11px 8px 10px; border-radius: 9px;
+  background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(212, 175, 90, 0.22);
+  transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+.mat-tile:hover {
+  transform: translateY(-2px); border-color: var(--gold-bright);
+  background: rgba(212, 175, 90, 0.14);
+}
+.mat-icon-slot {
+  width: 60px; height: 60px; border-radius: 9px; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 35%, #232b3c, #0d1118);
+  border: 1px solid rgba(242, 213, 134, 0.45); flex-shrink: 0;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.55);
+}
+.mat-icon-slot img { width: 52px; height: 52px; object-fit: contain; }
+.mat-tile-name { font-size: 0.8rem; font-weight: 700; color: #f8f2e4; line-height: 1.28; }
+.mat-tile-sub { font-size: 0.71rem; color: #b7c2d0; line-height: 1.28; }
+
+.mat-detail-card {
+  margin: 14px 0 18px; padding: 18px 20px; border-radius: 10px;
+  background: #ffffff; border: 1px solid #dfd6c4; border-left: 4px solid var(--gold-main);
+  scroll-margin-top: 84px; transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.mat-detail-card:target {
+  border-color: var(--gold-deep); border-left-color: var(--cinnabar);
+  box-shadow: 0 0 0 4px rgba(212, 175, 90, 0.34), 0 12px 28px rgba(140, 101, 28, 0.18);
+  background: #fffdf7;
+}
+.mat-detail-top {
+  display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px;
+}
+.mat-detail-icon {
+  width: 72px; height: 72px; border-radius: 10px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 35%, #242d3f, #10141c);
+  border: 1.5px solid rgba(212, 175, 90, 0.65); box-shadow: 0 6px 16px rgba(10, 14, 22, 0.2);
+}
+.mat-detail-icon img { width: 62px; height: 62px; object-fit: contain; }
+.mat-detail-title { flex: 1; min-width: 0; }
+.mat-detail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+.mat-detail-row h3 { margin: 0; font-size: 1.08rem; color: #221b11; }
+.mat-detail-row .card-badge { margin: 0; }
+.mat-detail-use { margin: 0 !important; font-size: 0.9rem; color: var(--ink-body); line-height: 1.52; }
+.mat-extra-strip { display: flex; gap: 6px; margin-top: 8px; }
+.mat-extra-strip img {
+  width: 38px; height: 38px; padding: 3px; border-radius: 6px;
+  background: #141923; border: 1px solid rgba(212, 175, 90, 0.45);
+}
+.mat-back-top {
+  flex-shrink: 0; font-size: 0.77rem; font-weight: 600; color: var(--gold-deep);
+  background: var(--paper-sub); border: 1px solid #d9ceba; border-radius: 999px;
+  padding: 5px 10px; white-space: nowrap; transition: background 0.15s, color 0.15s;
+}
+.mat-back-top:hover { background: var(--gold-main); color: #1a1409; border-color: var(--gold-main); }
+.mat-detail-cols { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 12px; }
+.mat-col-box { padding: 12px 14px; border-radius: 8px; font-size: 0.87rem; }
+.mat-col-box.is-farm { background: #f2f9f6; border: 1px solid #c3e2d8; }
+.mat-col-box.is-shop { background: #fbf6eb; border: 1px solid #e5d4b0; }
+.mat-col-box h4 {
+  margin: 0 0 7px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.mat-col-box.is-farm h4 { color: var(--jade); }
+.mat-col-box.is-shop h4 { color: var(--gold-deep); }
+.mat-col-box ul { margin: 0; padding-left: 17px; }
+.mat-col-box li { margin-bottom: 5px; line-height: 1.5; }
+.mat-col-box li:last-child { margin-bottom: 0; }
+
 .chapter-pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 32px; padding-top: 22px; border-top: 1px solid #e2dacb; }
 .pager-card { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px; border-radius: 9px; background: var(--paper-sub); border: 1px solid #ddd4c2; transition: border-color 0.16s; }
 .pager-card:hover { border-color: var(--gold-deep); }
@@ -506,7 +597,11 @@ kbd {
   .wrap { padding: 0 14px; }
   .feed-card { grid-template-columns: 1fr; gap: 14px; }
   .paper-sheet { padding: 22px 18px 28px; }
-  .recipe-grid, .card-grid-2, .card-grid-3, .wx-summary, .chapter-pager { grid-template-columns: 1fr; }
+  .recipe-grid, .card-grid-2, .card-grid-3, .wx-summary, .chapter-pager, .mat-detail-cols { grid-template-columns: 1fr; }
+  .mat-shelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mat-shelf-wrap { padding: 15px 12px 16px; }
+  .mat-detail-top { flex-wrap: wrap; }
+  .mat-back-top { margin-left: auto; }
   .pager-card.is-next { text-align: left; }
   .feed-search { min-width: 0; width: 100%; flex: 1 1 100%; }
   .brand span:last-child { font-size: 0.92rem; }
