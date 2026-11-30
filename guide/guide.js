@@ -98,6 +98,16 @@
       date: 'Có ảnh thật'
     },
     {
+      slug: 'vat-pham-tieu-hao.html',
+      cat: 'trang-bi',
+      catLabel: 'Trang Bị & Rèn',
+      tag: '28 Tiêu Hao',
+      title: 'Tiên Thảo Lộ & Toàn Bộ Vật Phẩm Tiêu Hao Kiếm Ở Đâu? (Ảnh Thật Bấm Nhảy)',
+      desc: 'Giải đáp Tiên Thảo Lộ bản 1.0.13, 4 cách nhân đôi/nhân ba EXP, chỗ mua rẻ nhất 5 cấp thuốc máu/nội/dài hạn 15 phút, 16 hoàn buff, Phong Hành Tiêu Dao Tán, Thiết La Hán, Bát Nhã, Tẩy Tủy Kinh, Thần Hành Phù Vô Hạn, Vé Bí Cảnh & Tàng Bảo Đồ.',
+      img: './assets/guide_hud_controls_real.webp',
+      date: 'Có ảnh thật'
+    },
+    {
       slug: 'tong-kim.html',
       cat: 'phoban-pk',
       catLabel: 'Phó Bản & PK',
