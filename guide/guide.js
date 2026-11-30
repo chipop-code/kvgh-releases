@@ -91,11 +91,11 @@
       slug: 'kham-tach-da.html',
       cat: 'trang-bi',
       catLabel: 'Trang Bị & Rèn',
-      tag: 'Kho Đồ & Ngọc',
-      title: 'Kho Đồ (F1), Rương Từ Xa, Tự Phân Giải & Mẹo Tách Đá Bảo Toàn 100%',
-      desc: 'Mẹo quản lý túi đồ, cất Xu an toàn, bật tự phân giải khi treo máy, đục lỗ – nâng lỗ Cực Phẩm nhân đôi cộng hưởng và cách gỡ ngọc không mất một viên nào.',
+      tag: '32 Nguyên Liệu',
+      title: 'Khảm Đá, 9 Loại Lỗ, Bảo Thạch & 14 Chất Tách Thuộc Tính (Bấm Ảnh Xem Cách Tìm)',
+      desc: 'Hướng dẫn đầy đủ các loại đá đục lỗ, đổi màu lỗ, Lỗ Cực Phẩm nhân đôi cộng hưởng, ngọc 3 hệ cấp 1–7, Kết Tinh bậc 5–14, 14 Chất Tách thuộc tính từ 1–14 & mẹo tách ngọc bảo toàn 100% kèm ảnh thật bấm nhảy.',
       img: './assets/guide_forge_items_real.webp',
-      date: 'Tóm tắt'
+      date: 'Có ảnh thật'
     },
     {
       slug: 'tong-kim.html',

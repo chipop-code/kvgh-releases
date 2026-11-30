@@ -551,11 +551,16 @@ kbd {
 .mat-col-box { padding: 12px 14px; border-radius: 8px; font-size: 0.87rem; }
 .mat-col-box.is-farm { background: #f2f9f6; border: 1px solid #c3e2d8; }
 .mat-col-box.is-shop { background: #fbf6eb; border: 1px solid #e5d4b0; }
+.mat-col-box.is-soon { background: #fdf3f2; border: 1px solid #ecc6c1; }
 .mat-col-box h4 {
   margin: 0 0 7px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em;
 }
 .mat-col-box.is-farm h4 { color: var(--jade); }
 .mat-col-box.is-shop h4 { color: var(--gold-deep); }
+.mat-col-box.is-soon h4 { color: var(--cinnabar); }
+.mat-tile.is-soon { border-color: rgba(210, 92, 74, 0.45); background: rgba(180, 62, 46, 0.12); }
+.mat-tile.is-soon .mat-tile-sub { color: #f1b7ae; }
+.mat-extra-strip { flex-wrap: wrap; }
 .mat-col-box ul { margin: 0; padding-left: 17px; }
 .mat-col-box li { margin-bottom: 5px; line-height: 1.5; }
 .mat-col-box li:last-child { margin-bottom: 0; }
