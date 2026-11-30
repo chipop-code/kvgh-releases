@@ -2,6 +2,37 @@
 (function () {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* 0. Unified Topbar Mobile Toggle & Dropdown Controller (synced with /guide/) */
+  const menuBtn = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('is-open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+  document.querySelectorAll('.nav-drop-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const parent = btn.closest('.nav-item');
+      document.querySelectorAll('.nav-item.open').forEach((el) => {
+        if (el !== parent) el.classList.remove('open');
+      });
+      parent?.classList.toggle('open');
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-item')) {
+      document.querySelectorAll('.nav-item.open').forEach((el) => el.classList.remove('open'));
+    }
+  });
+
   /* 1. Subtle Golden Lantern Ember Canvas (Hero only, pauses when offscreen) */
   const canvas = document.getElementById('hero-embers');
   if (canvas && !reducedMotion) {

@@ -102,20 +102,31 @@ kbd {
   background: var(--gold-bright); border-radius: 0 0 3px 3px;
 }
 .nav-dropdown {
-  display: none; position: absolute; top: 64px; left: 0; min-width: 248px;
-  background: #141923; border: 1px solid rgba(212, 175, 90, 0.34);
-  border-radius: 0 0 10px 10px; padding: 8px; box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+  display: none; position: absolute; top: 64px; left: 50%; transform: translateX(-50%); width: 560px;
+  background: #141923; border: 1px solid rgba(212, 175, 90, 0.36);
+  border-radius: 0 0 12px 12px; padding: 14px; box-shadow: 0 22px 48px rgba(0, 0, 0, 0.62);
 }
 .nav-item:hover .nav-dropdown, .nav-item:focus-within .nav-dropdown, .nav-item.open .nav-dropdown {
-  display: flex; flex-direction: column; gap: 2px;
+  display: block;
+}
+.nav-drop-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.nav-drop-col { display: flex; flex-direction: column; gap: 2px; }
+.nav-drop-head {
+  font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--gold-bright); padding: 4px 10px 6px;
+  border-bottom: 1px solid rgba(212, 175, 90, 0.2); margin-bottom: 4px;
 }
 .nav-dropdown a {
-  padding: 9px 12px; border-radius: 7px; font-size: 0.87rem; color: var(--ink-light-sub);
+  padding: 8px 10px; border-radius: 7px; font-size: 0.85rem; color: #d0c8ba; line-height: 1.35;
   transition: background 0.14s, color 0.14s;
 }
 .nav-dropdown a:hover, .nav-dropdown a.active {
   background: rgba(212, 175, 90, 0.16); color: var(--gold-bright); font-weight: 600;
 }
+.nav-drop-foot {
+  margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(212, 175, 90, 0.18); text-align: center;
+}
+.nav-drop-foot a { display: block; color: var(--gold-bright); font-weight: 600; background: rgba(212, 175, 90, 0.09); }
 .topbar-right { display: flex; align-items: center; height: 100%; gap: 10px; }
 .nav-cta-gold {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
@@ -588,7 +599,8 @@ kbd {
   .nav-item { height: auto; flex-direction: column; align-items: stretch; }
   .nav-link, .nav-drop-btn { height: auto; padding: 10px 10px; justify-content: space-between; }
   .nav-link.active::after, .nav-drop-btn.active::after { display: none; }
-  .nav-dropdown { position: static; display: flex; flex-direction: column; box-shadow: none; border: none; background: rgba(255, 255, 255, 0.04); padding: 4px 8px; margin-bottom: 6px; border-radius: 8px; }
+  .nav-dropdown { position: static; transform: none; width: auto; display: block; box-shadow: none; border: none; background: rgba(255, 255, 255, 0.04); padding: 8px 10px; margin-bottom: 6px; border-radius: 8px; }
+  .nav-drop-cols { grid-template-columns: 1fr; gap: 10px; }
   .world-rail { position: static; transform: none; order: -1; flex-direction: row; flex-wrap: wrap; justify-content: center; border-right: none; padding-right: 0; margin-top: 0; margin-bottom: 18px; gap: 8px; }
   .world-stage { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: auto; padding: 26px 16px 44px; }
   .world-title-line { width: 34px; }
