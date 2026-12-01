@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhật Ký Cập Nhật Ver. 1.0.14 — Kiếm Võng Giang Hồ</title>
+  <meta name="description" content="Thông báo cập nhật Kiếm Võng Giang Hồ Ver. 1.0.14 (01/12/2026): Đấu Trường Liên Đấu 1v1/3v3/5v5 mở mọi lúc, 4 Chiến Trường Tống Kim 50v50, Vận Tiêu Long Môn, Lịch Sự Kiện Giờ Vàng, Đồ Họa 4K Tiên Nhân &amp; Tiên Nữ và Tẩy Tủy Kinh cộng dồn tới 300 cuốn." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nhật Ký Cập Nhật Ver. 1.0.14 — Kiếm Võng Giang Hồ" />
+  <meta property="og:description" content="Liên Đấu 1v1/3v3/5v5 mở mọi lúc · 4 Chiến Trường Tống Kim 50v50 &amp; BXH phím ~ · Vận Tiêu Long Môn · Sự Kiện Giờ Vàng ×1,5 · Đồ Họa 4K Tiên Nhân &amp; Tiên Nữ · Tẩy Tủy Kinh +300." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/updates/assets/v1014_chien_truong_hub.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Patch-notes specific additions (reuses all tokens & primitives from styles.css) */
+    .pn-hero { min-height: 0; }
+    .pn-hero .hero-content { padding: 64px 0 52px; max-width: 790px; }
+    .pn-hero .hero-bg img { object-position: 62% 32%; opacity: 0.72; }
+    .pn-status-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .pn-status-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px; border-radius: 10px; font-size: 0.84rem;
+      background: rgba(17, 21, 27, 0.86); border: 1px solid var(--gold-line); color: var(--ink-secondary);
+    }
+    .pn-status-pill strong { color: var(--ink-primary); font-weight: 600; }
+    .pn-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .pn-dot-live { background: #52d6a3; box-shadow: 0 0 10px rgba(82, 214, 163, 0.7); }
+    .pn-dot-soon { background: var(--gold-bright); box-shadow: 0 0 10px rgba(236, 208, 134, 0.55); }
+    .pn-tag {
+      display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 4px;
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.04em; text-transform: uppercase; margin-right: 6px; vertical-align: 1px;
+    }
+    .pn-tag-new { background: rgba(184, 58, 45, 0.22); border: 1px solid rgba(235, 117, 104, 0.45); color: #ffb3aa; }
+    .pn-tag-up { background: rgba(212, 175, 90, 0.16); border: 1px solid rgba(236, 208, 134, 0.45); color: var(--gold-bright); }
+    .pn-tag-fix { background: var(--jade-soft); border: 1px solid rgba(140, 212, 197, 0.42); color: var(--jade-text); }
+    .pn-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+    .pn-table-wrap {
+      overflow-x: auto; border-radius: var(--radius-md);
+      border: 1px solid var(--gold-line); background: rgba(15, 20, 27, 0.88);
+    }
+    .pn-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .pn-table th, .pn-table td {
+      padding: 12px 14px; text-align: left; border-bottom: 1px solid rgba(212, 175, 90, 0.14);
+    }
+    .pn-table th {
+      font-family: var(--font-mono); font-size: 0.76rem; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--gold-bright); background: rgba(212, 175, 90, 0.08);
+    }
+    .pn-table tr:last-child td { border-bottom: none; }
+    .pn-table td strong { color: var(--ink-primary); }
+    .pn-table td { color: var(--ink-secondary); }
+    .pn-share-box {
+      padding: 26px 28px; border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(22, 27, 36, 0.95), rgba(14, 18, 25, 0.96));
+      border: 1px solid var(--gold-line-strong); box-shadow: var(--shadow-deep);
+    }
+    .pn-share-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap; margin-bottom: 14px;
+    }
+    .pn-share-pre {
+      margin: 0; padding: 18px 20px; border-radius: var(--radius-md);
+      background: rgba(9, 12, 16, 0.86); border: 1px solid rgba(212, 175, 90, 0.22);
+      color: var(--ink-primary); font-family: var(--font-body); font-size: 0.92rem;
+      line-height: 1.68; white-space: pre-wrap; word-break: break-word; max-height: 360px; overflow-y: auto;
+    }
+    .pn-history { display: grid; gap: 12px; }
+    .pn-release {
+      border-radius: var(--radius-md); border: 1px solid var(--gold-line);
+      background: rgba(17, 21, 27, 0.88); overflow: hidden;
+    }
+    .pn-release summary {
+      list-style: none; cursor: pointer; padding: 16px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .pn-release summary::-webkit-details-marker { display: none; }
+    .pn-release summary:hover { background: rgba(212, 175, 90, 0.06); }
+    .pn-rel-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pn-rel-title strong { font-family: var(--font-display); font-size: 1.12rem; color: var(--ink-primary); }
+    .pn-rel-body {
+      padding: 0 20px 18px; border-top: 1px solid rgba(212, 175, 90, 0.14);
+      color: var(--ink-secondary); font-size: 0.92rem;
+    }
+    .pn-rel-body ul { margin: 12px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+    .pn-rel-body strong { color: var(--ink-primary); }
+    .pn-mini-badge {
+      font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 8px;
+      border-radius: 4px; background: rgba(212, 175, 90, 0.12);
+      border: 1px solid var(--gold-line); color: var(--gold-bright);
+    }
+    .pn-copy-ok { background: linear-gradient(135deg, #3f8a7c, #275c53) !important; color: #f4fffc !important; border-color: rgba(140, 212, 197, 0.7) !important; }
+    @media (max-width: 900px) { .pn-grid-2 { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) {
+      .pn-hero .hero-content { padding: 44px 0 38px; }
+      .pn-share-box { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hf-grain-overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="./index.html">Trang Chủ</a></div>
+        <div class="nav-item"><a class="nav-link active" href="./patch-notes.html">Cập Nhật</a></div>
+        <div class="nav-item"><a class="nav-link" href="../guide/the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown">
+            <div class="nav-drop-cols">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị &amp; Rèn</div>
+                <a href="../guide/cuong-hoa.html">Cường Hóa &amp; 28 Nguyên Liệu</a>
+                <a href="../guide/tho-ren.html">Hướng Dẫn Thợ Rèn (7 Tính Năng)</a>
+                <a href="../guide/tho-ren-huyen-bi.html">Hướng Dẫn Thợ Rèn Huyền Bí</a>
+                <a href="../guide/tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="../guide/kham-tach-da.html">Khảm Đá, Đục Lỗ &amp; Tách 1–14</a>
+                <a href="../guide/vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Vật Phẩm Tiêu Hao</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Hoạt Động &amp; Cày Cuốc</div>
+                <a href="../guide/da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="../guide/cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="../guide/hoa-son.html">Nhiệm Vụ Cổ Địa Hoa Sơn</a>
+                <a href="../guide/tong-kim.html">Chiến Trường Tống Kim 25v25</a>
+                <a href="../guide/pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+                <a href="../guide/simbot-pk.html">Nhân Vật Ảo, PK &amp; Ngũ Hành</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="../guide/index.html">Xem Danh Mục Cẩm Nang &amp; Tìm Kiếm Nhanh →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="./index.html#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero pn-hero" aria-label="Thông báo Đại Cập Nhật Ver. 1.0.14">
+      <div class="hero-bg">
+        <img src="./assets/hero_v1011.webp" alt="Cảnh kiếm hiệp cổ phong hoàng hôn sương khói — Kiếm Võng Giang Hồ Ver. 1.0.14" width="1376" height="768" fetchpriority="high" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="seal-tag">Nhật Ký Cập Nhật Mới Nhất</span>
+            <span class="meta-tag">VER. 1.0.14 · 01/12/2026</span>
+          </div>
+          <h1>
+            <span class="shimmer-gold-text">Đại Cập Nhật Chiến Trường &amp; Liên Đấu</span>
+            <span class="hero-sub">4 Chiến Trường 50v50 · Đấu Trường Liên Đấu · Vận Tiêu · Đồ Họa 4K</span>
+          </h1>
+          <p class="hero-lead">
+            Mở rộng trọn vẹn chiến trường giang hồ với <strong>Đấu Trường Liên Đấu 1v1 · 3v3 · 5v5</strong> mở cửa mọi lúc, <strong>4 chiến trường Tống Kim 50 đấu 50</strong> có Bảng Xếp Hạng trực tiếp, <strong>Vận Tiêu Long Môn</strong>, <strong>Lịch Sự Kiện Giờ Vàng</strong>, <strong>đồ họa HD 4K Tiên Nhân &amp; Tiên Nữ</strong> và <strong>Tẩy Tủy Kinh cộng dồn tới 300 cuốn</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#highlights">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              Xem Chi Tiết Bản 1.0.14
+            </a>
+            <a class="btn btn-jade" href="#zalo-share">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Lấy Tin Dán Zalo / FB
+            </a>
+            <a class="btn btn-ghost" href="./index.html#download">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Tải Game &amp; Cập Nhật
+            </a>
+          </div>
+
+          <div class="pn-status-strip" aria-label="Trạng thái phát hành các nền tảng">
+            <span class="pn-status-pill"><span class="pn-dot pn-dot-live" aria-hidden="true"></span><span><strong>PC Windows:</strong> Đã phát hành (mở game tự cập nhật, giữ 100% nhân vật)</span></span>
+            <span class="pn-status-pill"><span class="pn-dot pn-dot-soon" aria-hidden="true"></span><span><strong>Android:</strong> Sắp lên sóng nối tiếp ngay sau PC</span></span>
+          </div>
+
+          <div class="hero-metrics" aria-label="Tóm tắt 4 điểm nổi bật nhất">
+            <div class="metric"><span class="metric-val">Liên Đấu 24/7</span><span class="metric-lbl">1v1 · 3v3 · 5v5 · Top 50</span></div>
+            <div class="metric"><span class="metric-val">4 Chiến Trường</span><span class="metric-lbl">50 đấu 50 · Xem BXH</span></div>
+            <div class="metric"><span class="metric-val">Vận Tiêu ×1,5</span><span class="metric-lbl">3 chuyến/ngày · Giờ Vàng</span></div>
+            <div class="metric"><span class="metric-val">HD 4K · +300</span><span class="metric-lbl">Tiên Nhân/Tiên Nữ · Tẩy Tủy</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phiên bản Ver. 1.0.14 · Ảnh chụp trực tiếp trong game</span>
+            <h2 class="sec-title">Có Gì Mới Trong Bản Cập Nhật Hôm Nay?</h2>
+            <p class="sec-desc">Bấm thanh lọc bên dưới để xem nhanh đúng mục bạn quan tâm, chuyển từng thẻ ảnh dưới khung hình hoặc bấm vào ảnh để phóng to rõ nét.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="toolbar" aria-label="Lọc nhóm nội dung cập nhật">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Tất cả (4 mục)</button>
+          <button class="filter-btn" type="button" data-filter="liendau" aria-pressed="false">Đấu Trường Liên Đấu</button>
+          <button class="filter-btn" type="button" data-filter="tongkim" aria-pressed="false">4 Chiến Trường Tống Kim</button>
+          <button class="filter-btn" type="button" data-filter="vantieu" aria-pressed="false">Vận Tiêu &amp; Giờ Vàng</button>
+          <button class="filter-btn" type="button" data-filter="nangcap" aria-pressed="false">Đồ Họa 4K &amp; Sức Mạnh</button>
+        </div>
+
+        <div class="chapters">
+          <article class="chapter hf-lit-card" data-reveal data-cat="liendau">
+            <div class="chap-media-col">
+              <div class="chap-media">
+                <button type="button" data-lightbox-src="./assets/v1014_chien_truong_hub.webp" data-lightbox-cap="Bảng Chiến Trường Giang Hồ mới — mở thẳng Hội Trường Liên Đấu và 4 chiến trường Tống Kim 50 đấu 50 chỉ bằng 1 bấm">
+                  <img src="./assets/v1014_chien_truong_hub.webp" alt="Bảng Chiến Trường Giang Hồ với Liên Đấu và 4 chiến trường Tống Kim" width="1280" height="720" loading="lazy" />
+                  <span class="zoom-hint">Phóng to</span>
+                </button>
+              </div>
+              <div class="chap-cap-bar">
+                <span class="chap-cap-text">Bảng Chiến Trường Giang Hồ — vào nhanh Liên Đấu và 4 chiến trường Tống Kim</span>
+                <span class="chap-cap-badge">Ảnh trong game</span>
+              </div>
+              <div class="shot-tabs" role="group" aria-label="Chọn ảnh mục Liên Đấu">
+                <button class="shot-tab active" type="button" aria-pressed="true" data-shot-src="./assets/v1014_chien_truong_hub.webp" data-shot-badge="Ảnh trong game" data-shot-cap="Bảng Chiến Trường Giang Hồ — vào nhanh Liên Đấu và 4 chiến trường Tống Kim" data-shot-alt="Bảng Chiến Trường Giang Hồ mới">Bảng Chiến Trường</button>
+                <button class="shot-tab" type="button" aria-pressed="false" data-shot-src="./assets/v1014_lien_dau_npc.webp" data-shot-badge="Báo danh 24/7" data-shot-cap="Hội Trường Liên Đấu — gặp Đông Cung Cẩm Y Vệ chọn đấu 1v1, 3v3 hoặc 5v5 bất cứ lúc nào" data-shot-alt="Báo danh Liên Đấu tại Đông Cung Cẩm Y Vệ">Đông Cung Cẩm Y Vệ</button>
+                <button class="shot-tab" type="button" aria-pressed="false" data-shot-src="./assets/v1014_lien_dau_combat.webp" data-shot-badge="Thực chiến 1v1" data-shot-cap="Giao tranh thực chiến trên võ đài Hội Trường Liên Đấu cùng cao thủ võ lâm" data-shot-alt="Giao tranh 1v1 trên võ đài Liên Đấu">Thực Chiến Võ Đài</button>
+              </div>
+            </div>
+            <div class="chap-body">
+              <span class="chap-num">Mục I · Võ Đài Mới</span>
+              <h3>Đấu Trường Liên Đấu 1v1 · 3v3 · 5v5 — Mở Cửa Mọi Lúc</h3>
+              <p class="chap-lead">Không cần chờ đến giờ mới được so tài — bấm ngay biểu tượng <strong>Chiến Trường</strong> trên thanh công cụ để vào <strong>Hội Trường Liên Đấu</strong> tranh tài cùng 60 danh hiệp võ lâm.</p>
+              <ul class="feat-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">Mới</span><strong>Mở cửa 24/7 cho mọi người chơi:</strong> Bấm nút <strong>Chiến Trường</strong> → <em>Đến khu báo danh</em> gặp <strong>Đông Cung Cẩm Y Vệ</strong> để chọn đấu <strong>1v1 · 3v3 · 5v5</strong> trên 4 võ đài tròn mới.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-up">Thực lực thật</span><strong>Giữ nguyên sức mạnh — Đối thủ tự cân kèo:</strong> Bạn mang trọn chỉ số, trang bị, võ công và vật phẩm thật vào đài; các đấu sĩ đối thủ tự cân ngang thực lực của bạn (<strong>150% sinh lực</strong>, kháng ngũ hành cao, đánh quyết liệt tới cùng).</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">Xếp hạng</span><strong>Liên Đấu Bảng Top 50 &amp; Lịch sử 20 trận:</strong> Khởi đầu <strong>1.000 điểm</strong>, mỗi trận tối đa <strong>3 phút</strong> (hết giờ phe còn nhiều máu hơn thắng), thắng <strong>+25 điểm</strong>, thua <strong>-20 điểm</strong>; lưu đầy đủ tỉ lệ thắng, chuỗi thắng và 20 trận gần nhất.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="chapter rev hf-lit-card" data-reveal data-cat="tongkim">
+            <div class="chap-media-col">
+              <div class="chap-media">
+                <button type="button" data-lightbox-src="./assets/v1014_dai_ly_chien_truong.webp" data-lightbox-cap="Đại Lý Chiến Trường mới — 100 chiến binh Tống &amp; Kim 50 đấu 50 trong thành cổ Đại Lý">
+                  <img src="./assets/v1014_dai_ly_chien_truong.webp" alt="Đại Lý Chiến Trường 50 đấu 50 trong bản cập nhật 1.0.14" width="1280" height="720" loading="lazy" />
+                  <span class="zoom-hint">Phóng to</span>
+                </button>
+              </div>
+              <div class="chap-cap-bar">
+                <span class="chap-cap-text">Đại Lý Chiến Trường mới — đại chiến 50 đấu 50 cực mượt ngay trong thành cổ</span>
+                <span class="chap-cap-badge">Chiến trường mới</span>
+              </div>
+              <div class="shot-tabs" role="group" aria-label="Chọn ảnh mục Tống Kim">
+                <button class="shot-tab active" type="button" aria-pressed="true" data-shot-src="./assets/v1014_dai_ly_chien_truong.webp" data-shot-badge="Chiến trường mới" data-shot-cap="Đại Lý Chiến Trường mới — đại chiến 50 đấu 50 cực mượt ngay trong thành cổ" data-shot-alt="Đại Lý Chiến Trường 50v50">Đại Lý Chiến Trường</button>
+                <button class="shot-tab" type="button" aria-pressed="false" data-shot-src="./assets/v1014_tong_kim_bxh.webp" data-shot-badge="Phím ~ xem BXH" data-shot-cap="Bảng Xếp Hạng Tống Kim trực tiếp — theo dõi Top 10 quân công, quân hàm, tỉ số Tống – Kim và vị trí của bạn" data-shot-alt="Bảng Xếp Hạng Tống Kim trực tiếp phím ngã">Bảng Xếp Hạng Trực Tiếp</button>
+              </div>
+            </div>
+            <div class="chap-body">
+              <span class="chap-num">Mục II · Đại Chiến 50 Đấu 50</span>
+              <h3>4 Chiến Trường Tống Kim, 4 Thể Thức, Quân Hàm &amp; Công Huân Tuần</h3>
+              <p class="chap-lead">Từ một chiến trường quen thuộc nay mở rộng thành <strong>4 chiến trường 50 đấu 50</strong> sôi động (27 phút giao chiến, mỗi 30 phút 1 trận) với lối chơi phong phú và phần thưởng tuần giá trị.</p>
+              <ul class="feat-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">4 Bản đồ</span><strong>4 chiến trường · 4 thể thức đặc trưng:</strong> <em>Cổ Mạc (Sa Mạc)</em> xoay vòng <strong>Tiêu Diệt &amp; Đoạt Soái Kỳ</strong>; <em>Băng Nguyên (Tuyết Nguyên)</em> <strong>Bảo Vệ Nguyên Soái</strong> (phút 10 Nguyên Soái xuất trận); <em>Thanh Liên (Đèo Núi)</em> &amp; <em>Đại Lý Chiến Trường (mới)</em> chế độ <strong>Hộ Tống Lương Xa</strong> (300 máu, phá xe địch &amp; đưa xe mình tới đích).</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">BXH phím ~</span><strong>Quân hàm trên đầu &amp; Bảng Xếp Hạng trực tiếp:</strong> Lập công lên thẳng danh hiệu <em>Tống / Kim Binh → Hiệu Úy (100) → Thống Lĩnh (300) → Phó Tướng (600) → Đại Tướng (1.000) → Nguyên Soái (1.500)</em>. Bấm nút <strong>Xếp hạng</strong> hoặc phím <code>~</code> xem Top 10 cập nhật mỗi 3 giây.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-up">Thưởng tuần</span><strong>Bảng Công Huân Tuần &amp; ×2 trận đầu ngày:</strong> Trận đầu tiên mỗi ngày nhận <strong>×2 Công Huân</strong>. Đầu tuần tự gửi thư thưởng: <strong>Hạng 1</strong> (2.000 Công Huân · 500 Vạn Vàng Khóa · 10 Khí Vận), <strong>Hạng 2–3</strong> (1.200 · 300 Vạn · 5 Khí Vận), <strong>Hạng 4–10</strong> (600 · 100 Vạn · 2 Khí Vận); đánh đủ 3 trận/tuần nhận thêm <strong>200 Công Huân</strong>.</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="chapter hf-lit-card" data-reveal data-cat="vantieu">
+            <div class="chap-media-col">
+              <div class="chap-media">
+                <button type="button" data-lightbox-src="./assets/v1014_van_tieu_npc.webp" data-lightbox-cap="Tổng Tiêu Đầu Long Môn tại Vân Mộc Linh Thôn — chọn Tiêu Xa Đồng (Lv.30+), Bạc (Lv.60+) hoặc Vàng (Lv.90+)">
+                  <img src="./assets/v1014_van_tieu_npc.webp" alt="Tổng Tiêu Đầu Long Môn với 3 bậc Tiêu Xa Đồng Bạc Vàng" width="1280" height="720" loading="lazy" />
+                  <span class="zoom-hint">Phóng to</span>
+                </button>
+              </div>
+              <div class="chap-cap-bar">
+                <span class="chap-cap-text">Tổng Tiêu Đầu Long Môn tại Vân Mộc Linh Thôn — nhận 3 chuyến Vận Tiêu mỗi ngày</span>
+                <span class="chap-cap-badge">Hoạt động ngày mới</span>
+              </div>
+              <div class="shot-tabs" role="group" aria-label="Chọn ảnh mục Vận Tiêu">
+                <button class="shot-tab active" type="button" aria-pressed="true" data-shot-src="./assets/v1014_van_tieu_npc.webp" data-shot-badge="Hoạt động ngày mới" data-shot-cap="Tổng Tiêu Đầu Long Môn tại Vân Mộc Linh Thôn — nhận 3 chuyến Vận Tiêu mỗi ngày" data-shot-alt="Tổng Tiêu Đầu Long Môn">Tổng Tiêu Đầu Long Môn</button>
+                <button class="shot-tab" type="button" aria-pressed="false" data-shot-src="./assets/ingame_lich_trinh.webp" data-shot-badge="Sự kiện tự động" data-shot-cap="Theo dõi khung giờ hoạt động hằng ngày và Giờ Vàng ngay trên bảng Lịch Trình Giang Hồ" data-shot-alt="Lịch Trình Giang Hồ">Lịch Trình &amp; Giờ Vàng</button>
+              </div>
+            </div>
+            <div class="chap-body">
+              <span class="chap-num">Mục III · Vận Tiêu &amp; Sự Kiện</span>
+              <h3>Vận Tiêu Long Môn Trên Đèo Núi Mới &amp; Lịch Giờ Vàng Hằng Tuần</h3>
+              <p class="chap-lead">Thêm hoạt động hằng ngày cực đã tay cho cả đi đơn lẫn tổ đội — vừa hộ tống Tiêu Xa chống cướp tiêu, vừa hưởng loạt khung giờ vàng nhân thưởng tự động.</p>
+              <ul class="feat-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">3 Bậc xe</span><strong>Vận Tiêu Long Môn (từ Cấp 30 · 3 chuyến/ngày):</strong> Gặp <strong>Tổng Tiêu Đầu Long Môn</strong> tại Vân Mộc Linh Thôn (hoặc đi nhanh bằng Thần Hành Phù) nhận <strong>Tiêu Xa Đồng</strong> (cọc 2 Vạn Xu → +10% EXP · 5 Vạn Vàng Khóa), <strong>Tiêu Xa Bạc</strong> (Cấp 60+, cọc 10 Vạn → +20% EXP · 15 Vạn Vàng Khóa · 1 Khí Vận), <strong>Tiêu Xa Vàng</strong> (Cấp 90+, cọc 30 Vạn → +35% EXP · 40 Vạn Vàng Khóa · 2 Khí Vận).</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-up">Hộ tống tổ đội</span><strong>Vượt 3 đợt cướp tiêu &amp; chia thưởng bạn bè:</strong> Đi sát hộ tống Tiêu Xa (300 máu) qua 3 đợt cướp tiêu trên cung đường đèo núi mới; đồng đội đứng trong <strong>30m</strong> lúc về đích nhận thêm <strong>50% thưởng</strong> không tốn lượt, không tốn cọc; nếu lỡ vỡ xe vẫn hoàn lại <strong>30% tiền cọc</strong>.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">Giờ Vàng</span><strong>Chuỗi Sự Kiện Giờ Vàng tự động:</strong> <strong>20:00–21:00</strong> hằng ngày <em>Giờ Vàng Vận Tiêu</em> (<strong>×1,5 thưởng</strong>), <strong>20:30–21:30</strong> hằng ngày <em>Tống Kim Giờ Cao Điểm</em> (<strong>×1,5 Công Huân</strong>) và <strong>20:00–22:00</strong> Thứ 7 – Chủ Nhật <em>Song Kinh Nghiệm Cuối Tuần</em> (<strong>×1,5 EXP</strong>).</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="chapter rev hf-lit-card" data-reveal data-cat="nangcap">
+            <div class="chap-media-col">
+              <div class="chap-media">
+                <button type="button" data-lightbox-src="./assets/wheel_tien_nhan.webp" data-lightbox-cap="Ngoại trang VIP Tiên Nhân nâng cấp đồ họa HD 4K sắc nét, bổ sung dáng đứng chắp tay sau lưng và hiệu ứng áo tóc bay gió">
+                  <img src="./assets/wheel_tien_nhan.webp" alt="Ngoại trang VIP Tiên Nhân đồ họa 4K sắc nét" width="1022" height="571" loading="lazy" />
+                  <span class="zoom-hint">Phóng to</span>
+                </button>
+              </div>
+              <div class="chap-cap-bar">
+                <span class="chap-cap-text">Tiên Nhân &amp; Quảng Hàn Tiên Nữ nâng cấp đồ họa HD 4K cùng dáng đứng mới</span>
+                <span class="chap-cap-badge">Đồ họa 4K</span>
+              </div>
+              <div class="shot-tabs" role="group" aria-label="Chọn ảnh mục Đồ Họa &amp; Sức Mạnh">
+                <button class="shot-tab active" type="button" aria-pressed="true" data-shot-src="./assets/wheel_tien_nhan.webp" data-shot-badge="Đồ họa 4K" data-shot-cap="Tiên Nhân nâng cấp vân áo 4K sắc nét và bổ sung dáng đứng chắp tay sau lưng cực khí chất" data-shot-alt="Tiên Nhân HD 4K">Tiên Nhân (HD 4K)</button>
+                <button class="shot-tab" type="button" aria-pressed="false" data-shot-src="./assets/wheel_tien_tu.webp" data-shot-badge="Đồ họa 4K" data-shot-cap="Quảng Hàn Tiên Nữ phiên bản HD 4K mịn đẹp, hết vỡ nét, hết chói sáng" data-shot-alt="Quảng Hàn Tiên Nữ HD 4K">Quảng Hàn Tiên Nữ (HD 4K)</button>
+              </div>
+            </div>
+            <div class="chap-body">
+              <span class="chap-num">Mục IV · Ngoại Trang &amp; Sức Mạnh</span>
+              <h3>Đồ Họa 4K Tiên Nhân &amp; Tiên Nữ, Tẩy Tủy Kinh +300 &amp; Giao Dịch</h3>
+              <p class="chap-lead">Đẹp hơn ở từng chi tiết ngoại trang, sâu hơn ở đường phát triển nhân vật và sống động hơn khi giao lưu cùng bằng hữu giang hồ.</p>
+              <ul class="feat-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-up">HD 4K</span><strong>Nâng cấp đồ họa Tiên Nhân &amp; Quảng Hàn Tiên Nữ:</strong> Làm lại toàn bộ họa tiết, nếp vải và ánh kim sắc nét chuẩn HD 4K (hết vỡ hình, hết chói gắt); <strong>Nam Tiên Nhân</strong> có thêm dáng đứng chững chạc <strong>chắp tay sau lưng</strong> cùng tà áo, mái tóc bay trong gió mềm mại.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-up">Giới hạn mới</span><strong>Tẩy Tủy Kinh cộng dồn theo tầng Chuyển Sinh:</strong> Mỗi lần Chuyển Sinh mở thêm <strong>+50 cuốn mỗi loại</strong> (Chưa CS: 50 → CS 1: 100 → CS 2: 150 → CS 3: 200 → CS 4: 250 → CS 5: tối đa <strong>300 cuốn/loại</strong>) để tối ưu điểm Tiềm Năng &amp; Kỹ Năng.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><span class="pn-tag pn-tag-new">Tương tác</span><strong>Giao Dịch Trực Tiếp &amp; Cao Thủ Hiểu Tiếng Việt:</strong> Hoàn thiện giao dịch trực tiếp mượt mà (tặng trang bị vĩnh viễn cho bằng hữu đồng hành hoặc trao đổi khi mở 2 cửa sổ chơi chung trên cùng máy); cao thủ giang hồ trò chuyện tiếng Việt tự nhiên ngay cả khi chơi offline.</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="fixes" class="section section-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Cảm nhận ngay khi vào game</span>
+            <h2 class="sec-title">Tối Ưu Trải Nghiệm &amp; Các Bản Vá Quan Trọng</h2>
+            <p class="sec-desc">Những cải tiến trực tiếp giúp trận chiến đông người mượt hơn, quan sát bản đồ dễ hơn và trang bị mạnh đúng như mô tả.</p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card hf-lit-card" data-reveal>
+            <div class="bento-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Chiến Trường 100 Người Mượt Hơn Rõ Rệt</h3>
+            <ul>
+              <li><strong>Hết đứng góc nhìn sau hồi sinh:</strong> Khắc phục triệt để tình trạng kẹt góc nhìn khi hồi sinh trong Tống Kim.</li>
+              <li><strong>Giảm giật lag &amp; hết mất hình:</strong> Trận lớn 50 đấu 50 chạy êm hơn nhiều, không còn hiện tượng tàng hình hay trùng Boss.</li>
+              <li><strong>Tầm nhìn tên &amp; thanh máu 46m:</strong> Nhìn rõ cao thủ và phe địch từ xa gấp gần đôi trước đây (26m → 46m).</li>
+            </ul>
+          </article>
+
+          <article class="bento-card hf-lit-card" data-reveal>
+            <div class="bento-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>
+            </div>
+            <h3>Bản Đồ Nhỏ &amp; Giao Diện Gọn Đẹp Hơn</h3>
+            <ul>
+              <li><strong>Phân màu cực dễ nhìn trên Bản đồ nhỏ:</strong> Chấm <strong>Vàng</strong> = đồng minh cùng phe, chấm <strong>Xanh Lá</strong> = đồng đội tổ đội ở mọi bản đồ, <strong>Đầu Lâu Đỏ</strong> = Boss &amp; Nguyên Soái.</li>
+              <li><strong>Cụm nút góc Trên-Phải thẳng hàng:</strong> Khi đổi kích thước cửa sổ game, các nút hoạt động tự căn gọn không còn lệch hay chồng nhau.</li>
+              <li><strong>Bổ sung 3 trang Cẩm Nang mới:</strong> Xem trọn bộ icon &amp; nguồn kiếm tại <a href="../guide/cuong-hoa.html" style="color:var(--gold-bright);text-decoration:underline;">Cường Hóa</a>, <a href="../guide/kham-tach-da.html" style="color:var(--gold-bright);text-decoration:underline;">Khảm &amp; Tách Đá</a> và <a href="../guide/vat-pham-tieu-hao.html" style="color:var(--gold-bright);text-decoration:underline;">Vật Phẩm Tiêu Hao</a>.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card hf-lit-card" data-reveal>
+            <div class="bento-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>Vá Lỗi Trang Bị, Kỹ Năng &amp; Bảo Toàn Nhân Vật</h3>
+            <ul>
+              <li><strong>Dòng ẩn trọn bộ hoạt động chuẩn:</strong> Mặc đủ bộ <em>An Bang · Định Quốc · Hoàng Kim Môn Phái</em> kích sáng đủ toàn bộ dòng ẩn.</li>
+              <li><strong>Vá Tẩy Luyện Phi Kiếm &amp; Độc Sát Ngũ Độc:</strong> Tẩy luyện Huyền Thiên Thần Kiếm / Phi Kiếm ra chuẩn dòng đẹp; độc sát chiêu 120 Ngũ Độc cộng chuẩn theo Độc Sát.</li>
+              <li><strong>Giữ nguyên 100% nhân vật &amp; đồ đạc:</strong> Bản PC cũ chỉ cần mở <code>client.exe</code> là tự lên Ver. 1.0.14 an toàn tuyệt đối.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="pn-grid-2" data-reveal>
+          <div class="pn-table-wrap">
+            <table class="pn-table" aria-label="Lịch Giờ Vàng hằng tuần">
+              <thead>
+                <tr><th>Khung Giờ Vàng</th><th>Thời Gian</th><th>Ưu Đãi</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Giờ Vàng Vận Tiêu</strong></td><td>20:00 – 21:00 (Hằng ngày)</td><td><strong>×1,5</strong> thưởng Vận Tiêu</td></tr>
+                <tr><td><strong>Tống Kim Giờ Cao Điểm</strong></td><td>20:30 – 21:30 (Hằng ngày)</td><td><strong>×1,5</strong> Điểm Công Huân</td></tr>
+                <tr><td><strong>Song Kinh Nghiệm Cuối Tuần</strong></td><td>20:00 – 22:00 (Thứ 7 &amp; CN)</td><td><strong>×1,5</strong> Kinh Nghiệm luyện công</td></tr>
+                <tr><td><strong>Trận Tống Kim Đầu Ngày</strong></td><td>Cả ngày (Trận đầu tiên)</td><td><strong>×2</strong> Điểm Công Huân</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pn-table-wrap">
+            <table class="pn-table" aria-label="Phần thưởng Bảng Công Huân Tuần Tống Kim">
+              <thead>
+                <tr><th>Thứ Hạng Tuần</th><th>Quà Gửi Qua Hộp Thư Đầu Tuần Mới</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Hạng 1</strong></td><td>2.000 Công Huân · 500 Vạn Vàng Khóa · 10 Điểm Khí Vận</td></tr>
+                <tr><td><strong>Hạng 2 – 3</strong></td><td>1.200 Công Huân · 300 Vạn Vàng Khóa · 5 Điểm Khí Vận</td></tr>
+                <tr><td><strong>Hạng 4 – 10</strong></td><td>600 Công Huân · 100 Vạn Vàng Khóa · 2 Điểm Khí Vận</td></tr>
+                <tr><td><strong>Đánh đủ 3 trận/tuần</strong></td><td>Tặng thêm 200 Công Huân khích lệ</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="zalo-share" class="section">
+      <div class="wrap">
+        <div class="pn-share-box" data-reveal>
+          <div class="pn-share-head">
+            <div>
+              <span class="sec-kicker">Tiện chia sẻ cộng đồng</span>
+              <h2 class="sec-title" style="margin:0;">Bản Tóm Tắt Gửi Nhóm Zalo / Facebook</h2>
+            </div>
+            <button id="copy-patch-btn" class="btn btn-gold" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Sao Chép Thông Báo
+            </button>
+          </div>
+          <pre id="zalo-patch-text" class="pn-share-pre">🔥 THÔNG BÁO ĐẠI CẬP NHẬT KIẾM VÕNG GIANG HỒ — VER. 1.0.14 (01/12/2026)
+
+Anh em chỉ cần mở lại game trên PC (client.exe) là tự động cập nhật — giữ nguyên 100% nhân vật, trang bị và vàng! (Bản Android sẽ lên sóng nối tiếp ngay sau PC).
+
+⚔️ 1. ĐẤU TRƯỜNG LIÊN ĐẤU (1v1 · 3v3 · 5v5 — MỞ MỌI LÚC)
+• Bấm nút Chiến Trường ngay trên thanh công cụ để vào Hội Trường Liên Đấu gặp Đông Cung Cẩm Y Vệ báo danh bất cứ lúc nào.
+• Giữ nguyên thực lực, đồ đạc, võ công thật; đối thủ tự cân ngang kèo (150% máu, kháng cao, đánh tới cùng).
+• Trận tối đa 3 phút · Thắng +25 điểm, thua -20 điểm · Đua Top 50 Liên Đấu Bảng &amp; xem lại 20 trận gần nhất.
+
+🚩 2. 4 CHIẾN TRƯỜNG TỐNG KIM 50v50 · BXH PHÍM ~ · ĐUA CÔNG HUÂN TUẦN
+• Mở đủ 4 chiến trường: Cổ Mạc (Tiêu Diệt / Đoạt Soái Kỳ), Băng Nguyên (Bảo Vệ Nguyên Soái), Thanh Liên &amp; Đại Lý Chiến Trường mới (Hộ Tống Lương Xa).
+• Lên quân hàm ngay trên đầu từ Binh → Nguyên Soái; bấm phím ~ hoặc nút Xếp hạng xem Top 10 trực tiếp.
+• Trận đầu mỗi ngày ×2 Công Huân; đầu tuần tự phát quà Hộp Thư tới 2.000 Công Huân + 500 Vạn Vàng Khóa + 10 Khí Vận cho Hạng 1!
+
+🐎 3. VẬN TIÊU LONG MÔN &amp; LỊCH GIỜ VÀNG HẰNG TUẦN
+• Từ Cấp 30 gặp Tổng Tiêu Đầu Long Môn tại Vân Mộc Linh Thôn nhận 3 chuyến/ngày (Tiêu Xa Đồng / Bạc / Vàng) trên đèo núi mới; đồng đội hộ tống nhận ké 50% thưởng không tốn lượt!
+• Giờ Vàng tự động: 20:00–21:00 Vận Tiêu ×1,5 | 20:30–21:30 Tống Kim ×1,5 Công Huân | 20:00–22:00 T7 &amp; CN ×1,5 EXP.
+
+✨ 4. ĐỒ HỌA 4K, TẨY TỦY KINH +300 &amp; TỐI ƯU THỰC CHIẾN
+• Làm lại đồ họa HD 4K siêu nét cho Tiên Nhân (thêm dáng đứng chắp tay sau lưng bay gió) &amp; Quảng Hàn Tiên Nữ.
+• Tẩy Tủy Kinh cộng dồn theo tầng Chuyển Sinh (+50 cuốn/tầng, tối đa 300 cuốn/loại).
+• Hoàn thiện Giao Dịch Trực Tiếp &amp; cao thủ giang hồ trò chuyện tiếng Việt tự nhiên.
+• Chiến trường 100 người mượt hơn rõ rệt, hết đứng góc nhìn sau hồi sinh, tầm tên/thanh máu tăng lên 46m; Bản đồ nhỏ hiện chấm Vàng (phe mình), Xanh Lá (tổ đội), Đầu Lâu Đỏ (Boss/Nguyên Soái).
+• Sửa triệt để dòng ẩn trọn bộ (An Bang / Định Quốc / Hoàng Kim Môn Phái) &amp; Tẩy luyện Phi Kiếm.
+
+📖 Xem chi tiết kèm ảnh trong game &amp; Cẩm Nang Tân Thủ:
+https://chipop-code.github.io/kvgh-releases/updates/patch-notes.html</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="history" class="section section-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Các cột mốc gần đây</span>
+            <h2 class="sec-title">Lịch Sử Cập Nhật Trước Đó</h2>
+          </div>
+        </div>
+
+        <div class="pn-history" data-reveal>
+          <details class="pn-release" open>
+            <summary>
+              <span class="pn-rel-title">
+                <span class="pn-mini-badge">VER. 1.0.13</span>
+                <strong>Đại Bản Cập Nhật Tam Giới (Phàm · Linh · Tiên)</strong>
+              </span>
+              <span class="pn-mini-badge">29/11/2026</span>
+            </summary>
+            <div class="pn-rel-body">
+              <ul>
+                <li><strong>Hệ Thống 3 Thế Giới:</strong> Tự do chuyển đổi giữa <em>Phàm Giới · Linh Giới · Tiên Giới</em> không mất đồ, hợp mọi phong cách cày đồ Tím cổ điển tới săn thần binh.</li>
+                <li><strong>Vòng Quay Thiên Cơ 12 Chủ Đề:</strong> Cơ hội trúng <em>1.000 Vạn Vàng Không Khóa</em>, <em>Bộ 7 Vũ Khí Thần Long</em> và <em>8 Tuyệt Kỹ Tiên Nhân</em> quay không trùng.</li>
+                <li><strong>Môn Phái Song Tu &amp; Chơi Chung Bạn Bè:</strong> Học song song 2 trong 10 môn phái, mở Hư Vô Chi Địa, Cốt Truyện Điện Ảnh, Cờ Tứ Kỳ và bản PC rút gọn nhẹ chỉ còn <strong>~1,4 GB</strong>.</li>
+              </ul>
+              <p style="margin:12px 0 0;"><a href="./index.html" style="color:var(--gold-bright);text-decoration:underline;">Xem trang giới thiệu đầy đủ Bản Tam Giới →</a></p>
+            </div>
+          </details>
+
+          <details class="pn-release">
+            <summary>
+              <span class="pn-rel-title">
+                <span class="pn-mini-badge">VER. 1.0.11</span>
+                <strong>Chơi Miễn Phí Tới Cấp 120, Cổ Địa Hoa Sơn &amp; Cổng Cẩm Nang</strong>
+              </span>
+              <span class="pn-mini-badge">22/11/2026</span>
+            </summary>
+            <div class="pn-rel-body">
+              <ul>
+                <li><strong>Miễn phí trải nghiệm tới Cấp 120:</strong> Mở game chơi ngay, kinh nghiệm dư được giữ trong kho <em>Tu Vi Tích Trữ</em>.</li>
+                <li><strong>Lịch Trình Giang Hồ, Phúc Lợi 7 Ngày &amp; Cổ Địa Hoa Sơn:</strong> Thêm chuỗi hoạt động ngày, 3 tầng kết giới Cổ Địa Hoa Sơn và <a href="../guide/index.html" style="color:var(--gold-bright);text-decoration:underline;">Cổng Cẩm Nang Tân Thủ</a> đầy đủ.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <div class="update-panel" style="margin-top:32px;" data-reveal>
+          <div>
+            <span class="sec-kicker">An toàn tuyệt đối</span>
+            <h2 class="sec-title">Cách Lên Bản Ver. 1.0.14 Trong 1 Phút</h2>
+            <div class="steps">
+              <div class="step">
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Đang chơi bản PC cũ? Chỉ cần mở <code>client.exe</code></strong>
+                  <p>Game tự phát hiện <strong>Ver. 1.0.14</strong>, tự tải phần cập nhật mới và <strong>bảo toàn 100% nhân vật, túi đồ và vàng</strong> của bạn.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Chơi trên điện thoại Android?</strong>
+                  <p>Bản Android Ver. 1.0.14 đang hoàn tất kiểm tra cuối để đẩy nối tiếp ngay sau PC — khi lên sóng, mở lại app sẽ tự cập nhật mà không cần gỡ cài đặt.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="dl-box" aria-label="Tóm tắt bản phát hành 1.0.14">
+            <div>
+              <span class="seal-tag" style="margin-bottom:14px;">Thông Tin Bản Cập Nhật</span>
+              <div class="dl-specs">
+                <div><span>Phiên bản mới nhất</span><code>Ver. 1.0.14</code></div>
+                <div><span>Ngày phát hành</span><code>01/12/2026</code></div>
+                <div><span>PC Windows</span><code>Đã phát hành</code></div>
+                <div><span>Android Mobile</span><code>Sắp lên sóng nối tiếp</code></div>
+                <div><span>Dữ liệu nhân vật</span><code>Bảo toàn 100%</code></div>
+              </div>
+            </div>
+            <a class="btn btn-gold" href="./index.html#download">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Về Trang Tải Game Chính Thức
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Phiên bản Offline PC &amp; Android.</div>
+      <div class="footer-links">
+        <a href="./index.html">Trang Chủ</a>
+        <a href="./patch-notes.html">Cập Nhật 1.0.14</a>
+        <a href="../guide/">Cẩm Nang Tân Thủ</a>
+        <a href="../privacy-policy.html">Chính sách quyền riêng tư</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="align-self:center;font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+  <script>
+    (function () {
+      const btn = document.getElementById('copy-patch-btn');
+      const pre = document.getElementById('zalo-patch-text');
+      if (!btn || !pre) return;
+      const origHTML = btn.innerHTML;
+      btn.addEventListener('click', async () => {
+        const text = pre.textContent.trim();
+        let ok = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+          }
+        } catch (_) {}
+        if (!ok) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { ok = document.execCommand('copy'); } catch (_) {}
+          document.body.removeChild(ta);
+        }
+        btn.classList.add('pn-copy-ok');
+        btn.textContent = ok ? 'Đã Sao Chép ✓ Dán Ngay Vào Zalo / FB' : 'Hãy chọn khung chữ để sao chép';
+        setTimeout(() => {
+          btn.classList.remove('pn-copy-ok');
+          btn.innerHTML = origHTML;
+        }, 2600);
+      });
+    })();
+  </script>
+</body>
+</html>
