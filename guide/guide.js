@@ -61,11 +61,11 @@
       slug: 'tho-ren-huyen-bi.html',
       cat: 'trang-bi',
       catLabel: 'Trang Bị & Rèn',
-      tag: 'Thợ Rèn Huyền Bí',
-      title: 'Hướng Dẫn NPC Thợ Rèn Huyền Bí: Hủy Khóa, Đổi Đồ, Rút Dòng Kết Tinh, Khảm Ngọc & Lò Bát Quái',
-      desc: 'Giải thích dễ hiểu 5 tính năng của Thợ Rèn Huyền Bí: hủy khóa bán đồ, đổi vũ khí/ngựa/bộ đồ, rút dòng ngon sang đồ chính, đục lỗ Cực Phẩm nhân đôi cộng hưởng, tách ngọc 100%, Lò Bát Quái & đặt lại Ấn.',
+      tag: 'Toàn Tập + Tìm Đồ',
+      title: 'Hướng Dẫn Chi Tiết NPC Thợ Rèn Huyền Bí & Cách Tìm Toàn Bộ Vật Phẩm (Ảnh Thật Bấm Nhảy)',
+      desc: 'Hướng dẫn từng bước 6 tính năng tại Thợ Rèn Thần Bí (hủy khóa, đổi vũ khí/ngựa/An Bang/Định Quốc, rút & khắc Kết Tinh, đục lỗ Cực Phẩm ×2, tách ngọc 100%, Lò Bát Quái, đặt lại Ấn) kèm kệ ảnh thật bấm nhảy chỉ rõ cách cày & chỗ mua rẻ nhất cho mọi vật phẩm.',
       img: './assets/guide_forge_items_real.webp',
-      date: 'Chuyên sâu'
+      date: 'Toàn tập'
     },
     {
       slug: 'cuong-hoa.html',
