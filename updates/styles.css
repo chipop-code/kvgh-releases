@@ -271,6 +271,93 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   font-weight: 600;
   background: rgba(212, 175, 90, 0.09);
 }
+.nav-dropdown.nav-dropdown-sm {
+  width: 392px;
+}
+.nav-ver-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.nav-ver-item {
+  display: flex !important;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 11px !important;
+}
+.nav-ver-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.nav-ver-name {
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-size: 0.88rem;
+}
+.nav-ver-item:hover .nav-ver-name,
+.nav-ver-item.active .nav-ver-name {
+  color: var(--gold-bright);
+}
+.nav-ver-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(212, 175, 90, 0.14);
+  border: 1px solid rgba(212, 175, 90, 0.34);
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+.nav-ver-badge.is-new {
+  background: rgba(61, 168, 128, 0.22);
+  border-color: rgba(114, 228, 184, 0.56);
+  color: #8df2c8;
+}
+.nav-ver-sub {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+del.obsolete-txt,
+.obsolete-txt {
+  text-decoration: line-through;
+  text-decoration-color: rgba(235, 117, 104, 0.85);
+  text-decoration-thickness: 1.6px;
+  color: #8b8273;
+}
+.obsolete-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(184, 58, 45, 0.2);
+  border: 1px solid rgba(235, 117, 104, 0.5);
+  color: #ffb0a8;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.new-replace-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(54, 158, 122, 0.22);
+  border: 1px solid rgba(110, 224, 182, 0.52);
+  color: #8df2c8;
+  vertical-align: middle;
+  margin-right: 6px;
+}
 .topbar-right {
   display: flex;
   align-items: center;
@@ -974,7 +1061,8 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   .nav-item { height: auto; flex-direction: column; align-items: stretch; }
   .nav-link, .nav-drop-btn { height: auto; padding: 10px; justify-content: space-between; }
   .nav-link.active::after, .nav-drop-btn.active::after { display: none; }
-  .nav-dropdown {
+  .nav-dropdown,
+  .nav-dropdown.nav-dropdown-sm {
     position: static;
     transform: none;
     width: auto;

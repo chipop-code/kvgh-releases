@@ -111,11 +111,11 @@
       slug: 'tong-kim.html',
       cat: 'phoban-pk',
       catLabel: 'Phó Bản & PK',
-      tag: 'Chiến Trường',
-      title: 'Hệ Thống Chiến Trường Tống Kim 25v25: 6 Quân Hàm, Boss Sa Mạc & Thưởng Top 1–3',
-      desc: 'Lịch mở mỗi 30 phút (27p đánh + 3p nghỉ), cân lực ±10%, săn Boss Sa Mạc Chiến Thần (+200 điểm), cày Công Huân lên Nguyên Soái và hốt 1.000.000 Xu + 500K Vàng Khóa Top 1.',
+      tag: '4 Chiến Trường',
+      title: 'Hệ Thống Chiến Trường Tống Kim 50v50: 4 Bản Đồ, 6 Quân Hàm & Quà Top Tuần',
+      desc: 'Đã nâng cấp từ 25v25 lên 4 Chiến Trường 50v50 (Cổ Mạc · Băng Nguyên · Thanh Liên · Đại Lý), mở mỗi 30 phút, có Bảng Xếp Hạng trực tiếp, ×2 trận đầu ngày & Quà Đua Top Tuần.',
       img: './assets/world_linh_gioi.webp',
-      date: 'PvP 25v25'
+      date: 'PvP 50v50'
     },
     {
       slug: 'simbot-pk.html',
