@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=20261202" />
   <style>
     /* Visual-first player update showcase (extends ./styles.css tokens) */
     .pn-hero { min-height: 0; }
@@ -205,20 +205,11 @@
         <div class="nav-item">
           <button class="nav-drop-btn active" type="button" aria-haspopup="true">Cập Nhật ▾</button>
           <div class="nav-dropdown nav-dropdown-sm">
-            <div class="nav-drop-head">Các Bản Cập Nhật Gần Đây</div>
-            <div class="nav-ver-list">
-              <a class="nav-ver-item" href="./v1-0-15.html">
-                <span class="nav-ver-top"><span class="nav-ver-name">Ver. 1.0.15 — Sao Lưu &amp; Cloud</span><span class="nav-ver-badge is-new">MỚI · 02/12</span></span>
-                <span class="nav-ver-sub">Lưu từng nhân vật tại máy, Cloud 3 NV/máy &amp; chuyển máy</span>
-              </a>
-              <a class="nav-ver-item active" href="./patch-notes.html">
-                <span class="nav-ver-top"><span class="nav-ver-name">Ver. 1.0.14 — Liên Đấu &amp; 4 Chiến Trường</span><span class="nav-ver-badge">01/12</span></span>
-                <span class="nav-ver-sub">Liên Đấu 24/7, Tống Kim 50v50, Vận Tiêu &amp; Giờ Vàng</span>
-              </a>
-              <a class="nav-ver-item" href="./index.html#chapters">
-                <span class="nav-ver-top"><span class="nav-ver-name">Ver. 1.0.13 — Đại Bản Tam Giới</span><span class="nav-ver-badge">29/11</span></span>
-                <span class="nav-ver-sub">Phàm · Linh · Tiên Giới, 7 Thần Long &amp; 8 Tuyệt Kỹ</span>
-              </a>
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="./v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge is-new">MỚI</span></a>
+              <a class="nav-ver-row active" href="./patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+              <a class="nav-ver-row" href="./index.html#chapters"><span>Ver. 1.0.13 · Tam Giới</span><span class="nav-ver-badge">29/11</span></a>
             </div>
           </div>
         </div>
@@ -691,16 +682,15 @@
           <div class="pn-history">
             <details class="pn-release" open>
               <summary>
-                <span class="pn-rel-title"><span class="pn-mini-badge" style="background:rgba(61,168,128,0.2);border-color:rgba(114,228,184,0.52);color:#8df2c8;">MỚI · VER. 1.0.15</span><strong>Sao Lưu Từng Nhân Vật Tại Máy &amp; Cloud · Sửa Lỗi Xóa Nhân Vật</strong></span>
+                <span class="pn-rel-title"><span class="pn-mini-badge" style="background:rgba(61,168,128,0.2);border-color:rgba(114,228,184,0.52);color:#8df2c8;">MỚI · VER. 1.0.15</span><strong>Sao Lưu Nhân Vật Tại Máy &amp; Cloud · Chuyển Máy Cực Nhanh</strong></span>
                 <span class="pn-mini-badge">02/12/2026</span>
               </summary>
               <div class="pn-rel-body">
                 <ul>
-                  <li><strong>Sao lưu từng nhân vật tại máy (.kvghsave):</strong> Tự động lưu định kỳ, lúc thoát game, chọn thư mục ngoài ổ C:, nút Xóa 2 nhịp và Load save ngay.</li>
-                  <li><strong>Sao lưu lên Cloud miễn phí:</strong> Tối đa <em>3 nhân vật/máy</em>, <em>10 lượt/ngày</em>, tự ghi đè trùng tên/tài khoản, chuyển máy nhanh bằng <em>Mã chuyển máy</em>.</li>
-                  <li><strong>Sửa triệt để lỗi xóa nhân vật:</strong> Hết kẹt "Đang xóa nhân vật..." và mất hình 3D khi xóa nhân vật.</li>
+                  <li><strong>Sao lưu từng nhân vật tại máy:</strong> Tự động lưu định kỳ, lúc thoát game, chọn thư mục ngoài ổ C: và quay về mốc cũ chỉ 1 bấm.</li>
+                  <li><strong>Sao lưu lên Cloud miễn phí:</strong> Cất tối đa <em>3 nhân vật/máy</em> (<em>10 lượt/ngày</em>), mang nhân vật sang máy mới bằng <em>Mã chuyển máy</em>.</li>
                 </ul>
-                <p style="margin:12px 0 0;"><a href="./v1-0-15.html" style="color:var(--gold-bright);text-decoration:underline;">Xem trang hướng dẫn Bản Ver. 1.0.15 →</a></p>
+                <p style="margin:12px 0 0;"><a href="./v1-0-15.html" style="color:var(--gold-bright);text-decoration:underline;">Xem hướng dẫn sao lưu Bản Ver. 1.0.15 →</a></p>
               </div>
             </details>
 
@@ -711,9 +701,9 @@
               </summary>
               <div class="pn-rel-body">
                 <ul>
-                  <li><strong>Hệ Thống 3 Thế Giới:</strong> Tự do chuyển đổi giữa <em>Phàm Giới · Linh Giới · Tiên Giới</em> không mất đồ, hợp mọi phong cách chơi.</li>
+                  <li><strong>Hệ Thống 3 Thế Giới:</strong> Tự do chuyển đổi giữa <em>Phàm Giới · Linh Giới · Tiên Giới</em> không mất đồ; <del class="obsolete-txt">khóa Lạc Diệp Cổ Lâm, Hoa Sơn &amp; Hư Vô theo Thế Giới</del> <span class="new-replace-badge">Đã mở</span> nay cả 3 bản đồ mở tự do cho cả 3 Thế Giới.</li>
                   <li><strong>Vòng Quay Thiên Cơ 12 Chủ Đề:</strong> Cơ hội trúng <em>1.000 Vạn Vàng Không Khóa</em>, <em>Bộ 7 Vũ Khí Thần Long</em> và <em>8 Tuyệt Kỹ Tiên Nhân</em>.</li>
-                  <li><strong>Môn Phái Song Tu &amp; Bản Cài Gọn Nhẹ:</strong> Học song song 2 trong 10 môn phái, mở Hư Vô Chi Địa, Cốt Truyện Điện Ảnh và Cờ Tứ Kỳ.</li>
+                  <li><strong>Bảo Vệ Nhân Vật:</strong> <del class="obsolete-txt">Chỉ tự lưu dự phòng ngầm trên máy (chưa có Cloud)</del> <span class="new-replace-badge">Nâng cấp 1.0.15</span> đã nâng cấp lên Sao Lưu Tại Máy &amp; Cloud.</li>
                 </ul>
                 <p style="margin:12px 0 0;"><a href="./index.html#chapters" style="color:var(--gold-bright);text-decoration:underline;">Xem trang giới thiệu Bản Tam Giới →</a></p>
               </div>
