@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bản Cập Nhật Ver. 1.0.15 — Hướng Dẫn Sao Lưu Nhân Vật Tại Máy &amp; Cloud · Kiếm Võng Giang Hồ</title>
+  <meta name="description" content="Hướng dẫn thao tác chuẩn tính năng Sao Lưu Nhân Vật bản Ver. 1.0.15 (02/12/2026): tự động lưu trên máy ngoài ổ C:, sao lưu Cloud miễn phí 3 nhân vật/máy (10 lượt/ngày), khôi phục &amp; chuyển máy bằng Mã chuyển máy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ver. 1.0.15 — Hướng Dẫn Sao Lưu Nhân Vật Tại Máy &amp; Cloud" />
+  <meta property="og:description" content="Sơ đồ 3 luồng thao tác chuẩn: Lưu trên máy ngoài ổ C:, đẩy Cloud miễn phí 10 lượt/ngày, lấy lại &amp; chuyển máy chỉ trong vài giây." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/updates/assets/v1015_banner_sao_luu.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261202" />
+  <style>
+    .pn-hero { min-height: 0; }
+    .pn-hero .hero-content { padding: 52px 0 44px; max-width: 820px; }
+    .pn-hero .hero-bg img { object-position: 72% 24%; opacity: 0.82; }
+    .pn-status-strip { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .pn-status-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px; border-radius: 10px; font-size: 0.86rem;
+      background: rgba(14, 19, 28, 0.9); border: 1px solid var(--gold-line); color: var(--ink-secondary);
+    }
+    .pn-status-pill strong { color: var(--ink-primary); font-weight: 600; }
+    .pn-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .pn-dot-live { background: #52d6a3; box-shadow: 0 0 10px rgba(82, 214, 163, 0.7); }
+
+    .pn-jump-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px; margin-top: 26px;
+    }
+    .pn-jump-card {
+      display: flex; flex-direction: column; overflow: hidden;
+      border-radius: var(--radius-md); text-decoration: none;
+      background: rgba(17, 21, 27, 0.92); border: 1px solid var(--gold-line);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .pn-jump-card:hover { transform: translateY(-3px); border-color: var(--gold-bright); }
+    .pn-jump-thumb { aspect-ratio: 16 / 9; overflow: hidden; background: #0c1016; }
+    .pn-jump-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .pn-jump-card:hover .pn-jump-thumb img { transform: scale(1.04); }
+    .pn-jump-meta { padding: 11px 13px 13px; }
+    .pn-jump-meta strong { display: block; color: var(--ink-primary); font-size: 0.93rem; line-height: 1.3; }
+    .pn-jump-meta span { display: block; color: var(--gold-bright); font-size: 0.78rem; margin-top: 3px; }
+
+    /* /graphify 3-Track Operations Flow Diagram */
+    .flow-board { display: grid; gap: 16px; }
+    .flow-track {
+      padding: 20px 22px; border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(18, 24, 34, 0.95), rgba(11, 15, 22, 0.97));
+      border: 1px solid var(--gold-line);
+    }
+    .flow-track.is-jade { border-left: 4px solid #48d69a; }
+    .flow-track.is-gold { border-left: 4px solid #ecd086; }
+    .flow-track.is-cyan { border-left: 4px solid #6fd3ff; }
+    .flow-track-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      flex-wrap: wrap; margin-bottom: 14px;
+    }
+    .flow-track-title {
+      font-family: var(--font-display); font-size: 1.15rem; color: var(--ink-primary); font-weight: 700;
+    }
+    .flow-track-tag {
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
+      padding: 3px 9px; border-radius: 999px; letter-spacing: 0.04em;
+      background: rgba(212, 175, 90, 0.14); border: 1px solid var(--gold-line); color: var(--gold-bright);
+    }
+    .flow-track.is-jade .flow-track-tag { background: rgba(72, 214, 154, 0.15); border-color: rgba(72, 214, 154, 0.42); color: #8ff2c8; }
+    .flow-track.is-cyan .flow-track-tag { background: rgba(111, 211, 255, 0.15); border-color: rgba(111, 211, 255, 0.42); color: #b5e9ff; }
+    .flow-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+    .flow-node {
+      position: relative; padding: 13px 14px; border-radius: var(--radius-md);
+      background: rgba(12, 16, 24, 0.88); border: 1px solid rgba(212, 175, 90, 0.22);
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .flow-node:not(:last-child)::after {
+      content: "→"; position: absolute; right: -11px; top: 50%; transform: translateY(-50%);
+      color: var(--gold-bright); font-weight: 700; font-size: 0.95rem; z-index: 2;
+      background: #101520; width: 20px; height: 20px; border-radius: 50%;
+      display: grid; place-items: center; border: 1px solid rgba(212, 175, 90, 0.36);
+    }
+    .flow-step-k {
+      font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; color: var(--gold-bright);
+      letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .flow-node strong { color: var(--ink-primary); font-size: 0.92rem; line-height: 1.3; }
+    .flow-node span { color: var(--ink-secondary); font-size: 0.82rem; line-height: 1.45; }
+    .flow-node code {
+      font-family: var(--font-mono); font-size: 0.86em; color: #8ff2c8;
+      background: rgba(72, 214, 154, 0.14); padding: 1px 5px; border-radius: 4px;
+    }
+
+    /* Visual Feature Spread */
+    .pn-spread {
+      padding: 28px; border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(20, 25, 34, 0.94), rgba(13, 17, 24, 0.96));
+      border: 1px solid var(--gold-line); box-shadow: var(--shadow-deep);
+    }
+    .pn-spread + .pn-spread { margin-top: 28px; }
+    .pn-spread-head {
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap; margin-bottom: 20px;
+    }
+    .pn-spread-head h3 {
+      margin: 4px 0 6px; font-family: var(--font-display);
+      font-size: clamp(1.38rem, 2.5vw, 1.85rem); color: var(--ink-primary); line-height: 1.25;
+    }
+    .pn-spread-head p { margin: 0; color: var(--ink-secondary); max-width: 760px; font-size: 0.96rem; }
+
+    .pn-photo-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .pn-shot {
+      position: relative; display: flex; flex-direction: column;
+      border-radius: var(--radius-md); overflow: hidden;
+      border: 1px solid rgba(212, 175, 90, 0.3); background: #0c1016;
+    }
+    .pn-shot-btn {
+      position: relative; display: block; width: 100%; padding: 0; border: 0;
+      background: transparent; cursor: zoom-in; overflow: hidden; aspect-ratio: 16 / 9;
+    }
+    .pn-shot-btn.is-wide { aspect-ratio: 1600 / 680; }
+    .pn-shot-btn img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .pn-shot-btn:hover img { transform: scale(1.02); }
+    .pn-shot-step {
+      position: absolute; top: 10px; left: 10px; z-index: 2;
+      padding: 4px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+      background: rgba(11, 14, 19, 0.88); border: 1px solid var(--gold-bright); color: var(--gold-bright);
+    }
+    .pn-shot-cap {
+      padding: 11px 14px; font-size: 0.86rem; color: var(--ink-secondary);
+      border-top: 1px solid rgba(212, 175, 90, 0.16); background: rgba(13, 17, 24, 0.95);
+    }
+    .pn-shot-cap strong { color: var(--ink-primary); }
+
+    .pn-points-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+    .pn-point {
+      padding: 14px 16px; border-radius: var(--radius-md);
+      background: rgba(12, 16, 22, 0.82); border: 1px solid rgba(212, 175, 90, 0.22);
+    }
+    .pn-point-k {
+      display: inline-block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold-bright); margin-bottom: 5px;
+    }
+    .pn-point > strong { display: block; color: var(--ink-primary); font-size: 0.95rem; margin-bottom: 4px; }
+    .pn-point p { margin: 0; font-size: 0.88rem; color: var(--ink-secondary); line-height: 1.52; }
+    .pn-point p strong { display: inline; color: var(--ink-primary); font-weight: 600; }
+    .pn-point code {
+      font-family: var(--font-mono); font-size: 0.86em; color: #8ff2c8;
+      background: rgba(72, 214, 154, 0.14); padding: 1px 5px; border-radius: 4px;
+    }
+
+    .pn-tip-bar {
+      margin-top: 16px; padding: 13px 16px; border-radius: var(--radius-md);
+      background: rgba(63, 138, 124, 0.14); border: 1px solid rgba(140, 212, 197, 0.36);
+      color: var(--ink-primary); font-size: 0.9rem; line-height: 1.58;
+    }
+    .pn-warn-bar {
+      margin-top: 14px; padding: 13px 16px; border-radius: var(--radius-md);
+      background: rgba(212, 175, 90, 0.1); border: 1px solid rgba(236, 208, 134, 0.42);
+      color: var(--ink-primary); font-size: 0.9rem; line-height: 1.58;
+    }
+
+    /* 5 Common Mistakes vs Right Way Cards */
+    .pitfall-list { display: grid; gap: 12px; margin-top: 18px; }
+    .pitfall-row {
+      display: grid; grid-template-columns: 0.95fr 1.15fr; gap: 14px; align-items: start;
+      padding: 15px 18px; border-radius: var(--radius-md);
+      background: rgba(12, 16, 22, 0.88); border: 1px solid rgba(212, 175, 90, 0.22);
+    }
+    .pitfall-bad { font-size: 0.9rem; line-height: 1.52; color: #e2c6c2; }
+    .pitfall-bad strong { color: #ffd4ce; }
+    .pitfall-good { font-size: 0.9rem; line-height: 1.52; color: var(--ink-secondary); }
+    .pitfall-good strong { color: var(--ink-primary); }
+
+    .pn-guide-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+    .pn-guide-link {
+      display: block; padding: 15px 16px; border-radius: var(--radius-md); text-decoration: none;
+      background: rgba(17, 21, 27, 0.9); border: 1px solid var(--gold-line);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .pn-guide-link:hover { transform: translateY(-2px); border-color: var(--gold-bright); }
+    .pn-guide-link strong { display: block; color: var(--ink-primary); font-size: 0.93rem; }
+    .pn-guide-link span { display: block; color: var(--gold-bright); font-size: 0.8rem; margin-top: 4px; }
+
+    .pn-history { display: grid; gap: 12px; }
+    .pn-release { border-radius: var(--radius-md); border: 1px solid var(--gold-line); background: rgba(17, 21, 27, 0.88); overflow: hidden; }
+    .pn-release summary {
+      list-style: none; cursor: pointer; padding: 15px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .pn-release summary::-webkit-details-marker { display: none; }
+    .pn-release summary:hover { background: rgba(212, 175, 90, 0.06); }
+    .pn-rel-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pn-rel-title strong { font-family: var(--font-display); font-size: 1.08rem; color: var(--ink-primary); }
+    .pn-rel-body { padding: 0 20px 18px; border-top: 1px solid rgba(212, 175, 90, 0.14); color: var(--ink-secondary); font-size: 0.92rem; }
+    .pn-rel-body ul { margin: 12px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+    .pn-rel-body strong { color: var(--ink-primary); }
+    .pn-mini-badge {
+      font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 8px;
+      border-radius: 4px; background: rgba(212, 175, 90, 0.12);
+      border: 1px solid var(--gold-line); color: var(--gold-bright);
+    }
+
+    @media (max-width: 960px) {
+      .pn-jump-grid, .pn-guide-strip, .flow-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow-node:not(:last-child)::after { display: none; }
+      .pn-photo-grid-2, .pn-points-3, .pitfall-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .pn-hero .hero-content { padding: 40px 0 34px; }
+      .pn-spread, .flow-track { padding: 18px 16px; }
+      .pn-jump-grid, .pn-guide-strip, .flow-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hf-grain-overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="./index.html">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row active" href="./v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge is-new">MỚI</span></a>
+              <a class="nav-ver-row" href="./patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+              <a class="nav-ver-row" href="./index.html#chapters"><span>Ver. 1.0.13 · Tam Giới</span><span class="nav-ver-badge">29/11</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown">
+            <div class="nav-drop-cols">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị &amp; Rèn</div>
+                <a href="../guide/cuong-hoa.html">Cường Hóa &amp; 28 Nguyên Liệu</a>
+                <a href="../guide/tho-ren.html">Hướng Dẫn Thợ Rèn (7 Tính Năng)</a>
+                <a href="../guide/tho-ren-huyen-bi.html">Hướng Dẫn Thợ Rèn Huyền Bí</a>
+                <a href="../guide/tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="../guide/kham-tach-da.html">Khảm Đá, Đục Lỗ &amp; Tách 1–14</a>
+                <a href="../guide/vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Vật Phẩm Tiêu Hao</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Hoạt Động &amp; Cày Cuốc</div>
+                <a href="../guide/da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="../guide/cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="../guide/hoa-son.html">Nhiệm Vụ Cổ Địa Hoa Sơn</a>
+                <a href="../guide/tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="../guide/pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+                <a href="../guide/simbot-pk.html">Nhân Vật Ảo, PK &amp; Ngũ Hành</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="../guide/index.html">Xem Danh Mục Cẩm Nang &amp; Tìm Kiếm Nhanh →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="./index.html#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero pn-hero" aria-label="Giới thiệu Bản Cập Nhật Ver. 1.0.15">
+      <div class="hero-bg">
+        <img src="./assets/v1015_hero_sao_luu.webp" alt="Nữ hiệp áo trắng cầm Thương Thần Long và nam hiệp cầm Quạt Thần Long — Kiếm Võng Giang Hồ Ver. 1.0.15" width="1536" height="864" fetchpriority="high" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="seal-tag">Bản Cập Nhật Mới Nhất</span>
+            <span class="meta-tag">VER. 1.0.15 · 02/12/2026</span>
+          </div>
+          <h1>
+            <span class="shimmer-gold-text">Sao Lưu Nhân Vật Tại Máy &amp; Cloud</span>
+            <span class="hero-sub">Giữ Trọn Công Sức · Đổi Máy Vài Giây · Miễn Phí 100%</span>
+          </h1>
+          <p class="hero-lead">
+            An tâm cày cuốc lâu dài trên cả PC lẫn Android: <strong>tự động lưu từng nhân vật ngay trên máy</strong>, <strong>cất miễn phí lên Cloud tới 3 nhân vật/máy</strong> và <strong>mang nhân vật sang máy mới</strong> chỉ bằng vài thao tác đơn giản.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#so-do-thao-tac">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              Xem Cách Sao Lưu Đúng
+            </a>
+            <a class="btn btn-ghost" href="./index.html#download">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Tải Game &amp; Cập Nhật
+            </a>
+          </div>
+
+          <div class="pn-status-strip" aria-label="Trạng thái phát hành Ver. 1.0.15">
+            <span class="pn-status-pill"><span class="pn-dot pn-dot-live" aria-hidden="true"></span><span><strong>PC Windows:</strong> Đã phát hành — mở lại game là tự cập nhật nhẹ, giữ 100% nhân vật</span></span>
+            <span class="pn-status-pill"><span class="pn-dot pn-dot-live" aria-hidden="true"></span><span><strong>Android &amp; CH Play:</strong> Đã phát hành đồng bộ Ver. 1.0.15</span></span>
+          </div>
+
+          <div class="pn-jump-grid" aria-label="Chọn nhanh mục muốn xem">
+            <a class="pn-jump-card" href="#sao-luu-may">
+              <div class="pn-jump-thumb"><img src="./assets/v1015_ui_sao_luu_may.webp" alt="Giao diện Hỗ Trợ › Sao Lưu tại máy" width="1280" height="720" /></div>
+              <div class="pn-jump-meta"><strong>1. Sao Lưu Tại Máy</strong><span>Chọn ổ D:/E: · Tự động lưu →</span></div>
+            </a>
+            <a class="pn-jump-card" href="#sao-luu-cloud">
+              <div class="pn-jump-thumb"><img src="./assets/v1015_ui_sao_luu_cloud.webp" alt="Giao diện Sao Lưu Lên Cloud" width="1280" height="720" /></div>
+              <div class="pn-jump-meta"><strong>2. Sao Lưu Lên Cloud</strong><span>3 NV/máy · 10 lượt/ngày →</span></div>
+            </a>
+            <a class="pn-jump-card" href="#khoi-phuc-chuyen-may">
+              <div class="pn-jump-thumb"><img src="./assets/v1015_ui_khoi_phuc_cloud.webp" alt="Giao diện Khôi Phục và Chuyển Máy" width="1280" height="720" /></div>
+              <div class="pn-jump-meta"><strong>3. Khôi Phục &amp; Đổi Máy</strong><span>Từ máy, USB hoặc Cloud →</span></div>
+            </a>
+            <a class="pn-jump-card" href="#luu-y-lam-dung">
+              <div class="pn-jump-thumb"><img src="./assets/v1015_banner_sao_luu.webp" alt="5 lưu ý để sao lưu đúng cách" width="1600" height="680" /></div>
+              <div class="pn-jump-meta"><strong>4. 5 Lỗi Hay Gặp</strong><span>Cách làm đúng tránh mất đồ →</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SƠ ĐỒ 3 LUỒNG THAO TÁC CHUẨN (/graphify) -->
+    <section id="so-do-thao-tac" class="section section-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Sơ đồ từng bước · Nhìn 10 giây làm đúng ngay</span>
+            <h2 class="sec-title">3 Luồng Thao Tác Sao Lưu &amp; Chuyển Máy Chuẩn Nhất</h2>
+            <p class="sec-desc">Chỉ cần nhớ đúng 2 chỗ: <strong>Sao lưu</strong> làm ở trong game (<code>Hỗ Trợ › Sao Lưu</code>), còn <strong>Lấy lại / Chuyển máy</strong> làm ở ngoài màn hình <strong>Đăng nhập › Khôi Phục Nhân Vật</strong>.</p>
+          </div>
+        </div>
+
+        <div class="flow-board" data-reveal>
+          <div class="flow-track is-jade">
+            <div class="flow-track-head">
+              <div class="flow-track-title">Luồng 1 · Thiết Lập 1 Lần Để Tự Động Lưu Trên Máy</div>
+              <span class="flow-track-tag">Trong game · Không cần mạng</span>
+            </div>
+            <div class="flow-steps">
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 1</span>
+                <strong>Vào nhân vật cần lưu</strong>
+                <span>Mở bảng <strong>Hỗ Trợ</strong> rồi bấm tab <strong>Sao Lưu</strong> ở cột bên trái.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 2</span>
+                <strong>Bấm Đổi nơi lưu (1 lần)</strong>
+                <span>Trên PC chọn ổ <strong>D:\</strong>, <strong>E:\</strong> hoặc USB (tránh ổ C:) để cài lại Win vẫn còn nguyên file.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 3</span>
+                <strong>Giữ Tự động đang Bật</strong>
+                <span>Chọn chu kỳ <strong>15 / 30 / 60 phút</strong>. Game tự lưu định kỳ, lúc thoát game, trước Chuyển Sinh &amp; trước cập nhật.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 4</span>
+                <strong>Lưu tay bất cứ lúc nào</strong>
+                <span>Vừa nhặt đồ VIP? Bấm <strong>Sao lưu ngay</strong> hoặc gõ <code>/luunhanvat</code> ở khung chat là lưu tức thì.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flow-track is-gold">
+            <div class="flow-track-head">
+              <div class="flow-track-title">Luồng 2 · Sao Lưu Lên Cloud &amp; Cất Mã Chuyển Máy</div>
+              <span class="flow-track-tag">Trong game · Miễn phí 10 lượt/ngày</span>
+            </div>
+            <div class="flow-steps">
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 1</span>
+                <strong>Mở Sao lưu lên Cloud ›</strong>
+                <span>Trong tab <strong>Sao Lưu</strong>, bấm nút <strong>Sao lưu lên Cloud ›</strong> ở góc dưới phải.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 2</span>
+                <strong>Bấm Sao lưu nhân vật</strong>
+                <span>Đẩy đúng nhân vật đang chơi lên Cloud. Nếu trùng tên, bản mới sẽ tự cập nhật đè bản cũ.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 3</span>
+                <strong>Chép Mã chuyển máy</strong>
+                <span>Bấm <strong>Sao chép</strong> rồi tự gửi vào Zalo / Ghi chú — có mã này thì đổi máy nào cũng lấy về được.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Khi đủ 3/3</span>
+                <strong>Dọn chỗ bằng nút Xóa</strong>
+                <span>Cloud chứa tối đa <strong>3 nhân vật/máy</strong>. Muốn lưu thêm, bấm <strong>Xóa</strong> 2 lần trên 1 nhân vật cũ (0 tốn lượt).</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flow-track is-cyan">
+            <div class="flow-track-head">
+              <div class="flow-track-title">Luồng 3 · Khôi Phục &amp; Mang Nhân Vật Sang Máy Mới</div>
+              <span class="flow-track-tag">Ở màn Đăng nhập · Tự điền tài khoản</span>
+            </div>
+            <div class="flow-steps">
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 1</span>
+                <strong>Bấm Khôi Phục Nhân Vật</strong>
+                <span>Ngay dưới khung Đăng nhập, bấm nút xanh <strong>Khôi Phục Nhân Vật</strong>.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 2</span>
+                <strong>Chọn Trên máy hoặc Trên Cloud</strong>
+                <span><strong>Trên máy:</strong> chọn bản lưu sẵn hoặc bấm <em>Chọn file khác…</em> (USB/Zalo). <strong>Trên Cloud:</strong> bấm tab <em>Trên Cloud</em>.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 3</span>
+                <strong>Dán mã (khi sang máy mới)</strong>
+                <span>Trên máy cũ để trống ô mã là tự hiện danh sách. Trên máy mới: dán <strong>Mã chuyển máy</strong> rồi bấm <strong>Tìm</strong>.</span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-step-k">Bước 4</span>
+                <strong>Tải về &amp; đăng nhập ngay</strong>
+                <span>Bấm <strong>Khôi phục bản này</strong> hoặc <strong>Tải về máy</strong> (0 tốn lượt). Game tự điền sẵn Tài khoản &amp; Mật khẩu!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HƯỚNG DẪN CHI TIẾT TỪNG MÀN HÌNH -->
+    <section id="huong-dan-chi-tiet" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Nhìn đúng từng nút bấm · Bấm ảnh để phóng to</span>
+            <h2 class="sec-title">Hướng Dẫn Chi Tiết Từng Bước Cho Người Chơi</h2>
+          </div>
+        </div>
+
+        <!-- 1. SAO LƯU TẠI MÁY -->
+        <article id="sao-luu-may" class="pn-spread hf-lit-card" data-reveal>
+          <div class="pn-spread-head">
+            <div>
+              <span class="chap-num">Bước 1 · Sao Lưu Trên Máy (Không Cần Mạng)</span>
+              <h3>Tự Động Lưu Từng Nhân Vật, Đổi Ổ An Toàn &amp; Quay Về Mốc Cũ</h3>
+              <p>Phù hợp để bảo vệ công sức cày cuốc hằng ngày — mỗi nhân vật được lưu thành file riêng, quay về mốc cũ của nhân vật này sẽ không làm ảnh hưởng nhân vật khác.</p>
+            </div>
+          </div>
+
+          <figure class="pn-shot" style="margin:0;">
+            <button class="pn-shot-btn" type="button" data-lightbox-src="./assets/v1015_ui_sao_luu_may.webp" data-lightbox-cap="Minh họa màn Hỗ Trợ › Sao Lưu trong game với 4 vùng thao tác đánh số 1–4">
+              <span class="pn-shot-step">Trong Game · Hỗ Trợ › Sao Lưu</span>
+              <img src="./assets/v1015_ui_sao_luu_may.webp" alt="Minh họa giao diện Hỗ Trợ Sao Lưu tại máy với 4 vùng thao tác đánh số" width="1280" height="720" loading="eager" />
+              <span class="zoom-hint">Phóng to</span>
+            </button>
+            <figcaption class="pn-shot-cap"><strong>Thứ tự nên làm:</strong> Bấm <strong>Đổi nơi lưu</strong> chọn ổ D:/E: (1 lần duy nhất) → giữ <strong>Tự động Bật</strong> → khi cần lưu gấp bấm <strong>Sao lưu ngay</strong> hoặc gõ <code>/luunhanvat</code>.</figcaption>
+          </figure>
+
+          <div class="pn-points-3">
+            <div class="pn-point">
+              <span class="pn-point-k">Tách Riêng Từng Nhân Vật</span>
+              <strong>An toàn khi chơi nhiều nhân vật</strong>
+              <p>Bản lưu <strong>Tự động</strong>, <strong>Thoát game</strong>, <strong>Sao lưu ngay</strong> và <strong>Trước Chuyển Sinh</strong> đều lưu riêng nhân vật đang chơi — bấm <strong>Load save</strong> chỉ khôi phục đúng nhân vật đó.</p>
+            </div>
+            <div class="pn-point">
+              <span class="pn-point-k">Quay Về Mốc Cũ</span>
+              <strong>Bấm Load save ngay trong game</strong>
+              <p>Chọn mốc thời gian muốn quay về → bấm <strong>Load save</strong> → xem cấp độ đối chiếu → bấm <strong>Load save ngay</strong>. Game tự đưa về màn Đăng nhập và nạp bản đó liền.</p>
+            </div>
+            <div class="pn-point">
+              <span class="pn-point-k">Dọn Bản Lưu An Toàn</span>
+              <strong>Bấm Xóa 2 lần chống bấm nhầm</strong>
+              <p>Bấm <strong>Xóa</strong> lần 1 để xác nhận, bấm lại đúng dòng đó trong <strong>3 giây</strong> mới xóa thật. Bạn cũng có thể bấm <strong>Mở thư mục</strong> để chép file <code>.kvghsave</code> ra USB.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. SAO LƯU LÊN CLOUD -->
+        <article id="sao-luu-cloud" class="pn-spread hf-lit-card" data-reveal>
+          <div class="pn-spread-head">
+            <div>
+              <span class="chap-num">Bước 2 · Sao Lưu Lên Cloud (Đám Mây Miễn Phí)</span>
+              <h3>Cất An Toàn Tới 3 Nhân Vật Lên Cloud &amp; Chép Mã Chuyển Máy</h3>
+              <p>Lớp bảo vệ thứ hai giúp bạn không bao giờ mất nhân vật ngay cả khi hỏng ổ cứng, mất điện thoại hay chuyển sang máy tính mới.</p>
+            </div>
+          </div>
+
+          <figure class="pn-shot" style="margin:0;">
+            <button class="pn-shot-btn" type="button" data-lightbox-src="./assets/v1015_ui_sao_luu_cloud.webp" data-lightbox-cap="Minh họa màn Sao Lưu Lên Cloud: 3 nhân vật/máy, 10 lượt/ngày, nút Xóa 2 nhịp và Mã chuyển máy">
+              <span class="pn-shot-step">Trong Game · Sao Lưu › Sao Lưu Lên Cloud</span>
+              <img src="./assets/v1015_ui_sao_luu_cloud.webp" alt="Minh họa giao diện Sao Lưu Lên Cloud với 4 bước đánh số" width="1280" height="720" loading="lazy" />
+              <span class="zoom-hint">Phóng to</span>
+            </button>
+            <figcaption class="pn-shot-cap"><strong>Thứ tự nên làm:</strong> Vào đúng nhân vật cần cất → bấm <strong>Sao lưu nhân vật</strong> → bấm <strong>Sao chép</strong> cạnh dòng <strong>Mã chuyển máy</strong> để gửi cất vào Zalo / Ghi chú.</figcaption>
+          </figure>
+
+          <div class="pn-points-3">
+            <div class="pn-point">
+              <span class="pn-point-k">Miễn Phí Hằng Ngày</span>
+              <strong>10 lượt lưu mỗi ngày · Hồi lúc 00:00</strong>
+              <p>Mỗi ngày có <strong>10 lượt sao lưu Cloud miễn phí</strong>. Nên bấm lưu lại sau mỗi lần lên cấp lớn, Chuyển Sinh hoặc đập xong trang bị ưng ý.</p>
+            </div>
+            <div class="pn-point">
+              <span class="pn-point-k">Tối Đa 3 Nhân Vật/Máy</span>
+              <strong>Trùng tên tự cập nhật · Xóa 0 tốn lượt</strong>
+              <p>Lưu nhân vật đã có trên Cloud sẽ tự ghi đè bản mới nhất. Khi đủ <strong>3/3</strong> muốn lưu nhân vật khác, bấm <strong>Xóa</strong> 2 lần (0 tốn lượt) để trống chỗ.</p>
+            </div>
+            <div class="pn-point">
+              <span class="pn-point-k">Mã Chuyển Máy</span>
+              <strong>Chìa khóa mang nhân vật sang máy mới</strong>
+              <p>Mỗi máy có 1 <strong>Mã chuyển máy</strong> cố định. Hãy bấm <strong>Sao chép</strong> cất sẵn — sau này đổi PC hay đổi điện thoại chỉ cần nhập mã này là lấy lại trọn vẹn.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. KHÔI PHỤC & CHUYỂN MÁY -->
+        <article id="khoi-phuc-chuyen-may" class="pn-spread hf-lit-card" data-reveal>
+          <div class="pn-spread-head">
+            <div>
+              <span class="chap-num">Bước 3 · Khôi Phục &amp; Chuyển Máy Tại Màn Đăng Nhập</span>
+              <h3>Lấy Lại Nhân Vật Từ Máy, Từ File USB Hoặc Từ Cloud Trong Vài Giây</h3>
+              <p>Khi muốn lấy lại bản lưu cũ hoặc mang nhân vật sang thiết bị mới, chỉ cần mở nút <strong>Khôi Phục Nhân Vật</strong> ngay dưới khung Đăng nhập.</p>
+            </div>
+          </div>
+
+          <div class="pn-photo-grid-2">
+            <figure class="pn-shot" style="margin:0;">
+              <button class="pn-shot-btn" type="button" data-lightbox-src="./assets/v1015_ui_khoi_phuc_may.webp" data-lightbox-cap="Cách A: Khôi phục từ danh sách Trên máy hoặc bấm Chọn file khác… để lấy file .kvghsave từ USB / Zalo">
+                <span class="pn-shot-step">Cách A · Tab Trên Máy / File USB</span>
+                <img src="./assets/v1015_ui_khoi_phuc_may.webp" alt="Minh họa màn Đăng nhập Khôi Phục Nhân Vật tab Trên máy" width="1280" height="720" loading="lazy" />
+                <span class="zoom-hint">Phóng to</span>
+              </button>
+              <figcaption class="pn-shot-cap"><strong>Tab Trên máy:</strong> Chọn bản lưu có sẵn → xem trước tên nhân vật &amp; cấp độ → bấm <strong>Khôi phục bản này</strong> (hoặc bấm <strong>Chọn file khác…</strong> nếu chép file <code>.kvghsave</code> từ USB).</figcaption>
+            </figure>
+
+            <figure class="pn-shot" style="margin:0;">
+              <button class="pn-shot-btn" type="button" data-lightbox-src="./assets/v1015_ui_khoi_phuc_cloud.webp" data-lightbox-cap="Cách B: Chuyển sang tab Trên Cloud, để trống mã (cùng máy) hoặc dán Mã chuyển máy (máy khác) rồi bấm Tải về máy">
+                <span class="pn-shot-step">Cách B · Tab Trên Cloud / Chuyển Máy</span>
+                <img src="./assets/v1015_ui_khoi_phuc_cloud.webp" alt="Minh họa màn Đăng nhập Khôi Phục Nhân Vật tab Trên Cloud" width="1280" height="720" loading="lazy" />
+                <span class="zoom-hint">Phóng to</span>
+              </button>
+              <figcaption class="pn-shot-cap"><strong>Tab Trên Cloud:</strong> Cùng máy để trống ô mã là tự hiện; đổi máy mới thì dán <strong>Mã chuyển máy</strong> → bấm <strong>Tìm</strong> → chọn nhân vật → bấm <strong>Tải về máy</strong> (0 tốn lượt).</figcaption>
+            </figure>
+          </div>
+
+          <div class="pn-tip-bar">
+            <strong>Tự điền sẵn đăng nhập cực tiện:</strong> Khôi phục hoặc tải từ Cloud xong, game tự động điền sẵn đúng <strong>Tài khoản &amp; Mật khẩu</strong> của nhân vật đó — bạn chỉ cần bấm <strong>Quay lại</strong> rồi vào game chiến ngay!
+          </div>
+
+          <div class="pn-warn-bar">
+            <strong>Lưu ý khi chuyển sang máy mới:</strong> Sao lưu Cloud chuyển trọn vẹn <strong>nhân vật, cấp độ, trang bị, túi đồ, vàng và nhiệm vụ</strong>; riêng gói Mở Khóa Trọn Đời / Quyền GM vẫn gắn theo từng thiết bị đang chơi.
+          </div>
+        </article>
+
+        <!-- 4. 5 SAI LẦM HAY GẶP & CÁCH LÀM ĐÚNG -->
+        <article id="luu-y-lam-dung" class="pn-spread hf-lit-card" data-reveal>
+          <div class="pn-spread-head">
+            <div>
+              <span class="chap-num">Bước 4 · Mẹo Nhỏ Tránh Sai Sót</span>
+              <h3>5 Sai Lầm Hay Gặp Khi Sao Lưu &amp; Cách Làm Đúng</h3>
+              <p>Đọc nhanh 5 tình huống phổ biến nhất dưới đây để thao tác trơn tru, không bao giờ gặp cảnh tìm không thấy nhân vật hay bị báo đầy ô.</p>
+            </div>
+          </div>
+
+          <figure class="pn-shot" style="margin:0;">
+            <button class="pn-shot-btn is-wide" type="button" data-lightbox-src="./assets/v1015_banner_sao_luu.webp" data-lightbox-cap="Tóm tắt tính năng Sao Lưu Nhân Vật — Kiếm Võng Giang Hồ Ver. 1.0.15">
+              <span class="pn-shot-step">Tổng Quan Sao Lưu Ver. 1.0.15</span>
+              <img src="./assets/v1015_banner_sao_luu.webp" alt="Banner tổng quan tính năng Sao Lưu Nhân Vật Ver. 1.0.15" width="1600" height="680" loading="lazy" />
+              <span class="zoom-hint">Phóng to</span>
+            </button>
+          </figure>
+
+          <div class="pitfall-list" aria-label="5 sai lầm hay gặp khi sao lưu và cách làm đúng">
+            <div class="pitfall-row">
+              <div class="pitfall-bad"><span class="obsolete-badge">Tránh làm</span><strong>Để bản lưu trong ổ C:\ hoặc ngay thư mục cài game.</strong> Nếu cài lại Windows hoặc xóa nhầm thư mục game sẽ mất luôn bản lưu trên máy.</div>
+              <div class="pitfall-good"><span class="new-replace-badge">Làm đúng</span>Bấm <strong>Đổi nơi lưu</strong> sang ổ <strong>D:\</strong>, <strong>E:\</strong> hoặc <strong>USB</strong>, đồng thời bấm lưu thêm 1 bản lên <strong>Cloud</strong> để có 2 lớp bảo vệ.</div>
+            </div>
+
+            <div class="pitfall-row">
+              <div class="pitfall-bad"><span class="obsolete-badge">Tránh làm</span><strong>Đẩy nhân vật lên Cloud nhưng quên chép Mã chuyển máy.</strong> Lúc đổi điện thoại hoặc máy tính mới sẽ không có mã để tra danh sách.</div>
+              <div class="pitfall-good"><span class="new-replace-badge">Làm đúng</span>Ngay sau khi sao lưu Cloud, bấm <strong>Sao chép</strong> và gửi tin nhắn tự lưu vào <strong>Zalo (Cloud của tôi)</strong> hoặc Ghi chú cá nhân.</div>
+            </div>
+
+            <div class="pitfall-row">
+              <div class="pitfall-bad"><span class="obsolete-badge">Tránh làm</span><strong>Mở 2 cửa sổ game (Song Khai) cùng lúc rồi bấm Load save.</strong> Cửa sổ phụ còn đang online khiến game chưa thể nạp ngay bản lưu.</div>
+              <div class="pitfall-good"><span class="new-replace-badge">Làm đúng</span>Đóng bớt cửa sổ phụ trước, chỉ giữ 1 cửa sổ game rồi bấm <strong>Load save</strong> hoặc <strong>Khôi Phục Nhân Vật</strong> tại màn Đăng nhập.</div>
+            </div>
+
+            <div class="pitfall-row">
+              <div class="pitfall-bad"><span class="obsolete-badge">Tránh làm</span><strong>Tải thêm nhân vật thứ 4 vào một tài khoản đã đủ 3/3 nhân vật khác tên.</strong> Mỗi tài khoản chỉ chứa tối đa 3 ô nên game sẽ báo đầy.</div>
+              <div class="pitfall-good"><span class="new-replace-badge">Làm đúng</span>Xóa bớt 1 nhân vật không chơi trong tài khoản đó rồi tải lại. <em>(Nếu nhân vật tải về trùng tên với nhân vật đang có thì game tự ghi đè luôn, không cần xóa!)</em></div>
+            </div>
+
+            <div class="pitfall-row">
+              <div class="pitfall-bad"><span class="obsolete-badge">Tránh làm</span><strong>Cloud đã đủ 3/3 nhân vật nhưng vẫn bấm lưu thêm nhân vật thứ 4.</strong> Hệ thống giữ tối đa 3 nhân vật/máy trên Cloud.</div>
+              <div class="pitfall-good"><span class="new-replace-badge">Làm đúng</span>Trong màn <strong>Sao lưu lên Cloud</strong>, bấm nút <strong>Xóa</strong> 2 lần (trong 3 giây) trên 1 nhân vật không cần nữa — xóa <strong>0 tốn lượt</strong> rồi bấm lưu nhân vật mới.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÁCH CẬP NHẬT + CẨM NANG + CÁC BẢN CẬP NHẬT TRƯỚC -->
+    <section id="cap-nhat-va-cam-nang" class="section section-alt">
+      <div class="wrap">
+        <div class="update-panel" data-reveal>
+          <div>
+            <span class="sec-kicker">Cập nhật nhẹ · Giữ nguyên 100% nhân vật</span>
+            <h2 class="sec-title">Cách Lên Bản Ver. 1.0.15 Trong 1 Phút</h2>
+            <div class="steps">
+              <div class="step">
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Trên máy tính (PC): chỉ cần mở lại game</strong>
+                  <p>Game tự tải bản cập nhật nhẹ lên <strong>Ver. 1.0.15</strong> (không tải lại gói đồ họa nặng) và giữ nguyên <strong>100% nhân vật, trang bị, vàng</strong>.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Trên Android &amp; Google Play: mở lại ứng dụng hoặc cập nhật CH Play</strong>
+                  <p>Bản <strong>Android Ver. 1.0.15</strong> đã đồng bộ cùng PC — không cần gỡ cài đặt cũ, mở game là tự cập nhật an toàn.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Vào game làm ngay 2 bước bảo vệ</strong>
+                  <p>Mở <strong>Hỗ Trợ › Sao Lưu</strong> → bấm <strong>Đổi nơi lưu</strong> sang ổ D:/E: (trên PC) → bấm <strong>Sao lưu lên Cloud › Sao lưu nhân vật</strong> và <strong>Sao chép Mã chuyển máy</strong>.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="dl-box" aria-label="Thông tin bản cập nhật 1.0.15">
+            <div>
+              <span class="seal-tag" style="margin-bottom:14px;">Thông Tin Bản Cập Nhật</span>
+              <div class="dl-specs">
+                <div><span>Phiên bản</span><code>Ver. 1.0.15</code></div>
+                <div><span>Ngày ra mắt</span><code>02/12/2026</code></div>
+                <div><span>Máy tính (PC)</span><code>Đã phát hành</code></div>
+                <div><span>Android &amp; CH Play</span><code>Đã phát hành</code></div>
+                <div><span>Lưu Cloud miễn phí</span><code>3 NV · 10 lượt/ngày</code></div>
+                <div><span>Nhân vật &amp; đồ</span><code>Giữ nguyên 100%</code></div>
+              </div>
+            </div>
+            <a class="btn btn-gold" href="./index.html#download">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Về Trang Tải Game Chính Thức
+            </a>
+          </aside>
+        </div>
+
+        <div style="margin-top:34px;" data-reveal>
+          <span class="sec-kicker">Cẩm nang hữu ích cho người chơi</span>
+          <h2 class="sec-title" style="margin-bottom:6px;">Xem Thêm Hướng Dẫn Có Ảnh Thật Trong Game</h2>
+          <div class="pn-guide-strip">
+            <a class="pn-guide-link" href="../guide/the-gioi.html"><strong>Chọn 3 Thế Giới Phù Hợp</strong><span>Phàm · Linh · Tiên, đổi tự do →</span></a>
+            <a class="pn-guide-link" href="../guide/cuong-hoa.html"><strong>Cường Hóa &amp; 28 Nguyên Liệu</strong><span>Bấm ảnh xem chỗ cày &amp; mua rẻ →</span></a>
+            <a class="pn-guide-link" href="../guide/kham-tach-da.html"><strong>Khảm Đá, 9 Loại Lỗ &amp; Tách 1–14</strong><span>Mẹo tách ngọc bảo toàn 100% →</span></a>
+            <a class="pn-guide-link" href="../guide/vat-pham-tieu-hao.html"><strong>Tiên Thảo Lộ &amp; 28 Tiêu Hao</strong><span>4 cách ×2/×3 EXP &amp; thuốc 15p →</span></a>
+          </div>
+        </div>
+
+        <div style="margin-top:38px;" data-reveal>
+          <span class="sec-kicker">Giữ các bản cập nhật gần nhất — mục cũ đã được thay thế sẽ gạch ngang</span>
+          <h2 class="sec-title" style="margin-bottom:14px;">Các Bản Cập Nhật Trước Đó</h2>
+          <div class="pn-history">
+            <details class="pn-release">
+              <summary>
+                <span class="pn-rel-title"><span class="pn-mini-badge">VER. 1.0.14</span><strong>Đại Chiến Chiến Trường 50v50, Võ Đài Liên Đấu 24/7 &amp; Vận Tiêu Long Môn</strong></span>
+                <span class="pn-mini-badge">01/12/2026</span>
+              </summary>
+              <div class="pn-rel-body">
+                <ul>
+                  <li><strong>Võ Đài Liên Đấu 1v1 · 3v3 · 5v5:</strong> Mở cửa 24/7 ngay tại bảng Chiến Trường, cân chỉ số công bằng và có Liên Đấu Bảng Top 50.</li>
+                  <li><strong>4 Chiến Trường Tống Kim 50 đấu 50:</strong> Thêm Đại Lý Chiến Trường, Bảng Xếp Hạng trực tiếp, ×2 Công Huân trận đầu ngày và Quà Đua Top Tuần.</li>
+                  <li><strong>Vận Tiêu Long Môn, Giờ Vàng ×1,5 &amp; Tẩy Tủy Kinh +300:</strong> 3 chuyến/ngày, nâng cấp diện mạo sắc nét Tiên Nhân &amp; Quảng Hàn Tiên Nữ.</li>
+                </ul>
+                <p style="margin:12px 0 0;"><a href="./patch-notes.html" style="color:var(--gold-bright);text-decoration:underline;">Xem trang giới thiệu Bản Ver. 1.0.14 →</a></p>
+              </div>
+            </details>
+
+            <details class="pn-release">
+              <summary>
+                <span class="pn-rel-title"><span class="pn-mini-badge">VER. 1.0.13</span><strong>Đại Bản Cập Nhật Tam Giới (Phàm · Linh · Tiên)</strong></span>
+                <span class="pn-mini-badge">29/11/2026</span>
+              </summary>
+              <div class="pn-rel-body">
+                <ul>
+                  <li><strong>Hệ Thống 3 Thế Giới:</strong> Tự do chuyển đổi giữa <em>Phàm Giới · Linh Giới · Tiên Giới</em> không mất đồ; <del class="obsolete-txt">giới hạn khóa Lạc Diệp Cổ Lâm / Hoa Sơn / Hư Vô theo Thế Giới</del> <span class="new-replace-badge">Đã mở</span> cả 3 bản đồ nay mở tự do cho cả 3 Thế Giới.</li>
+                  <li><strong>Vòng Quay Thiên Cơ 12 Chủ Đề:</strong> Cơ hội trúng <em>1.000 Vạn Vàng Không Khóa</em>, <em>Bộ 7 Vũ Khí Thần Long</em> và <em>8 Tuyệt Kỹ Tiên Nhân</em>.</li>
+                  <li><strong>Bảo Vệ Nhân Vật:</strong> <del class="obsolete-txt">Chỉ tự lưu dự phòng ngầm trong máy (chưa có Sao Lưu Cloud)</del> <span class="new-replace-badge">Nâng cấp 1.0.15</span> đã nâng cấp lên Sao Lưu Từng Nhân Vật &amp; Cloud ở trên.</li>
+                </ul>
+                <p style="margin:12px 0 0;"><a href="./index.html#chapters" style="color:var(--gold-bright);text-decoration:underline;">Xem trang giới thiệu Bản Tam Giới →</a></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Phiên bản Offline PC &amp; Android.</div>
+      <div class="footer-links">
+        <a href="./index.html">Trang Chủ</a>
+        <a href="./v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./patch-notes.html">Cập Nhật 1.0.14</a>
+        <a href="../guide/">Cẩm Nang Tân Thủ</a>
+        <a href="../privacy-policy.html">Chính sách quyền riêng tư</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="align-self:center;font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
