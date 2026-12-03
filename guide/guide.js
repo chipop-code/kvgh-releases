@@ -118,6 +118,17 @@
       date: 'PvP 50v50'
     },
     {
+      slug: 'sao-luu-nhan-vat',
+      href: '../updates/v1-0-15.html',
+      cat: 'the-gioi',
+      catLabel: 'Thế Giới & SimBot',
+      tag: 'Mới 1.0.15',
+      title: 'Hướng Dẫn Sao Lưu & Chuyển Máy Nhân Vật (Tại Máy & Cloud Miễn Phí)',
+      desc: 'Chỉ 3 bước cất nhân vật an toàn trên máy & lên Cloud miễn phí (3 nhân vật/máy · 10 lượt/ngày), cách lấy Mã chuyển máy / HWID và khôi phục khi đổi điện thoại, đổi PC hoặc cài lại game bằng ảnh chụp thật.',
+      img: '../updates/assets/v1015_real_cloud_saved.webp',
+      date: 'Ver. 1.0.15'
+    },
+    {
       slug: 'simbot-pk.html',
       cat: 'the-gioi',
       catLabel: 'Thế Giới & SimBot',
@@ -166,6 +177,7 @@
 
   /* 3. Hub Directory: Featured 3-Card Deck + Category Filter + Horizontal Feed (index.html) */
   const fold = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const articleHref = (a) => a.href || `./${a.slug}`;
   const featMount = document.getElementById('featured-deck');
   const feedMount = document.getElementById('hub-feed');
   const hubSearch = document.getElementById('hub-search');
@@ -173,7 +185,7 @@
 
   if (featMount) {
     featMount.innerHTML = GUIDE_ARTICLES.filter((a) => a.featured).map((a) => `
-      <a class="feat-card" href="./${a.slug}">
+      <a class="feat-card" href="${articleHref(a)}">
         <div class="feat-thumb"><img src="${a.img}" alt="${a.title}" width="1280" height="720" loading="eager" /></div>
         <div class="feat-body">
           <h2>${a.title}</h2>
@@ -196,11 +208,11 @@
         return tokens.every((tk) => hay.includes(tk));
       });
       if (!rows.length) {
-        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>cường hóa</code>, <code>tẩy luyện</code>, <code>dã tẩu</code>, <code>vàng</code>, <code>hoa sơn</code>, <code>tống kim</code>, <code>phàm giới</code>.</div>`;
+        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>sao lưu</code>, <code>chuyển máy</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>, <code>hoa sơn</code>, <code>tống kim</code>.</div>`;
         return;
       }
       feedMount.innerHTML = rows.map((a) => `
-        <a class="feed-card" href="./${a.slug}">
+        <a class="feed-card" href="${articleHref(a)}">
           <div class="feed-thumb"><img src="${a.img}" alt="${a.title}" width="1280" height="720" loading="lazy" /></div>
           <div class="feed-content">
             <h3>${a.title}</h3>
@@ -312,7 +324,7 @@
     const others = GUIDE_ARTICLES.filter((a) => a.slug !== curSlug && (!curItem || a.cat !== curItem.cat));
     const picks = [...siblings, ...others].slice(0, 6);
     relatedRail.innerHTML = picks.map((a) => `
-      <a class="rail-card" href="./${a.slug}">
+      <a class="rail-card" href="${articleHref(a)}">
         <div class="rail-thumb"><img src="${a.img}" alt="${a.title}" width="320" height="200" loading="lazy" /></div>
         <div>
           <div class="rail-card-title">${a.title}</div>
