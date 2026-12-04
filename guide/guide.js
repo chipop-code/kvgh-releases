@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 12 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 15 Focused Guide Pages */
   const GUIDE_ARTICLES = [
     {
       slug: 'the-gioi.html',
@@ -103,7 +103,7 @@
       catLabel: 'Trang Bị & Rèn',
       tag: '28 Tiêu Hao',
       title: 'Tiên Thảo Lộ & Toàn Bộ Vật Phẩm Tiêu Hao Kiếm Ở Đâu? (Ảnh Thật Bấm Nhảy)',
-      desc: 'Giải đáp Tiên Thảo Lộ bản 1.0.13, 4 cách nhân đôi/nhân ba EXP, chỗ mua rẻ nhất 5 cấp thuốc máu/nội/dài hạn 15 phút, 16 hoàn buff, Phong Hành Tiêu Dao Tán, Thiết La Hán, Bát Nhã, Tẩy Tủy Kinh, Thần Hành Phù Vô Hạn, Vé Bí Cảnh & Tàng Bảo Đồ.',
+      desc: 'Giải đáp Tiên Thảo Lộ & Tiên Thảo Lộ Đặc Hiệu, 4 cách nhân đôi/nhân ba EXP, chỗ mua rẻ nhất 5 cấp thuốc máu/nội/dài hạn 15 phút, 16 hoàn buff, Phong Hành Tiêu Dao Tán, Thiết La Hán, Bát Nhã, Tẩy Tủy Kinh, Thần Hành Phù Vô Hạn, Vé Bí Cảnh & Tàng Bảo Đồ.',
       img: './assets/guide_hud_controls_real.webp',
       date: 'Có ảnh thật'
     },
@@ -113,7 +113,7 @@
       catLabel: 'Phó Bản & PK',
       tag: '4 Chiến Trường',
       title: 'Hệ Thống Chiến Trường Tống Kim 50v50: 4 Bản Đồ, 6 Quân Hàm & Quà Top Tuần',
-      desc: 'Đã nâng cấp từ 25v25 lên 4 Chiến Trường 50v50 (Cổ Mạc · Băng Nguyên · Thanh Liên · Đại Lý), mở mỗi 30 phút, có Bảng Xếp Hạng trực tiếp, ×2 trận đầu ngày & Quà Đua Top Tuần.',
+      desc: '4 Chiến Trường Tống Kim 50v50 (Cổ Mạc · Băng Nguyên · Thanh Liên · Đại Lý), mở mỗi 30 phút, có Bảng Xếp Hạng trực tiếp, ×2 trận đầu ngày & Quà Đua Top Tuần.',
       img: './assets/world_linh_gioi.webp',
       date: 'PvP 50v50'
     },
@@ -139,12 +139,22 @@
       date: 'Tương tác'
     },
     {
+      slug: 'san-boss-vat-pham-quy.html',
+      cat: 'phoban-pk',
+      catLabel: 'Phó Bản & PK',
+      tag: '65 Món Hiếm 1%',
+      title: 'Săn Boss & Phó Bản: Danh Sách 65 Vật Phẩm Quý Rớt Cố Định 1%',
+      desc: 'Bảng tra đủ 65 món rớt từ Boss Hoàng Kim (Map 70+ / 100+) và Vượt Phó Bản: Mảnh Bổ Thiên Thạch, Chất Tách 7–14, Kết Tinh Bậc 11–14, Tiên Thảo Lộ Đặc Hiệu, Thiên Sơn Ngọc Lộ, Danh Hiệu & Tàn Phiên Boss.',
+      img: '../updates/assets/ingame_vong_quay_12bg.webp',
+      date: 'Cập nhật mới'
+    },
+    {
       slug: 'pho-ban.html',
       cat: 'phoban-pk',
       catLabel: 'Phó Bản & PK',
       tag: 'Hoạt Động',
       title: '5 Đại Phó Bản (Bán Nguyệt, Sa Mạc, Thông Thiên Tháp, Phong Lăng Độ), Phúc Lợi & Quà Hồi Hương',
-      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long (5570), leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Phúc Lợi 3 Tab, Quà Hồi Hương ×2 EXP & Vòng Quay Thiên Cơ.',
+      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long (5570), leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Điểm Danh nhận đủ 4 Thẻ VIP 7 ngày, 65 vật phẩm hiếm 1% khi vượt phó bản, Quà Hồi Hương ×2 EXP & Vòng Quay Thiên Cơ.',
       img: '../updates/assets/ingame_phuc_loi_7day.webp',
       date: 'Phúc lợi'
     }
@@ -384,24 +394,56 @@
     renderWx('kim');
   }
 
-  /* 8. Clickable Material Group Filter (cuong-hoa.html) */
-  const matFilterBtns = Array.from(document.querySelectorAll('[data-mat-filter]'));
-  const matTiles = Array.from(document.querySelectorAll('[data-mat-group]'));
-  if (matFilterBtns.length && matTiles.length) {
-    matFilterBtns.forEach((btn) => {
+  /* 8. Clickable Material Group Filter & Live Shelf Search */
+  document.querySelectorAll('.mat-shelf-wrap').forEach((wrap) => {
+    const filterBtns = Array.from(wrap.querySelectorAll('[data-mat-filter]'));
+    const tiles = Array.from(wrap.querySelectorAll('[data-mat-group]'));
+    const searchInput = wrap.querySelector('[data-mat-search]');
+    const grid = wrap.querySelector('.mat-shelf-grid');
+    if (!tiles.length) return;
+
+    let activeGroup = 'all';
+    let emptyEl = grid ? grid.querySelector('.mat-empty-msg') : null;
+    if (grid && !emptyEl) {
+      emptyEl = document.createElement('div');
+      emptyEl.className = 'mat-empty-msg';
+      emptyEl.hidden = true;
+      emptyEl.textContent = 'Không thấy vật phẩm khớp — thử xóa dấu hoặc gõ ngắn như: bổ thiên, tiên thảo, kết tinh, chất tách...';
+      grid.appendChild(emptyEl);
+    }
+
+    const applyFilter = () => {
+      const q = fold((searchInput?.value || '').trim());
+      const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+      let visibleCount = 0;
+      tiles.forEach((tile) => {
+        const matchGroup = activeGroup === 'all' || tile.getAttribute('data-mat-group') === activeGroup;
+        let matchText = true;
+        if (tokens.length) {
+          const hay = fold(`${tile.textContent} ${tile.getAttribute('data-mat-kw') || ''}`);
+          matchText = tokens.every((tk) => hay.includes(tk));
+        }
+        const show = matchGroup && matchText;
+        tile.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+      if (emptyEl) emptyEl.hidden = visibleCount > 0;
+    };
+
+    filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const g = btn.getAttribute('data-mat-filter') || 'all';
-        matFilterBtns.forEach((b) => {
+        activeGroup = btn.getAttribute('data-mat-filter') || 'all';
+        filterBtns.forEach((b) => {
           const on = b === btn;
           b.classList.toggle('active', on);
           b.setAttribute('aria-pressed', String(on));
         });
-        matTiles.forEach((tile) => {
-          tile.hidden = g !== 'all' && tile.getAttribute('data-mat-group') !== g;
-        });
+        applyFilter();
       });
     });
-  }
+
+    searchInput?.addEventListener('input', applyFilter);
+  });
 
   /* 9. Accessible Lightbox for All Clickable Figures */
   const lb = document.getElementById('lightbox');
