@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuyển Sinh 6 (Cấp 310) &amp; 4 Bí Kíp Võ Công Giáng Sinh · Ver. 1.0.16 — Kiếm Võng Giang Hồ</title>
+  <meta name="description" content="Hướng dẫn Chuyển Sinh 6 Lục Chuyển Kim Thân mở giới hạn Cấp 310 và bộ 4 Bí Kíp Võ Công Giáng Sinh: Túy Quyền 7 Thức, Xung Thiên · Lăng Không Ưng Vũ, Tảo Địa Toàn Phong, Địa Sát Phá Giáp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chuyển Sinh 6 (Cấp 310) &amp; 4 Bí Kíp Võ Công Giáng Sinh · Ver. 1.0.16" />
+  <meta property="og:description" content="Mở khóa Lục Chuyển Kim Thân Cấp 310 từ Mật Thư Chuyển Sinh và làm chủ bộ 4 Bí Kíp Giáng Sinh khống chế liên hoàn." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/updates/assets/v1016_cs6_ky_nang_noel.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261206" />
+  <style>
+    section[id] { scroll-margin-top: 84px; }
+    .v16-hero { min-height: 0; }
+    .v16-hero .hero-content { padding: 54px 0 46px; max-width: 780px; }
+    .v16-hero .hero-bg img { object-position: 70% 25%; opacity: 0.84; }
+    .v16-hero .hero-vignette {
+      background:
+        linear-gradient(95deg, rgba(8, 10, 14, 0.95) 0%, rgba(10, 12, 17, 0.82) 48%, rgba(10, 12, 17, 0.28) 78%, rgba(10, 12, 17, 0.4) 100%),
+        linear-gradient(180deg, rgba(11, 13, 16, 0.35) 0%, transparent 25%, rgba(11, 13, 16, 0.94) 100%);
+    }
+    .v16-panel {
+      padding: 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(19, 24, 33, 0.95), rgba(12, 16, 23, 0.97));
+      border: 1px solid var(--gold-line);
+      box-shadow: var(--shadow-deep);
+    }
+    .v16-panel + .v16-panel { margin-top: 22px; }
+    .v16-callout {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(212, 175, 90, 0.08);
+      border-left: 3px solid var(--gold-bright);
+      color: var(--ink-secondary);
+      font-size: 0.93rem;
+      line-height: 1.62;
+    }
+    .v16-callout.is-jade {
+      background: rgba(61, 122, 110, 0.14);
+      border-left-color: #52d6a3;
+    }
+    .v16-callout strong { color: var(--ink-primary); }
+    .v16-inline-link { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+    .v16-inline-link:hover { color: #fff6dc; }
+    .v16-tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .v16-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600;
+      background: rgba(212, 175, 90, 0.13); border: 1px solid var(--gold-line);
+      color: var(--gold-bright);
+    }
+    .v16-chip.is-jade {
+      background: rgba(72, 214, 154, 0.14); border-color: rgba(72, 214, 154, 0.42);
+      color: #8ff2c8;
+    }
+    .v16-chip.is-red {
+      background: rgba(184, 58, 45, 0.2); border-color: rgba(235, 117, 104, 0.48);
+      color: #ffb8b0;
+    }
+    .v16-list { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; color: var(--ink-secondary); font-size: 0.94rem; }
+    .v16-list li strong { color: var(--ink-primary); }
+    .v16-shot-card {
+      margin: 0; display: flex; flex-direction: column;
+      border-radius: var(--radius-md); overflow: hidden;
+      border: 1px solid rgba(212, 175, 90, 0.34); background: #0a0e14;
+    }
+    .v16-shot-btn {
+      position: relative; display: block; width: 100%; padding: 0; border: 0;
+      background: transparent; cursor: zoom-in; text-align: left;
+    }
+    .v16-shot-btn img {
+      display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+      object-fit: cover; transition: transform 0.3s ease;
+    }
+    .v16-shot-btn:hover img { transform: scale(1.03); }
+    .v16-shot-cap {
+      padding: 10px 14px; border-top: 1px solid rgba(212, 175, 90, 0.16);
+      font-size: 0.84rem; color: var(--ink-secondary); line-height: 1.48;
+    }
+    .v16-shot-cap strong { color: var(--ink-primary); display: block; margin-bottom: 2px; }
+    @media (max-width: 640px) {
+      .v16-hero .hero-content { padding: 36px 0 30px; }
+      .v16-panel { padding: 18px 15px; }
+    }
+    .cs6-banner-note {
+      display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+      padding: 18px 20px; border-radius: var(--radius-md);
+      background: rgba(212, 175, 90, 0.09); border: 1px solid rgba(236, 208, 134, 0.36);
+      margin-bottom: 22px;
+    }
+    .cs6-banner-note p { margin: 0; color: var(--ink-secondary); font-size: 0.94rem; line-height: 1.6; flex: 1; min-width: 240px; }
+    .cs6-banner-note strong { color: var(--ink-primary); }
+    .cs6-combo-box {
+      padding: 22px 24px; border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(24, 30, 42, 0.95), rgba(13, 17, 24, 0.97));
+      border: 1px solid var(--gold-line-strong); margin-bottom: 22px;
+    }
+    .cs6-combo-box h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 1.24rem; color: var(--gold-bright); }
+    .cs6-combo-box p { margin: 0 0 12px; color: var(--ink-secondary); font-size: 0.94rem; }
+  </style>
+</head>
+<body>
+  <div class="hf-grain-overlay" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="./index.html">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="./index.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge is-new">MỚI</span></a>
+              <a class="nav-ver-sub" href="./su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="./lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub active" href="./chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="./dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="./v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="./patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown">
+            <div class="nav-drop-cols">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị &amp; Rèn</div>
+                <a href="../guide/cuong-hoa.html">Cường Hóa &amp; 28 Nguyên Liệu</a>
+                <a href="../guide/tho-ren.html">Hướng Dẫn Thợ Rèn (7 Tính Năng)</a>
+                <a href="../guide/tho-ren-huyen-bi.html">Hướng Dẫn Thợ Rèn Huyền Bí</a>
+                <a href="../guide/tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="../guide/kham-tach-da.html">Khảm Đá, Đục Lỗ &amp; Tách 1–14</a>
+                <a href="../guide/vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Vật Phẩm Tiêu Hao</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Hoạt Động &amp; Cày Cuốc</div>
+                <a href="../guide/san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="../guide/da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="../guide/cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="../guide/hoa-son.html">Nhiệm Vụ Cổ Địa Hoa Sơn</a>
+                <a href="../guide/tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="../guide/pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+                <a href="../guide/simbot-pk.html">Nhân Vật Ảo, PK &amp; Ngũ Hành</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="../guide/index.html">Xem Danh Mục Cẩm Nang &amp; Tìm Kiếm Nhanh →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="./index.html#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero v16-hero" aria-label="Chuyển Sinh 6 và 4 Bí Kíp Võ Công Giáng Sinh">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="./assets/v1016_cs6_ky_nang_noel.webp" alt="Cao thủ đột phá Chuyển Sinh 6 Lục Chuyển Kim Thân giữa trời tuyết Giáng Sinh" width="1408" height="768" fetchpriority="high" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="seal-tag">Đột Phá Cảnh Giới &amp; Tuyệt Kỹ Mới · PC Windows</span>
+            <span class="meta-tag">Ver. 1.0.16 · Giới Hạn Cấp 310</span>
+          </div>
+          <h1>
+            <span class="shimmer-gold-text">Chuyển Sinh 6 &amp; 4 Bí Kíp Noel</span>
+            <span class="hero-sub">Lục Chuyển Kim Thân · Bộ Chiêu Khống Chế Liên Hoàn</span>
+          </h1>
+          <p class="hero-lead">
+            Đánh bại Boss Ông Già Noel để mở khóa cảnh giới <strong>Chuyển Sinh 6 (Cấp 310)</strong> và lĩnh hội trọn bộ <strong>4 Bí Kíp Võ Công Giáng Sinh</strong> tương thích mọi môn phái Nội – Ngoại công.
+          </p>
+
+          <div class="hero-metrics" aria-label="Thông số nổi bật">
+            <div class="metric"><span class="metric-val">Cấp 310</span><span class="metric-lbl">Giới hạn mới Chuyển Sinh 6</span></div>
+            <div class="metric"><span class="metric-val">4 Bí Kíp</span><span class="metric-lbl">Xuyên giáp · Ngoại &amp; Nội công</span></div>
+            <div class="metric"><span class="metric-val">7 Thức</span><span class="metric-lbl">Túy Quyền liên hoàn tự lướt</span></div>
+            <div class="metric"><span class="metric-val">×2 Sát Thương</span><span class="metric-lbl">Địa Sát lên mục tiêu Té Ngã</span></div>
+          </div>
+
+          <nav class="v16-jump-bar" aria-label="Đi nhanh tới các phần">
+            <a class="v16-jump-pill" href="#chuyen-sinh-6">1. Chuyển Sinh 6 (Cấp 310)</a>
+            <a class="v16-jump-pill" href="#bon-bi-kip">2. Chi tiết 4 Bí Kíp Võ Công</a>
+            <a class="v16-jump-pill" href="#combo-thuc-chien">3. Combo Chuẩn &amp; Ảnh Thực Chiến</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chuyen-sinh-6">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 1 · Lục Chuyển Kim Thân (Mở Trần Cấp 310)</span>
+            <h2 class="sec-title">3 Bước Đột Phá Chuyển Sinh 6</h2>
+            <p class="sec-desc">Cảnh giới mới dành cho cao thủ đã hoàn tất Chuyển Sinh 5 và đạt đỉnh Cấp 300.</p>
+          </div>
+        </div>
+
+        <div class="cs6-banner-note" data-reveal>
+          <div class="xmas-ico-box">
+            <img src="./assets/xmas_icons/item01_xmas_rebirth6_letter.webp" alt="Mật Thư Chuyển Sinh" width="44" height="44" />
+          </div>
+          <p><strong>Vật phẩm chìa khóa — Mật Thư Chuyển Sinh:</strong> Rớt cố định <strong>100%</strong> mỗi khi thắng <strong>Lôi Đài Boss Ông Già Noel</strong>. Chỉ cần bấm sử dụng 1 lần là mở khóa vĩnh viễn quyền Chuyển Sinh 6 cho nhân vật của bạn.</p>
+          <a class="btn btn-ghost" href="./su-kien-giang-sinh.html#loi-dai-noel">Xem Hướng Dẫn Lôi Đài Noel →</a>
+        </div>
+
+        <div class="v16-step-grid" data-reveal>
+          <article class="v16-step-card">
+            <span class="v16-step-num">1</span>
+            <h3>Thắng Lôi Đài Boss Ông Già Noel</h3>
+            <p>Khiêu chiến Lôi Đài tại NPC Ông Già Noel (Solo hoặc tổ đội 2 người). Chiến thắng chắc chắn <strong>100%</strong> nhận <strong>Mật Thư Chuyển Sinh</strong> vào túi hoặc Hộp Thư.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">2</span>
+            <h3>Dùng Mật Thư Chuyển Sinh</h3>
+            <p>Mở hành trang, bấm dùng <strong>Mật Thư Chuyển Sinh</strong> để khai mở ấn ký và kích hoạt quyền <strong>Chuyển Sinh 6</strong>.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">3</span>
+            <h3>Hoàn Tất Lục Chuyển Kim Thân</h3>
+            <p>Đạt <strong>Cấp 300</strong> (sau Chuyển Sinh 5), tiêu diệt đủ <strong>200 Quái Tím</strong> và chuẩn bị <strong>3.000 Chuyển Sinh Đan</strong> → đột phá mở giới hạn sức mạnh mới lên <strong>Cấp 310</strong>!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="bon-bi-kip">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 2 · Bộ Tuyệt Kỹ Giáng Sinh 2026</span>
+            <h2 class="sec-title">Chi Tiết 4 Bí Kíp Võ Công Giáng Sinh</h2>
+            <p class="sec-desc">Săn được từ Quà Mốc 3.000 Người Tuyết Khăn Đỏ hoặc Lôi Đài Boss Ông Già Noel (tỉ lệ 20%/trận).</p>
+          </div>
+        </div>
+
+        <div class="v16-callout" style="margin-bottom:22px;" data-reveal>
+          <strong>Tương thích mọi môn phái:</strong> Cả 4 bí kíp đều tương thích cả phái <strong>Ngoại Công</strong> lẫn <strong>Nội Công</strong>, đánh xuyên giáp hiệu quả khi săn Boss và vượt Tháp; riêng trong <strong>PvP</strong> giới hạn trần sát thương tối đa <strong>10% máu/đòn</strong> để bảo đảm đấu trường cân bằng.
+        </div>
+
+        <div class="v16-skill-grid" data-reveal>
+          <article class="v16-skill-card">
+            <div class="v16-skill-head">
+              <div class="v16-skill-ico">
+                <img src="./assets/xmas_icons/item01_xmas_book_normal.webp" alt="Bí Kíp Túy Quyền Ông Già Noel" width="48" height="48" />
+              </div>
+              <div class="v16-skill-title-wrap">
+                <h3>Bí Kíp: Túy Quyền (Ông Già Noel)</h3>
+                <div class="v16-skill-tags">
+                  <span class="v16-skill-tag">Yêu cầu Mặt Nạ Ông Già Noel + Xuống ngựa</span>
+                  <span class="v16-skill-tag is-jade">Liên hoàn 7 thức</span>
+                </div>
+              </div>
+            </div>
+            <p>Tự động biến đòn đánh thường thành chuỗi liên hoàn <strong>7 thức</strong> mượt mà, tự lướt áp sát mục tiêu trong tầm <strong>3m</strong> và gây choáng nhẹ <strong>0.3 giây</strong> khiến đối thủ khó ngắt nhịp.</p>
+            <div class="v16-phase-strip" aria-label="Chuỗi 7 thức Túy Quyền">
+              <span class="v16-phase-pill">1. Túy Quyền I</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">2. Túy Quyền II</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">3. Túy Hỏa III</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">4. Liên Kích IV</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">5. Liên Kích V</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">6. Liên Kích VI</span><span class="v16-phase-arrow">→</span>
+              <span class="v16-phase-pill">7. Chung Kết VII</span>
+            </div>
+          </article>
+
+          <article class="v16-skill-card">
+            <div class="v16-skill-head">
+              <div class="v16-skill-ico">
+                <img src="./assets/xmas_icons/item01_xmas_book_air.webp" alt="Bí Kíp Xung Thiên Lăng Không" width="48" height="48" />
+              </div>
+              <div class="v16-skill-title-wrap">
+                <h3>Bí Kíp: Xung Thiên · Lăng Không</h3>
+                <div class="v16-skill-tags">
+                  <span class="v16-skill-tag is-jade">Không cần mặt nạ · Tự biến chiêu</span>
+                  <span class="v16-skill-tag">Hồi chiêu 4s</span>
+                </div>
+              </div>
+            </div>
+            <p><strong>Nhịp 1:</strong> Bấm lần đầu tung <strong>Xung Thiên Cước</strong> <strong>Hất Tung</strong> kẻ địch lên không trung trong <strong>3 giây</strong>.</p>
+            <p><strong>Nhịp 2 (Không chiến):</strong> Trong lúc mục tiêu đang lơ lửng, bấm tiếp ngay nút chiêu đó sẽ tự biến thành <strong>Lăng Không Truy Kích (Ưng Vũ)</strong> chém 3 nhịp trên không gây <strong>+35% sát thương</strong>!</p>
+          </article>
+
+          <article class="v16-skill-card">
+            <div class="v16-skill-head">
+              <div class="v16-skill-ico">
+                <img src="./assets/xmas_icons/item01_xmas_book_kd.webp" alt="Bí Kíp Tảo Địa Toàn Phong" width="48" height="48" />
+              </div>
+              <div class="v16-skill-title-wrap">
+                <h3>Bí Kíp: Tảo Địa Toàn Phong</h3>
+                <div class="v16-skill-tags">
+                  <span class="v16-skill-tag is-jade">Không cần mặt nạ · Quét ngã</span>
+                  <span class="v16-skill-tag">Hồi chiêu 4s</span>
+                </div>
+              </div>
+            </div>
+            <p>Phóng luồng sóng thủy kiếm quét rộng tầm xa <strong>6.8m</strong> phía trước, đánh <strong>Té Ngã</strong> cùng lúc tới <strong>8 mục tiêu</strong> trong <strong>3 giây</strong> — chiêu mở giao tranh và tạo tiền đề hoàn hảo cho Địa Sát Phá Giáp.</p>
+          </article>
+
+          <article class="v16-skill-card">
+            <div class="v16-skill-head">
+              <div class="v16-skill-ico">
+                <img src="./assets/xmas_icons/item01_xmas_book_quake.webp" alt="Bí Kíp Địa Sát Phá Giáp" width="48" height="48" />
+              </div>
+              <div class="v16-skill-title-wrap">
+                <h3>Bí Kíp: Địa Sát Phá Giáp</h3>
+                <div class="v16-skill-tags">
+                  <span class="v16-skill-tag is-jade">Không cần mặt nạ · ×2 khi Té Ngã</span>
+                  <span class="v16-skill-tag">Hồi chiêu 2s</span>
+                </div>
+              </div>
+            </div>
+            <p>Tạo vòng hút xoáy bán kính <strong>9.5m</strong> kéo tụ tới <strong>16 mục tiêu</strong> vào tâm rồi dậm nứt mặt đất rộng <strong>6m</strong>, gây <strong>Choáng 2 giây</strong> và tự động <strong>nhân đôi (×2) sát thương</strong> lên mọi mục tiêu đang bị Té Ngã!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="combo-thuc-chien">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 3 · Thực chiến &amp; Hình ảnh trong game</span>
+            <h2 class="sec-title">Combo Chuẩn &amp; 3 Ảnh Thực Chiến</h2>
+            <p class="sec-desc">Bấm trực tiếp vào từng ảnh thực chiến để phóng to toàn màn hình.</p>
+          </div>
+        </div>
+
+        <div class="cs6-combo-box" data-reveal>
+          <h3>Chuỗi Combo Tối Đa Sát Thương (Dọn Quái &amp; Khống Chế Boss/PK)</h3>
+          <p>Canh đúng nhịp khống chế để kích hoạt nhân đôi sát thương từ Địa Sát Phá Giáp rồi kết nối không chiến Lăng Không Ưng Vũ:</p>
+          <div class="v16-phase-strip" aria-label="Chuỗi combo chuẩn 4 bước">
+            <span class="v16-phase-pill">1. Tảo Địa Toàn Phong (Té Ngã 3s)</span><span class="v16-phase-arrow">→</span>
+            <span class="v16-phase-pill">2. Địa Sát Phá Giáp (Hút xoáy 9.5m + ×2 sát thương + Choáng 2s)</span><span class="v16-phase-arrow">→</span>
+            <span class="v16-phase-pill">3. Xung Thiên Cước (Hất tung 3s)</span><span class="v16-phase-arrow">→</span>
+            <span class="v16-phase-pill">4. Lăng Không Ưng Vũ (+35%)</span>
+          </div>
+        </div>
+
+        <div class="v16-gallery-grid" data-reveal>
+          <figure class="v16-gallery-card">
+            <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_ingame_skill_ung_vu.webp" data-lightbox-cap="Xung Thiên Cước hất tung 3 giây và tự biến thành Lăng Không Truy Kích (Ưng Vũ) chém 3 nhịp không chiến +35% sát thương.">
+              <img src="./assets/v1016_ingame_skill_ung_vu.webp" alt="Ảnh thực chiến tuyệt kỹ Xung Thiên Lăng Không Ưng Vũ trong game" width="1280" height="720" loading="lazy" />
+            </button>
+            <figcaption class="v16-gallery-cap"><strong>Xung Thiên · Lăng Không Ưng Vũ</strong> — Hất tung 3 giây rồi phi thân chém 3 nhịp không chiến +35% sát thương.</figcaption>
+          </figure>
+
+          <figure class="v16-gallery-card">
+            <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_ingame_skill_tao_dia.webp" data-lightbox-cap="Tảo Địa Toàn Phong phóng sóng thủy kiếm dài 6.8m quét ngã tới 8 mục tiêu trong 3 giây.">
+              <img src="./assets/v1016_ingame_skill_tao_dia.webp" alt="Ảnh thực chiến tuyệt kỹ Tảo Địa Toàn Phong trong game" width="1280" height="720" loading="lazy" />
+            </button>
+            <figcaption class="v16-gallery-cap"><strong>Tảo Địa Toàn Phong</strong> — Quét sóng thủy kiếm 6.8m đánh ngã 8 mục tiêu trong 3 giây.</figcaption>
+          </figure>
+
+          <figure class="v16-gallery-card">
+            <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_ingame_skill_dia_sat.webp" data-lightbox-cap="Địa Sát Phá Giáp hút xoáy bán kính 9.5m gom 16 mục tiêu rồi dậm nứt đất gây Choáng 2s và ×2 sát thương lên mục tiêu Té Ngã.">
+              <img src="./assets/v1016_ingame_skill_dia_sat.webp" alt="Ảnh thực chiến tuyệt kỹ Địa Sát Phá Giáp trong game" width="1280" height="720" loading="lazy" />
+            </button>
+            <figcaption class="v16-gallery-cap"><strong>Địa Sát Phá Giáp</strong> — Hút xoáy 9.5m gom 16 mục tiêu, Choáng 2s &amp; ×2 sát thương Té Ngã.</figcaption>
+          </figure>
+        </div>
+
+        <nav class="v16-subnav-bar" aria-label="Điều hướng giữa các phần Ver. 1.0.16">
+          <a class="v16-subnav-btn" href="./lan-choi-chung.html">
+            <span class="v16-subnav-dir">← Phần trước</span>
+            <span class="v16-subnav-title">Chơi Chung LAN</span>
+          </a>
+          <a class="v16-subnav-btn is-home" href="./index.html">
+            <span class="v16-subnav-dir">Trung tâm</span>
+            <span class="v16-subnav-title">Trang Chủ 1.0.16</span>
+          </a>
+          <a class="v16-subnav-btn is-next" href="./dieu-chinh-1-0-16.html">
+            <span class="v16-subnav-dir">Phần tiếp theo →</span>
+            <span class="v16-subnav-title">Cân Bằng &amp; AI</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Phiên bản Offline PC &amp; Android.</div>
+      <div class="footer-links">
+        <a href="./index.html">Trang Chủ</a>
+        <a href="./su-kien-giang-sinh.html">Sự Kiện Noel</a>
+        <a href="./lan-choi-chung.html">Chơi Chung LAN</a>
+        <a href="./chuyen-sinh-6-ky-nang-noel.html">CS6 &amp; 4 Bí Kíp</a>
+        <a href="./dieu-chinh-1-0-16.html">Cân Bằng 1.0.16</a>
+        <a href="./v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./patch-notes.html">Cập Nhật 1.0.14</a>
+        <a href="../guide/index.html">Cẩm Nang Tân Thủ</a>
+        <a href="../privacy-policy.html">Chính sách quyền riêng tư</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="align-self:center;font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=20261206" defer></script>
+</body>
+</html>

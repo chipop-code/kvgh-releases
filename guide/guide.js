@@ -2,8 +2,54 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 15 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 19 Focused Guide Pages */
   const GUIDE_ARTICLES = [
+    {
+      slug: 'su-kien-giang-sinh',
+      href: '../updates/su-kien-giang-sinh.html',
+      cat: 'phoban-pk',
+      catLabel: 'Phó Bản & PK',
+      tag: 'Mới 1.0.16',
+      title: 'Sự Kiện Giáng Sinh 2026: Người Tuyết Khăn Đỏ, Quà Mốc 3.000 & Lôi Đài Boss Ông Già Noel',
+      desc: 'Hướng dẫn săn Hộp Quà Giáng Sinh ghép Người Tuyết Khăn Đỏ, nhận Quà Mốc 3.000 (Mặt Nạ, Bí Kíp Noel, 50 Tỷ EXP, 500 Vạn Vàng) và đánh Lôi Đài Boss Ông Già Noel 10 lượt/ngày.',
+      img: '../updates/assets/v1016_su_kien_noel.webp',
+      featured: true,
+      date: 'Giáng Sinh'
+    },
+    {
+      slug: 'lan-choi-chung',
+      href: '../updates/lan-choi-chung.html',
+      cat: 'the-gioi',
+      catLabel: 'Thế Giới & SimBot',
+      tag: 'Mới 1.0.16',
+      title: 'Chơi Chung Qua Mạng LAN (PC ↔ Android): Tạo Phòng 6 Người, PIN 111111 & Bảo Toàn Nhân Vật',
+      desc: 'Cách tạo phòng LAN, quét phòng hoặc nhập IP thủ công, mở tường lửa Windows 1 chạm cho bạn bè vào chung PC & Android và giữ nguyên 100% nhân vật khi rời phòng.',
+      img: '../updates/assets/v1016_lan_choi_chung.webp',
+      featured: true,
+      date: 'LAN Co-op'
+    },
+    {
+      slug: 'chuyen-sinh-6-ky-nang-noel',
+      href: '../updates/chuyen-sinh-6-ky-nang-noel.html',
+      cat: 'phoban-pk',
+      catLabel: 'Phó Bản & PK',
+      tag: 'Mới 1.0.16',
+      title: 'Chuyển Sinh 6 (Cấp 310) & 4 Bí Kíp Võ Công Giáng Sinh',
+      desc: 'Điều kiện mở khóa Chuyển Sinh 6 nâng trần cấp 310 bằng Mật Thư Chuyển Sinh, kèm chi tiết Túy Quyền 7 Thức và 3 Bí Kíp Không Chiến · Quét Ngã · Hút Xoáy không cần mặt nạ.',
+      img: '../updates/assets/v1016_cs6_ky_nang_noel.webp',
+      date: 'Ver. 1.0.16'
+    },
+    {
+      slug: 'dieu-chinh-1-0-16',
+      href: '../updates/dieu-chinh-1-0-16.html',
+      cat: 'the-gioi',
+      catLabel: 'Thế Giới & SimBot',
+      tag: 'Mới 1.0.16',
+      title: '14 Vòng Sáng Đồng Đội, SimBot 6 Mức AI (Phe Ta/Địch), Liên Trảm F→SSS & Giao Diện 1.0.16',
+      desc: 'Đồng bộ đủ 14 vòng sáng & chiêu hỗ trợ đồng đội, chọn 6 mức AI SimBot theo phe, bỏ dịch chuyển phục kích, thêm bảng Liên Trảm F→SSS và 5 thẻ lọc kênh chat mới.',
+      img: '../updates/assets/v1016_dieu_chinh_combat.webp',
+      date: 'Ver. 1.0.16'
+    },
     {
       slug: 'the-gioi.html',
       cat: 'the-gioi',
@@ -23,7 +69,6 @@
       title: 'Cách Cày Vàng Không Khóa (KNB) Hiệu Quả Nhất & Quản Lý Tiền Trang',
       desc: 'Phân biệt Vàng Không Khóa (KNB), Vàng Khóa & Xu; tối ưu tỉ lệ 15% nổ 25K–50K KNB từ Dã Tẩu 4–5 Sao, chợ sạp SimBot & tích lũy mốc 1.000 Vạn Vàng mở Vũ Khí Thần.',
       img: './assets/guide_cay_vang.webp',
-      featured: true,
       date: 'Mẹo cày'
     },
     {
@@ -34,7 +79,6 @@
       title: 'Hệ Thống Nhiệm Vụ Cổ Địa Hoa Sơn (Map 51): Rèn Kiếm Thần Long & Mặt Nạ 3D',
       desc: 'Vượt 3 Khu Kết Giới, giải đố Kinh Dịch & Tứ Linh Long Mạch, nhận 100 Chuyển Sinh Đan, +200 Tiềm Năng, Kiếm Thần Long (6052) và Mặt Nạ Tiên Nhân/Tiên Tử cho phép giao dịch.',
       img: './assets/guide_hoason_chain3.webp',
-      featured: true,
       date: 'Siêu thưởng'
     },
     {
@@ -218,7 +262,7 @@
         return tokens.every((tk) => hay.includes(tk));
       });
       if (!rows.length) {
-        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>sao lưu</code>, <code>chuyển máy</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>, <code>hoa sơn</code>, <code>tống kim</code>.</div>`;
+        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>giáng sinh</code>, <code>lan</code>, <code>chuyển sinh 6</code>, <code>vòng sáng</code>, <code>sao lưu</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>, <code>hoa sơn</code>, <code>tống kim</code>.</div>`;
         return;
       }
       feedMount.innerHTML = rows.map((a) => `

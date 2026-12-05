@@ -127,8 +127,21 @@ kbd {
   margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(212, 175, 90, 0.18); text-align: center;
 }
 .nav-drop-foot a { display: block; color: var(--gold-bright); font-weight: 600; background: rgba(212, 175, 90, 0.09); }
-.nav-dropdown.nav-dropdown-sm { width: 274px; padding: 10px 12px; }
+.nav-dropdown.nav-dropdown-sm { width: 304px; padding: 10px 12px; }
 .nav-ver-row { display: flex !important; align-items: center; justify-content: space-between; gap: 10px; white-space: nowrap; padding: 8px 10px !important; }
+.nav-dropdown a.nav-ver-sub {
+  display: flex !important; align-items: center; gap: 8px;
+  padding: 6px 10px 6px 22px !important; font-size: 0.81rem !important; color: #bdb4a5;
+}
+.nav-dropdown a.nav-ver-sub::before {
+  content: ""; width: 5px; height: 5px; border-radius: 50%;
+  background: rgba(212, 175, 90, 0.72); flex-shrink: 0;
+}
+.nav-dropdown a.nav-ver-sub:hover,
+.nav-dropdown a.nav-ver-sub.active { color: var(--gold-bright); }
+.nav-dropdown a.nav-ver-sub:hover::before,
+.nav-dropdown a.nav-ver-sub.active::before { background: var(--gold-bright); }
+.nav-ver-sep { height: 1px; background: rgba(212, 175, 90, 0.18); margin: 5px 4px; }
 .nav-ver-badge {
   font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
   background: rgba(212, 175, 90, 0.14); border: 1px solid rgba(212, 175, 90, 0.34); color: var(--gold-bright); white-space: nowrap; flex-shrink: 0;
@@ -676,6 +689,7 @@ details.mat-extra-fold > :not(summary) { padding: 0 14px 12px; }
   .nav-link, .nav-drop-btn { height: auto; padding: 10px 10px; justify-content: space-between; }
   .nav-link.active::after, .nav-drop-btn.active::after { display: none; }
   .nav-dropdown, .nav-dropdown.nav-dropdown-sm { position: static; transform: none; width: auto; display: block; box-shadow: none; border: none; background: rgba(255, 255, 255, 0.04); padding: 8px 10px; margin-bottom: 6px; border-radius: 8px; }
+  .nav-ver-row { white-space: normal; }
   .nav-drop-cols { grid-template-columns: 1fr; gap: 10px; }
   .world-rail { position: static; transform: none; order: -1; flex-direction: row; flex-wrap: wrap; justify-content: center; border-right: none; padding-right: 0; margin-top: 0; margin-bottom: 18px; gap: 8px; }
   .world-stage { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: auto; padding: 26px 16px 44px; }
