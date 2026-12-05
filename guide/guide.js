@@ -142,9 +142,9 @@
       slug: 'san-boss-vat-pham-quy.html',
       cat: 'phoban-pk',
       catLabel: 'Phó Bản & PK',
-      tag: '65 Món Hiếm 1%',
-      title: 'Săn Boss & Phó Bản: Danh Sách 65 Vật Phẩm Quý Rớt Cố Định 1%',
-      desc: 'Bảng tra đủ 65 món rớt từ Boss Hoàng Kim (Map 70+ / 100+) và Vượt Phó Bản: Mảnh Bổ Thiên Thạch, Chất Tách 7–14, Kết Tinh Bậc 11–14, Tiên Thảo Lộ Đặc Hiệu, Thiên Sơn Ngọc Lộ, Danh Hiệu & Tàn Phiên Boss.',
+      tag: '48 Món 1% + 17 Món Riêng',
+      title: 'Săn Boss & 65 Vật Phẩm Quý: 48 Món Rớt 1% & 17 Món Chuyên Biệt',
+      desc: 'Bảng tra đủ 65 vật phẩm quý: 48 món rớt 1% (Boss Hoàng Kim Map 70+/100+ & Vượt Phó Bản) và 17 món phân nguồn riêng (Tháp tầng 40+/50+, Map 130+, Boss Hải Tặc 50%, Huyết Sát 5% & NPC Lễ Quan hằng ngày).',
       img: '../updates/assets/ingame_vong_quay_12bg.webp',
       date: 'Cập nhật mới'
     },
@@ -154,7 +154,7 @@
       catLabel: 'Phó Bản & PK',
       tag: 'Hoạt Động',
       title: '5 Đại Phó Bản (Bán Nguyệt, Sa Mạc, Thông Thiên Tháp, Phong Lăng Độ), Phúc Lợi & Quà Hồi Hương',
-      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long (5570), leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Điểm Danh nhận đủ 4 Thẻ VIP 7 ngày, 65 vật phẩm hiếm 1% khi vượt phó bản, Quà Hồi Hương ×2 EXP & Vòng Quay Thiên Cơ.',
+      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long (5570), leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Điểm Danh nhận đủ 4 Thẻ VIP 7 ngày, 48 vật phẩm quý 1% khi vượt phó bản & 17 món phân nguồn riêng, Quà Hồi Hương ×2 EXP & Vòng Quay Thiên Cơ.',
       img: '../updates/assets/ingame_phuc_loi_7day.webp',
       date: 'Phúc lợi'
     }
