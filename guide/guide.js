@@ -8,9 +8,11 @@
       slug: 'su-kien-giang-sinh',
       href: '../updates/su-kien-giang-sinh.html',
       cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
       tag: 'Mới 1.0.16',
-      title: 'Sự Kiện Giáng Sinh 2026: Người Tuyết Khăn Đỏ, Quà Mốc 3.000 & Lôi Đài Boss Ông Già Noel',
+      hasVideo: true,
+      keywords: 'video clip youtube giáng sinh noel người tuyết boss ông già noel',
+      title: 'Sự Kiện Giáng Sinh 2026: Người Tuyết Khăn Đỏ & Boss Ông Già Noel',
       desc: 'Hướng dẫn săn Hộp Quà Giáng Sinh ghép Người Tuyết Khăn Đỏ, nhận Quà Mốc 3.000 (Mặt Nạ, Bí Kíp Noel, 50 Tỷ EXP, 500 Vạn Vàng) và đánh Lôi Đài Boss Ông Già Noel 10 lượt/ngày.',
       img: '../updates/assets/v1016_su_kien_noel.webp',
       featured: true,
@@ -20,9 +22,9 @@
       slug: 'lan-choi-chung',
       href: '../updates/lan-choi-chung.html',
       cat: 'the-gioi',
-      catLabel: 'Thế Giới & SimBot',
+      catLabel: 'Nhập Môn & Kết Nối',
       tag: 'Mới 1.0.16',
-      title: 'Chơi Chung Qua Mạng LAN (PC ↔ Android): Tạo Phòng 6 Người, PIN 111111 & Bảo Toàn Nhân Vật',
+      title: 'Chơi Chung Mạng LAN (PC ↔ Android): Tạo Phòng 6 Người & PIN 111111',
       desc: 'Cách tạo phòng LAN, quét phòng hoặc nhập IP thủ công, mở tường lửa Windows 1 chạm cho bạn bè vào chung PC & Android và giữ nguyên 100% nhân vật khi rời phòng.',
       img: '../updates/assets/v1016_lan_choi_chung.webp',
       featured: true,
@@ -32,8 +34,10 @@
       slug: 'chuyen-sinh-6-ky-nang-noel',
       href: '../updates/chuyen-sinh-6-ky-nang-noel.html',
       cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
       tag: 'Mới 1.0.16',
+      hasVideo: true,
+      keywords: 'video clip youtube chuyển sinh 6 bí kíp noel túy quyền xung thiên tảo địa địa sát',
       title: 'Chuyển Sinh 6 (Cấp 310) & 4 Bí Kíp Võ Công Giáng Sinh',
       desc: 'Điều kiện mở khóa Chuyển Sinh 6 nâng trần cấp 310 bằng Mật Thư Chuyển Sinh, kèm chi tiết Túy Quyền 7 Thức và 3 Bí Kíp Không Chiến · Quét Ngã · Hút Xoáy không cần mặt nạ.',
       img: '../updates/assets/v1016_cs6_ky_nang_noel.webp',
@@ -43,9 +47,9 @@
       slug: 'dieu-chinh-1-0-16',
       href: '../updates/dieu-chinh-1-0-16.html',
       cat: 'the-gioi',
-      catLabel: 'Thế Giới & SimBot',
+      catLabel: 'Nhập Môn & Kết Nối',
       tag: 'Mới 1.0.16',
-      title: '14 Vòng Sáng Đồng Đội, SimBot 6 Mức AI (Phe Ta/Địch), Liên Trảm F→SSS & Giao Diện 1.0.16',
+      title: '14 Vòng Sáng Đồng Đội, 6 Mức AI SimBot & Liên Trảm F→SSS',
       desc: 'Đồng bộ đủ 14 vòng sáng & chiêu hỗ trợ đồng đội, chọn 6 mức AI SimBot theo phe, bỏ dịch chuyển phục kích, thêm bảng Liên Trảm F→SSS và 5 thẻ lọc kênh chat mới.',
       img: '../updates/assets/v1016_dieu_chinh_combat.webp',
       date: 'Ver. 1.0.16'
@@ -53,8 +57,8 @@
     {
       slug: 'the-gioi.html',
       cat: 'the-gioi',
-      catLabel: 'Thế Giới & SimBot',
-      tag: 'Tam Giới Mới',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Tam Giới',
       title: 'Chọn Thế Giới Phù Hợp: Phàm Giới · Linh Giới · Tiên Giới',
       desc: 'Phàm Giới nhẹ nhàng chơi đồ Tím & thú cưỡi Tím; Linh Giới cân bằng săn Hoàng Kim, Bạch Kim & Ngũ Hành Ám; Tiên Giới mở trọn Bộ 7 Vũ Khí Thần Long, 8 Tuyệt Kỹ Tiên Nhân, Cổ Địa Hoa Sơn & Hư Vô Chi Địa.',
       img: './assets/tamgioi_tien_gioi.webp',
@@ -64,9 +68,9 @@
     {
       slug: 'cay-vang.html',
       cat: 'vang-datau',
-      catLabel: 'Vàng & Dã Tẩu',
+      catLabel: 'Săn Boss, Vàng & Dã Tẩu',
       tag: 'Kinh Tế',
-      title: 'Cách Cày Vàng Không Khóa (KNB) Hiệu Quả Nhất & Quản Lý Tiền Trang',
+      title: 'Cách Cày Vàng Không Khóa (KNB) & Quản Lý Tiền Trang',
       desc: 'Phân biệt Vàng Không Khóa (KNB), Vàng Khóa & Xu; tối ưu tỉ lệ 15% nổ 25K–50K KNB từ Dã Tẩu 4–5 Sao, chợ sạp SimBot & tích lũy mốc 1.000 Vạn Vàng mở Vũ Khí Thần.',
       img: './assets/guide_cay_vang.webp',
       date: 'Mẹo cày'
@@ -74,19 +78,19 @@
     {
       slug: 'hoa-son.html',
       cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
       tag: 'Thưởng Khủng',
-      title: 'Hệ Thống Nhiệm Vụ Cổ Địa Hoa Sơn (Map 51): Rèn Kiếm Thần Long & Mặt Nạ 3D',
-      desc: 'Vượt 3 Khu Kết Giới, giải đố Kinh Dịch & Tứ Linh Long Mạch, nhận 100 Chuyển Sinh Đan, +200 Tiềm Năng, Kiếm Thần Long (6052) và Mặt Nạ Tiên Nhân/Tiên Tử cho phép giao dịch.',
+      title: 'Cổ Địa Hoa Sơn (Map 51): Rèn Kiếm Thần Long & Mặt Nạ 3D',
+      desc: 'Vượt 3 Khu Kết Giới, giải đố Kinh Dịch & Tứ Linh Long Mạch, nhận 100 Chuyển Sinh Đan, +200 Tiềm Năng, Kiếm Thần Long và Mặt Nạ Tiên Nhân/Tiên Tử cho phép giao dịch.',
       img: './assets/guide_hoason_chain3.webp',
       date: 'Siêu thưởng'
     },
     {
       slug: 'da-tau.html',
       cat: 'vang-datau',
-      catLabel: 'Vàng & Dã Tẩu',
+      catLabel: 'Săn Boss, Vàng & Dã Tẩu',
       tag: 'Boss Giữa Chừng',
-      title: 'Nhiệm Vụ Dã Tẩu: Boss Mốc Mỗi 10 NV, Boss 5 Sao & Phần Thưởng Bạch Kim 2 Dòng Thái Cực',
+      title: 'Nhiệm Vụ Dã Tẩu: Boss Mốc 10 NV, Boss 5★ & Đồ Bạch Kim',
       desc: 'Hướng dẫn chi tiết chuỗi Dã Tẩu 1★–5★, cách gọi lại Boss Mốc Dã Tẩu Thủ Hộ (Map 26) rớt đồ VIP Bạch Kim Ám C10 Tiềm Năng 150 và 7 mốc tích lũy tới 3.000 NV.',
       img: './assets/guide_da_tau_boss.webp',
       date: 'Hướng dẫn'
@@ -94,9 +98,9 @@
     {
       slug: 'tho-ren.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
+      catLabel: 'Trang Bị, Đá & Rèn',
       tag: 'NPC Thợ Rèn',
-      title: 'Hướng Dẫn NPC Thợ Rèn: 7 Tính Năng Đập Đồ, Truyền Thừa, Tẩy Luyện & Ghép Hoàng Kim',
+      title: 'NPC Thợ Rèn: 7 Tính Năng Đập Đồ, Truyền Thừa & Hoàng Kim',
       desc: 'Giải thích đơn giản 7 chức năng tại Thợ Rèn: mua vũ khí tân thủ, cường hóa +1 đến +15, chuyển cấp đập sang đồ mới, nâng tiềm năng không tụt, tẩy luyện dòng đẹp, ghép Hoàng Kim và nâng cấp Ấn / Trang Sức.',
       img: './assets/guide_thoren_live.webp',
       date: 'Toàn tập'
@@ -104,19 +108,21 @@
     {
       slug: 'tho-ren-huyen-bi.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
-      tag: 'Toàn Tập + Tìm Đồ',
-      title: 'Hướng Dẫn Chi Tiết NPC Thợ Rèn Huyền Bí & Cách Tìm Toàn Bộ Vật Phẩm (Ảnh Thật Bấm Nhảy)',
-      desc: 'Hướng dẫn từng bước 6 tính năng tại Thợ Rèn Thần Bí (hủy khóa, đổi vũ khí/ngựa/An Bang/Định Quốc, rút & khắc Kết Tinh, đục lỗ Cực Phẩm ×2, tách ngọc 100%, Lò Bát Quái, đặt lại Ấn) kèm kệ ảnh thật bấm nhảy chỉ rõ cách cày & chỗ mua rẻ nhất cho mọi vật phẩm.',
+      catLabel: 'Trang Bị, Đá & Rèn',
+      tag: '23 Vật Phẩm',
+      hasVideo: true,
+      keywords: 'video clip youtube chiết xuất rút dòng khắc kết tinh thợ rèn thần bí huyền bí bảo thạch',
+      title: 'Thợ Rèn Thần Bí: Rút & Khắc Dòng, Bảo Thạch & 23 Vật Phẩm',
+      desc: 'Hướng dẫn từng bước 6 tính năng tại Thợ Rèn Thần Bí (hủy khóa, đổi vũ khí/ngựa/An Bang/Định Quốc, rút & khắc Kết Tinh, đục lỗ Cực Phẩm ×2, tách ngọc 100%, Lò Bát Quái, đặt lại Ấn) kèm video thực chiến và kệ ảnh thật bấm nhảy.',
       img: './assets/guide_forge_items_real.webp',
       date: 'Toàn tập'
     },
     {
       slug: 'cuong-hoa.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
+      catLabel: 'Trang Bị, Đá & Rèn',
       tag: '28 Nguyên Liệu',
-      title: 'Cường Hóa & Cách Tìm Toàn Bộ 28 Nguyên Liệu (Danh Sách Ảnh Bấm Nhảy)',
+      title: 'Đập Đồ Cường Hóa & Cách Tìm 28 Nguyên Liệu (Ảnh Thật)',
       desc: 'Danh sách đầy đủ 28 nguyên liệu cường hóa, bùa chống tụt, truyền thừa, hồn tinh tiềm năng, đá tẩy luyện & nâng Ấn/Trang Sức bằng ảnh thật trong game — bấm vào ảnh nhảy thẳng tới cách tìm & chỗ mua.',
       img: './assets/guide_thoren_live.webp',
       date: 'Có ảnh thật'
@@ -124,9 +130,9 @@
     {
       slug: 'tay-luyen.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
+      catLabel: 'Trang Bị, Đá & Rèn',
       tag: 'Tẩy Luyện',
-      title: 'Tóm Tắt Tẩy Luyện Dòng Đẹp (4 Loại Đá) & Nâng Tiềm Năng Không Tụt',
+      title: 'Tẩy Luyện Dòng Đẹp (4 Loại Đá) & Nâng Tiềm Năng Không Tụt',
       desc: 'Cách khóa dòng ngon, dùng 4 bậc Đá Tẩy Luyện để giảm tới miễn phí 100% tiền Xu và nâng Tiềm Năng trang bị lên tối đa 150 không bao giờ tụt.',
       img: './assets/guide_xilian_ui_real.webp',
       date: 'Tóm tắt'
@@ -134,19 +140,21 @@
     {
       slug: 'kham-tach-da.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
+      catLabel: 'Trang Bị, Đá & Rèn',
       tag: '32 Nguyên Liệu',
-      title: 'Khảm Đá, 9 Loại Lỗ, Bảo Thạch & 14 Chất Tách Thuộc Tính (Bấm Ảnh Xem Cách Tìm)',
-      desc: 'Hướng dẫn đầy đủ các loại đá đục lỗ, đổi màu lỗ, Lỗ Cực Phẩm nhân đôi cộng hưởng, ngọc 3 hệ cấp 1–7, Kết Tinh bậc 5–14, 14 Chất Tách thuộc tính từ 1–14 & mẹo tách ngọc bảo toàn 100% kèm ảnh thật bấm nhảy.',
+      hasVideo: true,
+      keywords: 'video clip youtube đục lỗ cực phẩm khảm bảo thạch tách ngọc chất tách 14 dòng',
+      title: 'Đục Lỗ Cực Phẩm ×2, Khảm Bảo Thạch & 14 Chất Tách',
+      desc: 'Hướng dẫn chi tiết 9 loại lỗ, Lỗ Cực Phẩm nhân đôi cộng hưởng, ngọc 3 hệ cấp 1–7, Kết Tinh bậc 5–14, 14 Chất Tách 1–14 & mẹo tách ngọc bảo toàn 100% kèm video thao tác và ảnh thật bấm nhảy.',
       img: './assets/guide_forge_items_real.webp',
       date: 'Có ảnh thật'
     },
     {
       slug: 'vat-pham-tieu-hao.html',
       cat: 'trang-bi',
-      catLabel: 'Trang Bị & Rèn',
+      catLabel: 'Trang Bị, Đá & Rèn',
       tag: '28 Tiêu Hao',
-      title: 'Tiên Thảo Lộ & Toàn Bộ Vật Phẩm Tiêu Hao Kiếm Ở Đâu? (Ảnh Thật Bấm Nhảy)',
+      title: 'Tiên Thảo Lộ & 28 Vật Phẩm Tiêu Hao Kiếm Ở Đâu?',
       desc: 'Giải đáp Tiên Thảo Lộ & Tiên Thảo Lộ Đặc Hiệu, 4 cách nhân đôi/nhân ba EXP, chỗ mua rẻ nhất 5 cấp thuốc máu/nội/dài hạn 15 phút, 16 hoàn buff, Phong Hành Tiêu Dao Tán, Thiết La Hán, Bát Nhã, Tẩy Tủy Kinh, Thần Hành Phù Vô Hạn, Vé Bí Cảnh & Tàng Bảo Đồ.',
       img: './assets/guide_hud_controls_real.webp',
       date: 'Có ảnh thật'
@@ -154,9 +162,9 @@
     {
       slug: 'tong-kim.html',
       cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
       tag: '4 Chiến Trường',
-      title: 'Hệ Thống Chiến Trường Tống Kim 50v50: 4 Bản Đồ, 6 Quân Hàm & Quà Top Tuần',
+      title: 'Chiến Trường Tống Kim 50v50: 4 Bản Đồ, Quân Hàm & Quà Top',
       desc: '4 Chiến Trường Tống Kim 50v50 (Cổ Mạc · Băng Nguyên · Thanh Liên · Đại Lý), mở mỗi 30 phút, có Bảng Xếp Hạng trực tiếp, ×2 trận đầu ngày & Quà Đua Top Tuần.',
       img: './assets/world_linh_gioi.webp',
       date: 'PvP 50v50'
@@ -165,29 +173,29 @@
       slug: 'sao-luu-nhan-vat',
       href: '../updates/v1-0-15.html',
       cat: 'the-gioi',
-      catLabel: 'Thế Giới & SimBot',
-      tag: 'Mới 1.0.15',
-      title: 'Hướng Dẫn Sao Lưu & Chuyển Máy Nhân Vật (Tại Máy & Cloud Miễn Phí)',
-      desc: 'Chỉ 3 bước cất nhân vật an toàn trên máy & lên Cloud miễn phí (3 nhân vật/máy · 10 lượt/ngày), cách lấy Mã chuyển máy / HWID và khôi phục khi đổi điện thoại, đổi PC hoặc cài lại game bằng ảnh chụp thật.',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Ver. 1.0.15',
+      title: 'Sao Lưu & Chuyển Máy Nhân Vật (Tại Máy & Cloud Miễn Phí)',
+      desc: 'Chỉ 3 bước cất nhân vật an toàn trên máy & lên Cloud miễn phí (3 nhân vật/máy · 10 lượt/ngày), cách lấy Mã chuyển máy và khôi phục khi đổi điện thoại, đổi PC hoặc cài lại game.',
       img: '../updates/assets/v1015_real_cloud_saved.webp',
       date: 'Ver. 1.0.15'
     },
     {
       slug: 'simbot-pk.html',
       cat: 'the-gioi',
-      catLabel: 'Thế Giới & SimBot',
+      catLabel: 'Nhập Môn & Kết Nối',
       tag: 'AI & Ngũ Hành',
-      title: 'Hệ Thống SimBot Đặc Thù Từng Thế Giới, PK, Tỷ Thí & Công Cụ Tra Kích Hoạt Ngũ Hành',
+      title: 'SimBot Từng Thế Giới, PK, Tỷ Thí & Tra Ngũ Hành',
       desc: 'Khám phá SimBot riêng biệt ở Phàm/Linh/Tiên Giới, mời 3 SimBot theo mọi phó bản nhân ×4 rơi đồ, Bạn Tâm Giao (/tamsu), Nemesis, Tỷ Thí 5s/10s & tra kích hoạt đồ Ngũ Hành.',
       img: '../updates/assets/ingame_combat_hud.webp',
       date: 'Tương tác'
     },
     {
       slug: 'san-boss-vat-pham-quy.html',
-      cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
-      tag: '48 Món 1% + 17 Món Riêng',
-      title: 'Săn Boss & 65 Vật Phẩm Quý: 48 Món Rớt 1% & 17 Món Chuyên Biệt',
+      cat: 'vang-datau',
+      catLabel: 'Săn Boss, Vàng & Dã Tẩu',
+      tag: '65 Vật Phẩm Quý',
+      title: 'Săn Boss & 65 Vật Phẩm Quý: 48 Món 1% & 17 Món Riêng',
       desc: 'Bảng tra đủ 65 vật phẩm quý: 48 món rớt 1% (Boss Hoàng Kim Map 70+/100+ & Vượt Phó Bản) và 17 món phân nguồn riêng (Tháp tầng 40+/50+, Map 130+, Boss Hải Tặc 50%, Huyết Sát 5% & NPC Lễ Quan hằng ngày).',
       img: '../updates/assets/ingame_vong_quay_12bg.webp',
       date: 'Cập nhật mới'
@@ -195,10 +203,10 @@
     {
       slug: 'pho-ban.html',
       cat: 'phoban-pk',
-      catLabel: 'Phó Bản & PK',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
       tag: 'Hoạt Động',
-      title: '5 Đại Phó Bản (Bán Nguyệt, Sa Mạc, Thông Thiên Tháp, Phong Lăng Độ), Phúc Lợi & Quà Hồi Hương',
-      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long (5570), leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Điểm Danh nhận đủ 4 Thẻ VIP 7 ngày, 48 vật phẩm quý 1% khi vượt phó bản & 17 món phân nguồn riêng, Quà Hồi Hương ×2 EXP & Vòng Quay Thiên Cơ.',
+      title: '5 Phó Bản Chính, Phúc Lợi & Quà Hồi Hương',
+      desc: 'Săn Mật Thư thú cưỡi bay Bạch Long, leo Tháp tầng 25+ săn Tiềm Năng 90, lịch Thuyền Phong Lăng Độ 2h giờ lẻ, Điểm Danh nhận đủ 4 Thẻ VIP 7 ngày, 48 vật phẩm quý 1% & Quà Hồi Hương ×2 EXP.',
       img: '../updates/assets/ingame_phuc_loi_7day.webp',
       date: 'Phúc lợi'
     }
@@ -244,7 +252,13 @@
         <div class="feat-body">
           <h2>${a.title}</h2>
           <p>${a.desc}</p>
-          <div class="feat-meta"><span>${a.catLabel}</span><span class="feat-tag">${a.tag} →</span></div>
+          <div class="feat-meta">
+            <span>${a.catLabel}</span>
+            <span style="display:inline-flex;align-items:center;gap:6px;">
+              ${a.hasVideo ? '<span class="feed-vid-pill">Có Video</span>' : ''}
+              <span class="feat-tag">${a.tag} →</span>
+            </span>
+          </div>
         </div>
       </a>
     `).join('');
@@ -258,11 +272,11 @@
       const rows = GUIDE_ARTICLES.filter((a) => {
         if (activeCat !== 'all' && a.cat !== activeCat) return false;
         if (!tokens.length) return true;
-        const hay = fold(`${a.title} ${a.desc} ${a.catLabel} ${a.tag}`);
+        const hay = fold(`${a.title} ${a.desc} ${a.catLabel} ${a.tag} ${a.hasVideo ? 'video youtube clip' : ''} ${a.keywords || ''}`);
         return tokens.every((tk) => hay.includes(tk));
       });
       if (!rows.length) {
-        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>giáng sinh</code>, <code>lan</code>, <code>chuyển sinh 6</code>, <code>vòng sáng</code>, <code>sao lưu</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>, <code>hoa sơn</code>, <code>tống kim</code>.</div>`;
+        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>video</code>, <code>chiết xuất</code>, <code>đục lỗ</code>, <code>giáng sinh</code>, <code>lan</code>, <code>chuyển sinh 6</code>, <code>vòng sáng</code>, <code>sao lưu</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>.</div>`;
         return;
       }
       feedMount.innerHTML = rows.map((a) => `
@@ -272,7 +286,10 @@
             <h3>${a.title}</h3>
             <p>${a.desc}</p>
             <div class="feed-foot">
-              <span class="feed-cat-pill">${a.catLabel} · ${a.tag}</span>
+              <span style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;">
+                <span class="feed-cat-pill">${a.catLabel} · ${a.tag}</span>
+                ${a.hasVideo ? '<span class="feed-vid-pill">Có Video</span>' : ''}
+              </span>
               <span>Đọc chi tiết →</span>
             </div>
           </div>
@@ -526,4 +543,22 @@
       else if (e.key === 'ArrowLeft') showLb(lbIdx - 1);
     });
   }
+  /* 10. Video Hướng Dẫn: Click-to-Embed YouTube Player */
+  document.querySelectorAll('.kv-video-trigger').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const stage = btn.closest('.kv-video-stage[data-yt-id]');
+      if (!stage || stage.classList.contains('is-playing')) return;
+      const id = (stage.dataset.ytId || '').trim();
+      if (!id) return;
+      const title = stage.dataset.ytTitle || 'Video hướng dẫn Kiếm Võng Giang Hồ';
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      iframe.title = title;
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      stage.replaceChildren(iframe);
+      stage.classList.add('is-playing');
+      iframe.focus();
+    });
+  });
 })();

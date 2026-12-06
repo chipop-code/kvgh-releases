@@ -259,4 +259,22 @@
       else if (e.key === 'ArrowRight') stepLb(1);
     });
   }
+  /* 6. Video Hướng Dẫn: Click-to-Embed YouTube Player */
+  document.querySelectorAll('.kv-video-trigger').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const stage = btn.closest('.kv-video-stage[data-yt-id]');
+      if (!stage || stage.classList.contains('is-playing')) return;
+      const id = (stage.dataset.ytId || '').trim();
+      if (!id) return;
+      const title = stage.dataset.ytTitle || 'Video hướng dẫn Kiếm Võng Giang Hồ';
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      iframe.title = title;
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      stage.replaceChildren(iframe);
+      stage.classList.add('is-playing');
+      iframe.focus();
+    });
+  });
 })();
