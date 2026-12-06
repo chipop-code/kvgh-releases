@@ -45,6 +45,13 @@
       background: rgba(61, 122, 110, 0.14);
       border-left-color: #52d6a3;
     }
+    .v16-callout.is-warn {
+      background: rgba(184, 58, 45, 0.16);
+      border: 1px solid rgba(235, 117, 104, 0.36);
+      border-left: 4px solid #f07b6e;
+      color: #f3e5e2;
+    }
+    .v16-callout.is-warn strong { color: #ffd0c9; }
     .v16-callout strong { color: var(--ink-primary); }
     .v16-inline-link { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
     .v16-inline-link:hover { color: #fff6dc; }
@@ -76,7 +83,7 @@
       background: transparent; cursor: zoom-in; text-align: left;
     }
     .v16-shot-btn img {
-      display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+      display: block; width: 100%; height: auto; aspect-ratio: 1024 / 606;
       object-fit: cover; transition: transform 0.3s ease;
     }
     .v16-shot-btn:hover img { transform: scale(1.03); }
@@ -250,22 +257,49 @@
           </div>
         </div>
 
+        <div class="v16-callout is-warn" style="margin-bottom:20px;" data-reveal>
+          <strong>LƯU Ý BẮT BUỘC — PHẢI CHỌN NHÂN VẬT Ở DẤU <code>&lt;</code> HOẶC <code>&gt;</code>:</strong> Khi vừa mở <strong>Sảnh Phòng LAN</strong>, thanh trên cùng thường hiện mặc định nhân vật đầu tiên trong danh sách (rất dễ nhầm sang nhân vật phụ Lv.1). <strong>Trước khi bấm Tạo phòng mới hoặc Tham gia, bạn BẮT BUỘC bấm nút <code>&lt;</code> hoặc <code>&gt;</code> để chuyển sang đúng nhân vật mình muốn chơi</strong> — nếu không chọn đúng ở bước này, vào game sẽ <strong>không tìm được nhân vật đúng</strong>!
+        </div>
+
         <div class="v16-step-grid" data-reveal>
           <article class="v16-step-card">
             <span class="v16-step-num">1</span>
-            <h3>Mở Phòng LAN &amp; Chọn Tạo Phòng</h3>
-            <p>Ngay ở <strong>màn hình Đăng Nhập</strong> hoặc trong mục <strong>Cài Đặt</strong> của game, bấm nút <strong>Phòng LAN</strong> rồi chọn <strong>Tạo Phòng</strong>.</p>
+            <h3>Mở Phòng LAN &amp; Chọn Đúng Nhân Vật (<code>&lt;</code> / <code>&gt;</code>)</h3>
+            <p>Trong game bấm <strong>Cài Đặt → Phòng LAN</strong> (đồng ý lưu nhân vật) hoặc mở từ màn Đăng Nhập. Bấm dấu <strong><code>&lt;</code> / <code>&gt;</code></strong> ở thanh trên cùng để chọn đúng nhân vật của bạn.</p>
           </article>
           <article class="v16-step-card">
             <span class="v16-step-num">2</span>
-            <h3>Giữ PIN Mặc Định <span class="lan-code">111111</span></h3>
-            <p>Dùng sẵn mã <strong>PIN mặc định <span class="lan-code">111111</span></strong> để bạn bè gõ vào siêu nhanh, hoặc đổi sang mã PIN 6 số riêng nếu chỉ muốn mời nhóm bạn thân.</p>
+            <h3>Tạo Phòng, Chọn Cảnh Giới &amp; Giữ PIN <span class="lan-code">111111</span></h3>
+            <p>Đặt tên phòng (hoặc bỏ trống), bấm <strong>Tạo phòng mới</strong>, chọn <strong>Cảnh giới</strong> (<em>Phàm · Linh · Tiên Giới</em>) và giữ sẵn mã <strong>PIN <span class="lan-code">111111</span></strong>.</p>
           </article>
           <article class="v16-step-card">
             <span class="v16-step-num">3</span>
-            <h3>Gửi Tên Phòng / Dãy Số IP</h3>
-            <p>Đọc tên phòng hoặc gửi <strong>dãy số IP hiển thị ngay trên màn hình</strong> cho bạn bè, sau đó bấm vào game chọn nhân vật và chơi bình thường.</p>
+            <h3>Vào Giang Hồ &amp; Chọn Tên Phòng</h3>
+            <p>Đọc IP + PIN cho bạn bè, bấm <strong>Vào Giang Hồ</strong> rồi bấm chọn đúng <strong>tên phòng của bạn</strong> tại bảng <strong>Chọn Máy Chủ</strong> (phía trên <em>Thái Sơn</em>) để vào chơi.</p>
           </article>
+        </div>
+
+        <div class="v16-gallery-grid" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_open_settings.webp" data-lightbox-cap="Vào Cài Đặt Hệ Thống → bấm Phòng LAN rồi chọn Đồng ý để lưu nhân vật và mở Sảnh Phòng LAN.">
+              <img src="./assets/v1016_real_lan_open_settings.webp" alt="Mở Phòng LAN trong Cài Đặt Hệ Thống" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>1. Mở Phòng LAN từ Cài Đặt</strong>Lưu nhân vật hiện tại và chuyển sang Sảnh Phòng LAN.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_pick_char.webp" data-lightbox-cap="QUAN TRỌNG: Bấm dấu < hoặc > cạnh tên nhân vật để chuyển sang đúng nhân vật bạn muốn chơi trước khi Tạo phòng hoặc Tham gia!">
+              <img src="./assets/v1016_real_lan_pick_char.webp" alt="Bắt buộc bấm dấu mũi tên nhỏ hơn hoặc lớn hơn để chọn đúng nhân vật" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>2. Chọn nhân vật bằng dấu &lt; / &gt;</strong>Bắt buộc chọn đúng tên nhân vật ở đây — không chọn sẽ bị nhầm nhân vật khác.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_room_ready.webp" data-lightbox-cap="Sau khi chọn đúng nhân vật chính làm Chủ Phòng và chọn Cảnh giới, bấm Vào Giang Hồ để bắt đầu.">
+              <img src="./assets/v1016_real_lan_room_ready.webp" alt="Phòng LAN đã chọn đúng nhân vật chính và sẵn sàng Vào Giang Hồ" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>3. Xác nhận đúng nhân vật &amp; Vào Giang Hồ</strong>Hiển thị đúng tên nhân vật của bạn làm [Chủ] trong phòng tối đa 6 người.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -283,19 +317,35 @@
         <div class="v16-step-grid" data-reveal>
           <article class="v16-step-card">
             <span class="v16-step-num">1</span>
-            <h3>Bấm Phòng LAN → Quét Phòng</h3>
-            <p>Ở màn hình Đăng Nhập, bấm <strong>Phòng LAN</strong> rồi chọn <strong>Quét Phòng</strong>. Game sẽ tự dò và hiện danh sách phòng đang mở chung Wi-Fi.</p>
+            <h3>Chọn Nhân Vật (<code>&lt;</code> / <code>&gt;</code>) &amp; Quét Phòng</h3>
+            <p>Ở <strong>Sảnh Phòng LAN</strong>, <strong>nhớ bấm dấu <code>&lt;</code> hoặc <code>&gt;</code> chọn đúng nhân vật của bạn trước</strong>, rồi bấm <strong>Quét</strong> để tìm phòng đang mở chung Wi-Fi.</p>
           </article>
           <article class="v16-step-card">
             <span class="v16-step-num">2</span>
-            <h3>Hoặc Bấm Nhập IP Thủ Công</h3>
-            <p>Một số mạng Wi-Fi công cộng hoặc điện thoại chặn tự quét — lúc này chỉ cần bấm <strong>Nhập IP Thủ Công</strong> và gõ đúng dãy số IP của Chủ Phòng.</p>
+            <h3>Hoặc Nhập IP Thủ Công + PIN <span class="lan-code">111111</span></h3>
+            <p>Nếu Wi-Fi chặn tự quét, gõ thẳng dãy số <strong>IP máy chủ</strong> của Chủ Phòng vào ô dưới cùng, giữ PIN <span class="lan-code">111111</span> và bấm <strong>Tham gia</strong>.</p>
           </article>
           <article class="v16-step-card">
             <span class="v16-step-num">3</span>
-            <h3>Nhập PIN (<span class="lan-code">111111</span>) &amp; Chọn Nhân Vật</h3>
-            <p>Gõ mã PIN phòng (<span class="lan-code">111111</span>) → chọn <strong>nhân vật của chính bạn trên máy</strong> để lập tức xuất hiện cạnh Chủ Phòng trong giang hồ!</p>
+            <h3>Chọn Đúng Phòng Ở Màn Máy Chủ</h3>
+            <p>Khi bảng <strong>Chọn Máy Chủ</strong> hiện ra, bấm vào tên phòng của Chủ Phòng (phía trên <em>Thái Sơn</em>) rồi bấm <strong>Chắc chắn</strong> để vào chung bản đồ!</p>
           </article>
+        </div>
+
+        <div class="lan-grid-2" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_join_screen.webp" data-lightbox-cap="Chọn đúng nhân vật ở dấu < / >, bấm Quét hoặc điền IP máy chủ + mã PIN 111111 ở dưới rồi bấm Tham gia.">
+              <img src="./assets/v1016_real_lan_join_screen.webp" alt="Màn hình Quét phòng LAN và nhập IP cộng PIN 111111" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Quét phòng hoặc nhập IP + PIN 111111</strong>Nhớ kiểm tra lại đúng nhân vật ở thanh trên cùng trước khi bấm Tham gia.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_select_server.webp" data-lightbox-cap="Ở bảng Chọn Máy Chủ, bấm đúng tên phòng LAN của bạn bè (ví dụ Phòng của Kar1naaa) rồi bấm Chắc chắn.">
+              <img src="./assets/v1016_real_lan_select_server.webp" alt="Chọn đúng tên phòng LAN tại màn hình Chọn Máy Chủ" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Chọn tên phòng ở bảng Chọn Máy Chủ</strong>Bấm đúng phòng vừa tạo/vừa tham gia thay vì mục Thái Sơn thông thường.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -327,6 +377,25 @@
               </ul>
             </div>
           </div>
+        </div>
+        <div class="lan-grid-2" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_fw_blocked.webp" data-lightbox-cap="Khi thấy dòng cảnh báo màu cam Tường lửa Windows đang chặn, chỉ cần bấm nút Mở tường lửa 1 chạm ở góc phải.">
+              <img src="./assets/v1016_real_lan_fw_blocked.webp" alt="Cảnh báo tường lửa Windows chặn và nút Mở tường lửa" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Trước khi mở Tường lửa</strong>Hiện cảnh báo cam — bấm nút <strong>Mở tường lửa</strong> để cấp phép.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_fw_ok.webp" data-lightbox-cap="Sau khi bấm Mở tường lửa, trạng thái chuyển sang chữ xanh Đã mở Tường lửa Windows — bạn bè có thể vào ngay.">
+              <img src="./assets/v1016_real_lan_fw_ok.webp" alt="Trạng thái xanh Đã mở Tường lửa Windows sẵn sàng kết nối" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Sau khi bấm Mở tường lửa</strong>Dòng chữ xanh báo sẵn sàng — điện thoại và PC khác vào được ngay.</figcaption>
+          </figure>
+        </div>
+
+        <div class="v16-callout is-warn" style="margin-top:20px;" data-reveal>
+          <strong>Nếu bị lag hoặc lỗi sau khi đóng phòng LAN / thao tác sai:</strong> Sau khi bấm <strong>Đóng phòng</strong> LAN hoặc lỡ thao tác nhầm khiến game bị đứng, lag hay không tìm thấy nhân vật/phòng — bạn hãy <strong>tắt hẳn cửa sổ game (client), đợi khoảng 10 giây rồi khởi động lại game</strong>. Máy sẽ làm mới sạch kết nối và vào lại bình thường (hoàn toàn không mất nhân vật).
         </div>
       </div>
     </section>
@@ -363,7 +432,7 @@
         </div>
 
         <div class="v16-callout is-jade" style="margin-top:20px;" data-reveal>
-          <strong>Mẹo cho Chủ Phòng:</strong> Trước khi rời game để tắt phòng, hãy báo bạn bè bấm thoát phòng trước hoặc kiểm tra mọi người đã nhận xong phần thưởng Boss để ai cũng mang đủ chiến lợi phẩm về máy mình.
+          <strong>Mẹo cho Chủ Phòng:</strong> Trước khi rời game để tắt phòng, hãy báo bạn bè bấm thoát phòng trước hoặc kiểm tra mọi người đã nhận xong phần thưởng Boss để ai cũng mang đủ chiến lợi phẩm về máy mình. Sau khi đóng phòng LAN (hoặc khi thao tác nhầm), nếu thấy lag hoặc lỗi kết nối, hãy <strong>tắt hẳn game, đợi 10 giây rồi mở lại</strong> để máy chạy mượt như ban đầu.
         </div>
 
         <nav class="v16-subnav-bar" aria-label="Điều hướng giữa các phần Ver. 1.0.16">

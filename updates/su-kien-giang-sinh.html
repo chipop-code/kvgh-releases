@@ -70,8 +70,12 @@
       font-size: 0.82rem;
       color: var(--ink-secondary);
     }
+    .xmas-gal-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     @media (max-width: 900px) {
       .xmas-milestone-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .xmas-gal-2 { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
       .xmas-hero .hero-content { padding: 40px 0 34px; }
@@ -514,13 +518,29 @@
 
         <div style="margin-top:32px;">
           <h3 style="margin:0 0 14px;font-family:var(--font-display);font-size:1.38rem;color:var(--ink-primary);">Ảnh Thực Chiến Tại Thành Tuyết &amp; Lôi Đài Boss</h3>
-          <div class="v16-gallery-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+          <div class="v16-gallery-grid xmas-gal-2">
+            <figure class="v16-gallery-card" data-reveal>
+              <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_real_npc_noel.webp" data-lightbox-cap="Bảng đối thoại thật với NPC Ông Già Noel ngay tại Vân Mộc Linh Thôn: Ghép Người Tuyết, Nhận Thưởng Mốc 3.000, Khiêu Chiến Boss và Hướng Dẫn.">
+                <img src="./assets/v1016_real_npc_noel.webp" alt="Đối thoại NPC Ông Già Noel trong game Kiếm Võng Giang Hồ" width="1024" height="606" loading="lazy" />
+                <span class="zoom-hint">Phóng to</span>
+              </button>
+              <figcaption class="v16-gallery-cap"><strong>Đối Thoại NPC Ông Già Noel</strong> — Hiển thị rõ số nguyên liệu đang có trong túi, tiến độ Mốc 3.000 và số lượt Lôi Đài còn lại trong ngày.</figcaption>
+            </figure>
+
+            <figure class="v16-gallery-card" data-reveal>
+              <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_real_boss_noel_arena.webp" data-lightbox-cap="Bước vào Lôi Đài Tuyết đối mặt Boss Ông Già Noel Lv.150: Boss buông lời khiêu khích trong 30 giây đầu, chủ động tấn công sẽ khai chiến ngay.">
+                <img src="./assets/v1016_real_boss_noel_arena.webp" alt="Boss Ông Già Noel trong Lôi Đài Tuyết thực tế trong game" width="1024" height="606" loading="lazy" />
+                <span class="zoom-hint">Phóng to</span>
+              </button>
+              <figcaption class="v16-gallery-cap"><strong>Vào Trận Lôi Đài Boss Ông Già Noel</strong> — 30 giây mở màn Boss trêu ghẹo khiêu khích; có thể đánh trước để khai chiến ngay.</figcaption>
+            </figure>
+
             <figure class="v16-gallery-card" data-reveal>
               <button class="v16-gallery-btn" type="button" data-lightbox-src="./assets/v1016_ingame_vmlt_snow.webp" data-lightbox-cap="Vân Mộc Linh Thôn phủ tuyết trắng cùng Cây Thông Noel phát sáng và NPC Ông Già Noel đứng sẵn đón người chơi">
                 <img src="./assets/v1016_ingame_vmlt_snow.webp" alt="Vân Mộc Linh Thôn phủ tuyết trắng cùng NPC Ông Già Noel và Cây Thông Noel" width="1280" height="720" loading="lazy" />
                 <span class="zoom-hint">Phóng to</span>
               </button>
-              <figcaption class="v16-gallery-cap"><strong>Thành Tuyết &amp; NPC Ông Già Noel</strong> — Gặp Ông Già Noel tại 3 thành để ghép nhanh Người Tuyết, nhận Mốc 3.000 và mở Lôi Đài.</figcaption>
+              <figcaption class="v16-gallery-cap"><strong>Thành Tuyết &amp; Cây Thông Noel</strong> — 29 Cây Thông Noel rực sáng phủ tuyết tại Vân Mộc Linh Thôn, Ba Lăng Huyện và Thành Đô.</figcaption>
             </figure>
 
             <figure class="v16-gallery-card" data-reveal>
@@ -528,7 +548,7 @@
                 <img src="./assets/v1016_ingame_santa_boss.webp" alt="Boss Ông Già Noel tại Lôi Đài Tuyết trong game" width="1280" height="720" loading="lazy" />
                 <span class="zoom-hint">Phóng to</span>
               </button>
-              <figcaption class="v16-gallery-cap"><strong>Lôi Đài Boss Ông Già Noel</strong> — 10 lượt mỗi ngày, đi Solo hoặc Tổ đội 2 người, hạ Boss nhận 100% Mật Thư Chuyển Sinh.</figcaption>
+              <figcaption class="v16-gallery-cap"><strong>Thực Chiến Lôi Đài Boss Tuyết</strong> — Đi Solo hoặc Tổ đội 2 người, hạ Boss nhận chắc chắn 100% Mật Thư Chuyển Sinh.</figcaption>
             </figure>
           </div>
         </div>
