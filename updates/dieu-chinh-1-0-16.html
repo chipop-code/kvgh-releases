@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cân Bằng 14 Vòng Sáng, 6 Mức AI &amp; Giao Diện 1.0.16 — Kiếm Võng Giang Hồ</title>
+  <meta name="description" content="Chi tiết nâng cấp cân bằng Kiếm Võng Giang Hồ Ver. 1.0.16: Đồng bộ đủ 14 vòng sáng đồng đội, chọn 6 mức AI SimBot (Phe Ta/Phe Địch), bỏ dịch chuyển phục kích, Liên Trảm F→SSS, 5 thẻ lọc kênh chat và 65 vật phẩm quý." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cân Bằng 14 Vòng Sáng, 6 Mức AI &amp; Giao Diện 1.0.16" />
+  <meta property="og:description" content="14 vòng sáng đồng đội hoạt động đủ cả LAN lẫn SimBot, 6 tùy chọn trí thông minh SimBot (3 mức × 2 phe), bảng Liên Trảm F→SSS và 65 vật phẩm quý phân nguồn rõ ràng." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/updates/assets/v1016_dieu_chinh_combat.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261206b" />
+  <style>
+    section[id] { scroll-margin-top: 84px; }
+    .v16-hero { min-height: 0; }
+    .v16-hero .hero-content { padding: 54px 0 46px; max-width: 780px; }
+    .v16-hero .hero-bg img { object-position: 70% 25%; opacity: 0.84; }
+    .v16-hero .hero-vignette {
+      background:
+        linear-gradient(95deg, rgba(8, 10, 14, 0.95) 0%, rgba(10, 12, 17, 0.82) 48%, rgba(10, 12, 17, 0.28) 78%, rgba(10, 12, 17, 0.4) 100%),
+        linear-gradient(180deg, rgba(11, 13, 16, 0.35) 0%, transparent 25%, rgba(11, 13, 16, 0.94) 100%);
+    }
+    .v16-panel {
+      padding: 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(19, 24, 33, 0.95), rgba(12, 16, 23, 0.97));
+      border: 1px solid var(--gold-line);
+      box-shadow: var(--shadow-deep);
+    }
+    .v16-panel + .v16-panel { margin-top: 22px; }
+    .v16-callout {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(212, 175, 90, 0.08);
+      border-left: 3px solid var(--gold-bright);
+      color: var(--ink-secondary);
+      font-size: 0.93rem;
+      line-height: 1.62;
+    }
+    .v16-callout.is-jade {
+      background: rgba(61, 122, 110, 0.14);
+      border-left-color: #52d6a3;
+    }
+    .v16-callout strong { color: var(--ink-primary); }
+    .v16-inline-link { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+    .v16-inline-link:hover { color: #fff6dc; }
+    .v16-tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .v16-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600;
+      background: rgba(212, 175, 90, 0.13); border: 1px solid var(--gold-line);
+      color: var(--gold-bright);
+    }
+    .v16-chip.is-jade {
+      background: rgba(72, 214, 154, 0.14); border-color: rgba(72, 214, 154, 0.42);
+      color: #8ff2c8;
+    }
+    .v16-chip.is-red {
+      background: rgba(184, 58, 45, 0.2); border-color: rgba(235, 117, 104, 0.48);
+      color: #ffb8b0;
+    }
+    .v16-list { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; color: var(--ink-secondary); font-size: 0.94rem; }
+    .v16-list li strong { color: var(--ink-primary); }
+    .v16-shot-card {
+      margin: 0; display: flex; flex-direction: column;
+      border-radius: var(--radius-md); overflow: hidden;
+      border: 1px solid rgba(212, 175, 90, 0.34); background: #0a0e14;
+    }
+    .v16-shot-btn {
+      position: relative; display: block; width: 100%; padding: 0; border: 0;
+      background: transparent; cursor: zoom-in; text-align: left;
+    }
+    .v16-shot-btn img {
+      display: block; width: 100%; height: auto; aspect-ratio: 1024 / 606;
+      object-fit: cover; transition: transform 0.3s ease;
+    }
+    .v16-shot-btn:hover img { transform: scale(1.03); }
+    .v16-shot-cap {
+      padding: 10px 14px; border-top: 1px solid rgba(212, 175, 90, 0.16);
+      font-size: 0.84rem; color: var(--ink-secondary); line-height: 1.48;
+    }
+    .v16-shot-cap > strong:first-child { color: var(--ink-primary); display: block; margin-bottom: 2px; }
+    @media (max-width: 640px) {
+      .v16-hero .hero-content { padding: 36px 0 30px; }
+      .v16-panel { padding: 18px 15px; }
+    }
+    .bal-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .bal-rank-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .bal-rank-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 11px; border-radius: 7px;
+      font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600;
+      background: rgba(11, 14, 20, 0.85); border: 1px solid rgba(212, 175, 90, 0.3);
+      color: var(--ink-primary);
+    }
+    .bal-rank-pill strong { color: var(--gold-bright); }
+    .bal-rank-pill.is-top {
+      border-color: rgba(235, 117, 104, 0.6);
+      background: rgba(184, 58, 45, 0.22);
+      color: #ffd3ce;
+    }
+    .bal-rarity-wrap {
+      display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+      padding: 24px 26px; border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(18, 28, 30, 0.94), rgba(12, 16, 23, 0.97));
+      border: 1px solid rgba(140, 212, 197, 0.42);
+    }
+    .bal-rarity-copy { flex: 1; min-width: 260px; }
+    .bal-rarity-copy h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 1.32rem; color: var(--ink-primary); }
+    .bal-rarity-copy p { margin: 0; color: var(--ink-secondary); font-size: 0.94rem; line-height: 1.62; }
+    @media (max-width: 860px) { .bal-grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="hf-grain-overlay" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="./index.html">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="./index.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge is-new">BETA</span></a>
+              <a class="nav-ver-sub" href="./su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="./lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="./chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub active" href="./dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="./v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="./patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Sự Kiện &amp; Tiện Ích</div>
+                <a class="has-tag" href="./su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="./lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="./v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+                <a class="active" href="./dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+                <a href="../guide/simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="../guide/cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="../guide/tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag" href="../guide/tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../guide/kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../guide/tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="../guide/vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss &amp; Cày Cuốc</div>
+                <a href="../guide/san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="../guide/da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="../guide/cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="../guide/hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a href="../guide/tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="../guide/pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="../guide/index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="./index.html#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero v16-hero" aria-label="Cân bằng và Nâng cấp Toàn Diện Ver. 1.0.16">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="./assets/v1016_dieu_chinh_combat.webp" alt="Trận chiến tổ đội đồng bộ 14 vòng sáng môn phái trong Kiếm Võng Giang Hồ" width="1408" height="768" fetchpriority="high" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="seal-tag">Cân Bằng &amp; Nâng Cấp Toàn Diện · Bản Beta 1.0.16</span>
+            <span class="meta-tag">PC Windows &amp; Android · 06/12/2026</span>
+          </div>
+          <h1>
+            <span class="shimmer-gold-text">14 Vòng Sáng, 6 Mức AI &amp; Tiện Ích Mới</span>
+            <span class="hero-sub">Cân Bằng Thực Chiến · Tối Ưu Giao Diện &amp; Săn Đồ</span>
+          </h1>
+          <p class="hero-lead">
+            Nâng cấp toàn diện trải nghiệm chiến đấu cả khi đi cùng <strong>SimBot</strong> lẫn khi <strong>Chơi Chung Phòng LAN</strong>: đủ 14 vòng sáng đồng đội, chọn riêng 6 mức thông minh cho phe Ta/Địch, bỏ dịch chuyển phục kích và bổ sung bảng Liên Trảm F → SSS.
+          </p>
+
+          <div class="hero-metrics" aria-label="Điểm nhấn cân bằng Ver. 1.0.16">
+            <div class="metric"><span class="metric-val">14 Vòng Sáng</span><span class="metric-lbl">Đồng bộ đủ khi tổ đội</span></div>
+            <div class="metric"><span class="metric-val">6 Tùy Chọn AI</span><span class="metric-lbl">3 mức × 2 phe Ta &amp; Địch</span></div>
+            <div class="metric"><span class="metric-val">F → SSS</span><span class="metric-lbl">Bảng Liên Trảm chuỗi 30s</span></div>
+            <div class="metric"><span class="metric-val">65 Món Quý</span><span class="metric-lbl">48 món 1% + 17 món riêng</span></div>
+          </div>
+
+          <nav class="v16-jump-bar" aria-label="Đi nhanh tới các phần điều chỉnh">
+            <a class="v16-jump-pill" href="#vong-sang">1. 14 Vòng Sáng &amp; Hỗ Trợ</a>
+            <a class="v16-jump-pill" href="#simbot-ai">2. SimBot 6 Mức AI &amp; Phe</a>
+            <a class="v16-jump-pill" href="#giao-dien-hud">3. Giao Diện HUD &amp; Tiện Ích</a>
+            <a class="v16-jump-pill" href="#vat-pham-quy">4. Phân Nguồn 65 Vật Phẩm Quý</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vong-sang">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 1 · Hoạt động đủ khi tổ đội SimBot lẫn Chơi Chung Phòng LAN</span>
+            <h2 class="sec-title">Đồng Bộ Đủ 14 Vòng Sáng &amp; Kỹ Năng Hỗ Trợ Đồng Đội</h2>
+            <p class="sec-desc">Tất cả vòng sáng và chiêu hỗ trợ môn phái nay chia sẻ chuẩn xác cho đồng đội trong phạm vi đứng gần.</p>
+          </div>
+        </div>
+
+        <div class="bento-grid" data-reveal>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <h3>9 Vòng Sáng Cộng Hưởng</h3>
+            <ul>
+              <li><strong>Tầm 5m:</strong> Võ Đang <em>Thất Tinh Trận</em>, Côn Lôn <em>Thiên Thanh Địa Trọc</em>, Cái Bang <em>Đả Cẩu Trận</em>, Thiếu Lâm <em>La Hán Trận</em>.</li>
+              <li><strong>Tầm 6m (Nga Mi):</strong> <em>Lưu Thủy</em>, <em>Mộng Điệp</em>, <em>Phật Tâm</em>, <em>Thanh Âm</em>, <em>Phổ Độ</em> + <em>Bế Nguyệt Phất Trần</em>.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>3 Chiêu Buff &amp; Hồi Phục Đồng Đội</h3>
+            <ul>
+              <li><strong>Lan tỏa cộng hưởng bán kính 5m:</strong> Đồng đội đứng cạnh người thi triển nhận đủ buff hỗ trợ chiến đấu đồng thời.</li>
+              <li><strong>Từ Hàng Phổ Độ:</strong> Chuẩn hóa lượng sinh lực hồi phục đúng theo từng cấp chiêu thức, giữ nhịp sống sót khi đánh Boss dài hơi.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg></div>
+            <h3>Giải Hiệu Ứng &amp; Sửa Ngũ Độc</h3>
+            <ul>
+              <li><strong>Xuất Ứ Bất Nhiễm:</strong> Giải hiệu ứng bất lợi trong bán kính <strong>8m</strong> cho cả bản thân lẫn toàn bộ đồng đội xung quanh.</li>
+              <li><strong>Vòng độc Ngũ Độc:</strong> Đã sửa lỗi khiến người bật vòng tự bị làm chậm — nay di chuyển và truy đuổi bình thường.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="simbot-ai">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 2 · Tùy biến chiến trường theo ý muốn</span>
+            <h2 class="sec-title">Trí Thông Minh SimBot 6 Tùy Chọn &amp; Bỏ Dịch Chuyển Phục Kích</h2>
+            <p class="sec-desc">Tách riêng độ thông minh giữa Đồng Minh (Phe Ta) và Đối Thủ (Phe Địch) ngay trong bảng cài đặt.</p>
+          </div>
+        </div>
+
+        <div class="xmas-table-wrap" data-reveal>
+          <table class="xmas-table">
+            <thead>
+              <tr>
+                <th>Cấp Độ AI</th>
+                <th>Áp Dụng Riêng Cho Phe Ta (Đồng Minh) &amp; Phe Địch (Đối Thủ)</th>
+                <th>Trải Nghiệm Thực Tế</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ngu Ngơ</strong></td>
+                <td>Nhịp ra chiêu chậm rãi, ít né tránh và không truy đuổi gắt.</td>
+                <td>Dễ thở, phù hợp tân thủ cày cấp hoặc muốn tự do thử nghiệm combo mới.</td>
+              </tr>
+              <tr>
+                <td><strong>Bình Thường</strong></td>
+                <td>Chiến đấu cân bằng, biết tự bơm máu khi thấp HP và phối hợp cơ bản.</td>
+                <td>Nhịp chơi vừa tay, ổn định cho cả cày phó bản lẫn giao tranh ngoài thành.</td>
+              </tr>
+              <tr>
+                <td><strong>Thông Minh</strong></td>
+                <td>Phản xạ cao, biết né chiêu chủ động và bứt tốc áp sát mượt trong <strong>2–3 giây</strong>.</td>
+                <td>Thử thách thực sự cho cao thủ muốn rèn kỹ năng PK hoặc lập đội kéo xe siêu khỏe.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="v16-panel" style="margin-top:20px;" data-reveal>
+          <ul class="v16-list" style="margin-top:0;">
+            <li><strong>Cơ chế áp sát mới:</strong> <del class="obsolete-txt">SimBot phục kích dịch chuyển tức thời bất ngờ</del> <span class="new-replace-badge">Mới 1.0.16</span> <strong>Bỏ hoàn toàn dịch chuyển phục kích</strong> — mọi đối thủ đều phải chạy bộ hoặc phi ngựa áp sát tự nhiên, không còn tình trạng bất ngờ hiện ngay sau lưng.</li>
+            <li><strong>Đồng bộ chuẩn màu phe Chính / Trung / Tà:</strong> Tri Kỷ &amp; đồng đội Kéo Xe không còn bị đánh nhầm khi bạn bật chế độ <strong>Đồ Sát</strong>.</li>
+            <li><strong>Mật độ SimBot tối ưu mượt máy:</strong> PC Windows tùy chọn <strong>50 / 70 / 100</strong> nhân vật ảo; Android tối ưu gọn nhẹ ở mức <strong>30 / 50</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="giao-dien-hud">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 3 · Trực quan, gọn gàng, ổn định hơn</span>
+            <h2 class="sec-title">Giao Diện Mới &amp; Tinh Chỉnh Tiện Ích</h2>
+          </div>
+        </div>
+
+        <div class="v16-panel" data-reveal>
+          <span class="v16-plat-pill is-red">Bảng Liên Trảm HUD (F → SSS)</span>
+          <h3 style="margin:12px 0 6px;font-family:var(--font-display);font-size:1.28rem;color:var(--ink-primary);">Chuỗi Hạ Gục Liên Hoàn Trong 30 Giây</h3>
+          <p style="margin:0;color:var(--ink-secondary);font-size:0.94rem;">Mỗi khi hạ gục SimBot hoặc Người Chơi, bộ đếm <strong>30 giây</strong> sẽ tự động nối chuỗi và nâng hạng huy hiệu Liên Trảm qua 9 cấp bậc rõ nét:</p>
+          <div class="bal-rank-strip" aria-label="9 cấp bậc Liên Trảm">
+            <span class="bal-rank-pill"><strong>F</strong> ≥ 2</span>
+            <span class="bal-rank-pill"><strong>E</strong> ≥ 10</span>
+            <span class="bal-rank-pill"><strong>D</strong> ≥ 30</span>
+            <span class="bal-rank-pill"><strong>C</strong> ≥ 40</span>
+            <span class="bal-rank-pill"><strong>B</strong> ≥ 60</span>
+            <span class="bal-rank-pill"><strong>A</strong> ≥ 80</span>
+            <span class="bal-rank-pill is-top"><strong>S</strong> ≥ 100</span>
+            <span class="bal-rank-pill is-top"><strong>SS</strong> ≥ 200</span>
+            <span class="bal-rank-pill is-top"><strong>SSS</strong> ≥ 500</span>
+          </div>
+        </div>
+
+        <div class="bal-grid-2" style="margin-top:18px;" data-reveal>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
+            <h3>5 Thẻ Lọc Kênh Chat Cổ Phong</h3>
+            <ul>
+              <li>Tách gọn 5 kênh: <strong>Tất cả · Thế giới · Bang hội · Môn phái · Khác</strong>.</li>
+              <li>Hiển thị thoáng chữ, không còn chồng lấn khi bật khung chat lớn trên màn hình rộng lẫn điện thoại.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg></div>
+            <h3>Nút Liên Đấu, Tư Thế Vũ Khí &amp; Sửa Lỗi</h3>
+            <ul>
+              <li><strong>Nút Đấu Trường Liên Đấu:</strong> Gắn gọn ngay trên thanh hoạt động chính để vào đấu trường 1v1 / 3v3 / 5v5 nhanh 1 chạm.</li>
+              <li><strong>Tư thế cầm vũ khí tự nhiên hơn:</strong> Chỉnh lại dáng đứng &amp; cầm <strong>Quạt / Đao / Côn</strong> mượt mà.</li>
+              <li><strong>Sửa lỗi chiến trường:</strong> Khắc phục lỗi Truy Hồn Sứ song phái và chống mất kết nối khi săn Boss Sa Mạc.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div style="margin-top:20px;max-width:820px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_boss_noel_arena.webp" data-lightbox-cap="Ảnh chụp thực tế trong game: Khung Liên Trảm bên trái, 5 thẻ lọc kênh chat (Tất cả · Thế giới · Bang hội · Môn phái · Khác) gọn gàng dưới khung chat và nút Chiến Trường bên dưới.">
+              <img src="./assets/v1016_real_boss_noel_arena.webp" alt="Giao diện thực tế bảng Liên Trảm, 5 thẻ lọc kênh chat và nút Chiến Trường" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Ảnh thực tế giao diện mới Bản Beta 1.0.16</strong> — Bảng Liên Trảm bên trái màn hình, 5 thẻ lọc kênh chat thẳng hàng không chồng chữ và nút Chiến Trường / Lịch Trình rõ nét.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="vat-pham-quy">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 4 · Săn đúng chỗ, không cày mù</span>
+            <h2 class="sec-title">Phân Nguồn Độc Quyền 65 Vật Phẩm Quý</h2>
+          </div>
+        </div>
+
+        <div class="bal-rarity-wrap" data-reveal>
+          <div class="bal-rarity-copy">
+            <h3>48 Món Rớt 1% + 17 Món Phân Nguồn Chuyên Biệt</h3>
+            <p>Thay vì dồn chung một chỗ khó săn, hệ thống tách rạch ròi <strong>48 món rớt cố định 1%</strong> ở Boss Hoàng Kim &amp; Vượt Phó Bản, cùng <strong>17 món phân nguồn riêng</strong> theo từng hoạt động: <strong>Tháp tầng 40+ / 50+</strong>, <strong>bản đồ cấp 130+</strong>, <strong>Boss Hải Tặc (50%)</strong>, <strong>Huyết Sát (5%)</strong> và điểm danh <strong>Lễ Quan hằng ngày</strong>.</p>
+          </div>
+          <a class="btn btn-gold" href="../guide/san-boss-vat-pham-quy.html">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Xem Bảng Tra 65 Vật Phẩm Quý →
+          </a>
+        </div>
+
+        <nav class="v16-subnav-bar" aria-label="Điều hướng giữa các phần Ver. 1.0.16">
+          <a class="v16-subnav-btn" href="./chuyen-sinh-6-ky-nang-noel.html">
+            <span class="v16-subnav-dir">← Phần trước</span>
+            <span class="v16-subnav-title">CS6 &amp; 4 Bí Kíp</span>
+          </a>
+          <a class="v16-subnav-btn is-home" href="./index.html">
+            <span class="v16-subnav-dir">Trung tâm</span>
+            <span class="v16-subnav-title">Trang Chủ 1.0.16</span>
+          </a>
+          <a class="v16-subnav-btn is-next" href="../guide/">
+            <span class="v16-subnav-dir">Khám phá thêm →</span>
+            <span class="v16-subnav-title">Cẩm Nang Tân Thủ</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Phiên bản Offline PC &amp; Android.</div>
+      <div class="footer-links">
+        <a href="./index.html">Trang Chủ</a>
+        <a href="./su-kien-giang-sinh.html">Sự Kiện Noel</a>
+        <a href="./lan-choi-chung.html">Chơi Chung LAN</a>
+        <a href="./chuyen-sinh-6-ky-nang-noel.html">CS6 &amp; 4 Bí Kíp</a>
+        <a href="./dieu-chinh-1-0-16.html">Cân Bằng 1.0.16</a>
+        <a href="./v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./patch-notes.html">Cập Nhật 1.0.14</a>
+        <a href="../guide/index.html">Cẩm Nang Tân Thủ</a>
+        <a href="../privacy-policy.html">Chính sách quyền riêng tư</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="align-self:center;font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=20261206b" defer></script>
+</body>
+</html>
