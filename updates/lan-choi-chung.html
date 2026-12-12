@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chơi Chung Mạng LAN (PC ↔ Android) · Ver. 1.0.16 — Kiếm Võng Giang Hồ</title>
+  <meta name="description" content="Hướng dẫn chơi chung mạng LAN tối đa 6 người trên PC &amp; Android (Ver. 1.0.16): Tạo phòng với mã PIN 111111, Quét phòng hoặc Nhập IP thủ công, Mở tường lửa 1 chạm và bảo toàn 100% nhân vật." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chơi Chung Mạng LAN (PC ↔ Android) · Ver. 1.0.16" />
+  <meta property="og:description" content="Lập phòng LAN tối đa 6 người, chơi chéo PC ↔ Android, PIN mặc định 111111, Mở tường lửa 1 chạm và tự lưu an toàn 100% nhân vật về máy gốc." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/updates/assets/v1016_lan_choi_chung.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261206b" />
+  <style>
+    section[id] { scroll-margin-top: 84px; }
+    .v16-hero { min-height: 0; }
+    .v16-hero .hero-content { padding: 54px 0 46px; max-width: 780px; }
+    .v16-hero .hero-bg img { object-position: 70% 25%; opacity: 0.84; }
+    .v16-hero .hero-vignette {
+      background:
+        linear-gradient(95deg, rgba(8, 10, 14, 0.95) 0%, rgba(10, 12, 17, 0.82) 48%, rgba(10, 12, 17, 0.28) 78%, rgba(10, 12, 17, 0.4) 100%),
+        linear-gradient(180deg, rgba(11, 13, 16, 0.35) 0%, transparent 25%, rgba(11, 13, 16, 0.94) 100%);
+    }
+    .v16-panel {
+      padding: 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(19, 24, 33, 0.95), rgba(12, 16, 23, 0.97));
+      border: 1px solid var(--gold-line);
+      box-shadow: var(--shadow-deep);
+    }
+    .v16-panel + .v16-panel { margin-top: 22px; }
+    .v16-callout {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(212, 175, 90, 0.08);
+      border-left: 3px solid var(--gold-bright);
+      color: var(--ink-secondary);
+      font-size: 0.93rem;
+      line-height: 1.62;
+    }
+    .v16-callout.is-jade {
+      background: rgba(61, 122, 110, 0.14);
+      border-left-color: #52d6a3;
+    }
+    .v16-callout.is-warn {
+      background: rgba(184, 58, 45, 0.16);
+      border: 1px solid rgba(235, 117, 104, 0.36);
+      border-left: 4px solid #f07b6e;
+      color: #f3e5e2;
+    }
+    .v16-callout.is-warn strong { color: #ffd0c9; }
+    .v16-callout strong { color: var(--ink-primary); }
+    .v16-inline-link { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+    .v16-inline-link:hover { color: #fff6dc; }
+    .v16-tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .v16-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600;
+      background: rgba(212, 175, 90, 0.13); border: 1px solid var(--gold-line);
+      color: var(--gold-bright);
+    }
+    .v16-chip.is-jade {
+      background: rgba(72, 214, 154, 0.14); border-color: rgba(72, 214, 154, 0.42);
+      color: #8ff2c8;
+    }
+    .v16-chip.is-red {
+      background: rgba(184, 58, 45, 0.2); border-color: rgba(235, 117, 104, 0.48);
+      color: #ffb8b0;
+    }
+    .v16-list { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; color: var(--ink-secondary); font-size: 0.94rem; }
+    .v16-list li strong { color: var(--ink-primary); }
+    .v16-shot-card {
+      margin: 0; display: flex; flex-direction: column;
+      border-radius: var(--radius-md); overflow: hidden;
+      border: 1px solid rgba(212, 175, 90, 0.34); background: #0a0e14;
+    }
+    .v16-shot-btn {
+      position: relative; display: block; width: 100%; padding: 0; border: 0;
+      background: transparent; cursor: zoom-in; text-align: left;
+    }
+    .v16-shot-btn img {
+      display: block; width: 100%; height: auto; aspect-ratio: 1024 / 606;
+      object-fit: cover; transition: transform 0.3s ease;
+    }
+    .v16-shot-btn:hover img { transform: scale(1.03); }
+    .v16-shot-cap {
+      padding: 10px 14px; border-top: 1px solid rgba(212, 175, 90, 0.16);
+      font-size: 0.84rem; color: var(--ink-secondary); line-height: 1.48;
+    }
+    .v16-shot-cap > strong:first-child { color: var(--ink-primary); display: block; margin-bottom: 2px; }
+    @media (max-width: 640px) {
+      .v16-hero .hero-content { padding: 36px 0 30px; }
+      .v16-panel { padding: 18px 15px; }
+    }
+    .lan-code {
+      font-family: var(--font-mono);
+      font-size: 0.9em;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: rgba(72, 214, 154, 0.14);
+      color: #8ff2c8;
+      border: 1px solid rgba(72, 214, 154, 0.28);
+    }
+    .lan-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    @media (max-width: 820px) { .lan-grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="hf-grain-overlay" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="./index.html">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="./index.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge is-new">BETA</span></a>
+              <a class="nav-ver-sub" href="./su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub active" href="./lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="./chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="./dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="./v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="./patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Sự Kiện &amp; Tiện Ích</div>
+                <a class="has-tag" href="./su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="active" href="./lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="./v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+                <a href="./dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+                <a href="../guide/simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="../guide/cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="../guide/tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag" href="../guide/tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../guide/kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../guide/tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="../guide/vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss &amp; Cày Cuốc</div>
+                <a href="../guide/san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="../guide/da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="../guide/cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="../guide/hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a href="../guide/tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="../guide/pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="../guide/index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="../guide/index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="./index.html#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero v16-hero" aria-label="Giới thiệu tính năng Chơi Chung Mạng LAN">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="./assets/v1016_lan_choi_chung.webp" alt="Bằng hữu tụ hội chơi chung Kiếm Võng Giang Hồ qua mạng LAN" width="1408" height="768" fetchpriority="high" />
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <canvas id="hero-embers" aria-hidden="true"></canvas>
+
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="seal-tag">Chơi Chung Mạng LAN · PC &amp; Android</span>
+            <span class="meta-tag">Bản Beta 1.0.16 · Không Cần Mở Mạng Ngoài</span>
+          </div>
+          <h1>
+            <span class="shimmer-gold-text">Chơi Chung Mạng LAN</span>
+            <span class="hero-sub">Tụ Hội 6 Người · Chơi Chéo PC ↔ Android</span>
+          </h1>
+          <p class="hero-lead">
+            Cùng bạn bè hoặc người thân ngồi chung quán cà phê, chung Wi-Fi gia đình để mở phòng săn Boss, vượt Phó Bản, hưởng đủ 14 vòng sáng đồng đội và tỷ thí giao lưu — <strong>giữ nguyên 100% nhân vật trên máy gốc</strong> của từng người.
+          </p>
+
+          <div class="hero-metrics" aria-label="Thông số nổi bật phòng LAN">
+            <div class="metric"><span class="metric-val">6 Người</span><span class="metric-lbl">Tối đa 6 người/phòng</span></div>
+            <div class="metric"><span class="metric-val">PIN 111111</span><span class="metric-lbl">Mã PIN mặc định vào nhanh</span></div>
+            <div class="metric"><span class="metric-val">PC ↔ Android</span><span class="metric-lbl">Chơi chéo đa thiết bị</span></div>
+            <div class="metric"><span class="metric-val">100% An Toàn</span><span class="metric-lbl">Bảo toàn 100% nhân vật</span></div>
+          </div>
+
+          <nav class="v16-jump-bar" aria-label="Đi nhanh tới các phần hướng dẫn">
+            <a class="v16-jump-pill" href="#dieu-kien">1. Điều kiện mở phòng</a>
+            <a class="v16-jump-pill" href="#tao-phong">2. Tạo phòng (Chủ phòng)</a>
+            <a class="v16-jump-pill" href="#vao-phong">3. Vào phòng (Bạn bè)</a>
+            <a class="v16-jump-pill" href="#tuong-lua">4. Mở Tường Lửa 1 chạm</a>
+            <a class="v16-jump-pill" href="#co-op-an-toan">5. Co-op &amp; An toàn nhân vật</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dieu-kien">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 1 · Chuẩn bị trong 10 giây</span>
+            <h2 class="sec-title">Điều Kiện Trước Khi Mở Phòng</h2>
+            <p class="sec-desc">Chỉ cần đáp ứng 2 điều kiện rất đơn giản dưới đây là cả nhóm kết nối mượt mà ngay lập tức.</p>
+          </div>
+        </div>
+
+        <div class="lan-grid-2" data-reveal>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+            <h3>Chung 1 Mạng Wi-Fi Hoặc LAN Nội Bộ</h3>
+            <ul>
+              <li>Tất cả máy tham gia nối chung <strong>1 bộ phát Wi-Fi</strong>, chung dây mạng LAN nội bộ, hoặc dùng <strong>1 máy phát điểm truy cập Wi-Fi (Hotspot)</strong> cho cả nhóm bắt cùng.</li>
+              <li><strong>Lưu ý:</strong> Không để 1 máy bật 4G/5G và máy khác dùng Wi-Fi, vì khác mạng sẽ không tìm thấy phòng của nhau.</li>
+            </ul>
+          </article>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>Cùng Nâng Lên Ver. 1.0.16</h3>
+            <ul>
+              <li>Cả Chủ Phòng lẫn bạn bè (PC Windows &amp; Android) đều đã cập nhật lên <strong>Ver. 1.0.16</strong> để tương thích đầy đủ tính năng Phòng LAN, Boss Giáng Sinh và 14 vòng sáng đồng đội.</li>
+              <li>Chủ Phòng nên chọn máy có kết nối Wi-Fi/LAN ổn định nhất (khuyên dùng PC hoặc điện thoại pin khỏe).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tao-phong">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 2 · Dành cho người mở phòng (PC hoặc Android)</span>
+            <h2 class="sec-title">3 Bước Tạo Phòng LAN Siêu Nhanh</h2>
+            <p class="sec-desc">Mở phòng chỉ mất 3 chạm, sẵn sàng đón tối đa 5 người bạn cùng vào thế giới của bạn.</p>
+          </div>
+        </div>
+
+        <div class="v16-callout is-warn" style="margin-bottom:20px;" data-reveal>
+          <strong>LƯU Ý BẮT BUỘC — PHẢI CHỌN NHÂN VẬT Ở DẤU <code>&lt;</code> HOẶC <code>&gt;</code>:</strong> Khi vừa mở <strong>Sảnh Phòng LAN</strong>, thanh trên cùng thường hiện mặc định nhân vật đầu tiên trong danh sách (rất dễ nhầm sang nhân vật phụ Lv.1). <strong>Trước khi bấm Tạo phòng mới hoặc Tham gia, bạn BẮT BUỘC bấm nút <code>&lt;</code> hoặc <code>&gt;</code> để chuyển sang đúng nhân vật mình muốn chơi</strong> — nếu không chọn đúng ở bước này, vào game sẽ <strong>không tìm được nhân vật đúng</strong>!
+        </div>
+
+        <div class="v16-step-grid" data-reveal>
+          <article class="v16-step-card">
+            <span class="v16-step-num">1</span>
+            <h3>Mở Phòng LAN &amp; Chọn Đúng Nhân Vật (<code>&lt;</code> / <code>&gt;</code>)</h3>
+            <p>Trong game bấm <strong>Cài Đặt → Phòng LAN</strong> (đồng ý lưu nhân vật) hoặc mở từ màn Đăng Nhập. Bấm dấu <strong><code>&lt;</code> / <code>&gt;</code></strong> ở thanh trên cùng để chọn đúng nhân vật của bạn.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">2</span>
+            <h3>Tạo Phòng, Chọn Cảnh Giới &amp; Giữ PIN <span class="lan-code">111111</span></h3>
+            <p>Đặt tên phòng (hoặc bỏ trống), bấm <strong>Tạo phòng mới</strong>, chọn <strong>Cảnh giới</strong> (<em>Phàm · Linh · Tiên Giới</em>) và giữ sẵn mã <strong>PIN <span class="lan-code">111111</span></strong>.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">3</span>
+            <h3>Vào Giang Hồ &amp; Chọn Tên Phòng</h3>
+            <p>Đọc IP + PIN cho bạn bè, bấm <strong>Vào Giang Hồ</strong> rồi bấm chọn đúng <strong>tên phòng của bạn</strong> tại bảng <strong>Chọn Máy Chủ</strong> (phía trên <em>Thái Sơn</em>) để vào chơi.</p>
+          </article>
+        </div>
+
+        <div class="v16-gallery-grid" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_open_settings.webp" data-lightbox-cap="Vào Cài Đặt Hệ Thống → bấm Phòng LAN rồi chọn Đồng ý để lưu nhân vật và mở Sảnh Phòng LAN.">
+              <img src="./assets/v1016_real_lan_open_settings.webp" alt="Mở Phòng LAN trong Cài Đặt Hệ Thống" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>1. Mở Phòng LAN từ Cài Đặt</strong>Lưu nhân vật hiện tại và chuyển sang Sảnh Phòng LAN.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_pick_char.webp" data-lightbox-cap="QUAN TRỌNG: Bấm dấu < hoặc > cạnh tên nhân vật để chuyển sang đúng nhân vật bạn muốn chơi trước khi Tạo phòng hoặc Tham gia!">
+              <img src="./assets/v1016_real_lan_pick_char.webp" alt="Bắt buộc bấm dấu mũi tên nhỏ hơn hoặc lớn hơn để chọn đúng nhân vật" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>2. Chọn nhân vật bằng dấu &lt; / &gt;</strong>Bắt buộc chọn đúng tên nhân vật ở đây — không chọn sẽ bị nhầm nhân vật khác.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_room_ready.webp" data-lightbox-cap="Sau khi chọn đúng nhân vật chính làm Chủ Phòng và chọn Cảnh giới, bấm Vào Giang Hồ để bắt đầu.">
+              <img src="./assets/v1016_real_lan_room_ready.webp" alt="Phòng LAN đã chọn đúng nhân vật chính và sẵn sàng Vào Giang Hồ" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>3. Xác nhận đúng nhân vật &amp; Vào Giang Hồ</strong>Hiển thị đúng tên nhân vật của bạn làm [Chủ] trong phòng tối đa 6 người.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vao-phong">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 3 · Dành cho bạn bè tham gia</span>
+            <h2 class="sec-title">3 Bước Vào Phòng Chung Bằng Nhân Vật Của Bạn</h2>
+            <p class="sec-desc">Mỗi người dùng chính nhân vật đang cày trên máy của mình để bước sang thế giới của Chủ Phòng.</p>
+          </div>
+        </div>
+
+        <div class="v16-step-grid" data-reveal>
+          <article class="v16-step-card">
+            <span class="v16-step-num">1</span>
+            <h3>Chọn Nhân Vật (<code>&lt;</code> / <code>&gt;</code>) &amp; Quét Phòng</h3>
+            <p>Ở <strong>Sảnh Phòng LAN</strong>, <strong>nhớ bấm dấu <code>&lt;</code> hoặc <code>&gt;</code> chọn đúng nhân vật của bạn trước</strong>, rồi bấm <strong>Quét</strong> để tìm phòng đang mở chung Wi-Fi.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">2</span>
+            <h3>Hoặc Nhập IP Thủ Công + PIN <span class="lan-code">111111</span></h3>
+            <p>Nếu Wi-Fi chặn tự quét, gõ thẳng dãy số <strong>IP máy chủ</strong> của Chủ Phòng vào ô dưới cùng, giữ PIN <span class="lan-code">111111</span> và bấm <strong>Tham gia</strong>.</p>
+          </article>
+          <article class="v16-step-card">
+            <span class="v16-step-num">3</span>
+            <h3>Chọn Đúng Phòng Ở Màn Máy Chủ</h3>
+            <p>Khi bảng <strong>Chọn Máy Chủ</strong> hiện ra, bấm vào tên phòng của Chủ Phòng (phía trên <em>Thái Sơn</em>) rồi bấm <strong>Chắc chắn</strong> để vào chung bản đồ!</p>
+          </article>
+        </div>
+
+        <div class="lan-grid-2" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_join_screen.webp" data-lightbox-cap="Chọn đúng nhân vật ở dấu < / >, bấm Quét hoặc điền IP máy chủ + mã PIN 111111 ở dưới rồi bấm Tham gia.">
+              <img src="./assets/v1016_real_lan_join_screen.webp" alt="Màn hình Quét phòng LAN và nhập IP cộng PIN 111111" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Quét phòng hoặc nhập IP + PIN 111111</strong>Nhớ kiểm tra lại đúng nhân vật ở thanh trên cùng trước khi bấm Tham gia.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_select_server.webp" data-lightbox-cap="Ở bảng Chọn Máy Chủ, bấm đúng tên phòng LAN của bạn bè (ví dụ Phòng của Kar1naaa) rồi bấm Chắc chắn.">
+              <img src="./assets/v1016_real_lan_select_server.webp" alt="Chọn đúng tên phòng LAN tại màn hình Chọn Máy Chủ" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Chọn tên phòng ở bảng Chọn Máy Chủ</strong>Bấm đúng phòng vừa tạo/vừa tham gia thay vì mục Thái Sơn thông thường.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tuong-lua">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 4 · Xử lý nhanh trong 5 giây</span>
+            <h2 class="sec-title">Khắc Phục Nhanh Khi Không Thấy Phòng</h2>
+            <p class="sec-desc">Đặc biệt hữu ích khi bạn dùng máy tính Windows làm Chủ Phòng để điện thoại Android nối vào.</p>
+          </div>
+        </div>
+
+        <div class="v16-panel" data-reveal>
+          <div class="lan-grid-2">
+            <div>
+              <span class="v16-plat-pill is-pc">Dành cho Chủ Phòng PC Windows</span>
+              <h3 style="margin:12px 0 8px;font-family:var(--font-display);font-size:1.35rem;color:var(--ink-primary);">Nút “Mở Tường Lửa” 1 Chạm</h3>
+              <p style="margin:0 0 12px;color:var(--ink-secondary);">Khi mở phòng trên máy tính lần đầu, Windows Defender Firewall thường tự chặn các thiết bị khác trong Wi-Fi tìm thấy máy bạn.</p>
+              <p style="margin:0;color:var(--ink-secondary);">Ngay trong bảng <strong>Phòng LAN</strong> trên PC đã có sẵn nút <strong style="color:var(--gold-bright);">Mở Tường Lửa</strong> — chỉ cần <strong>bấm 1 chạm</strong> và xác nhận cho phép, ngay lập tức điện thoại Android và các PC khác sẽ quét thấy và nối vào mượt mà.</p>
+            </div>
+            <div>
+              <span class="v16-plat-pill is-jade">Kiểm Tra Nhanh 3 Điểm</span>
+              <ul class="v16-list">
+                <li><strong>Không dùng lẫn 4G &amp; Wi-Fi:</strong> Tắt dữ liệu di động trên điện thoại nếu đang bắt Wi-Fi, bảo đảm mọi máy chung 1 nguồn mạng.</li>
+                <li><strong>Thử Nhập IP Thủ Công:</strong> Wi-Fi quán cà phê hay bật chế độ cách ly máy khách — hãy gõ thẳng dãy số IP hiện trên màn hình Chủ Phòng.</li>
+                <li><strong>Kiểm tra mã PIN:</strong> Nếu Chủ Phòng không đổi thì mặc định luôn là <span class="lan-code">111111</span>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="lan-grid-2" style="margin-top:20px;" data-reveal>
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_fw_blocked.webp" data-lightbox-cap="Khi thấy dòng cảnh báo màu cam Tường lửa Windows đang chặn, chỉ cần bấm nút Mở tường lửa 1 chạm ở góc phải.">
+              <img src="./assets/v1016_real_lan_fw_blocked.webp" alt="Cảnh báo tường lửa Windows chặn và nút Mở tường lửa" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Trước khi mở Tường lửa</strong>Hiện cảnh báo cam — bấm nút <strong>Mở tường lửa</strong> để cấp phép.</figcaption>
+          </figure>
+
+          <figure class="v16-shot-card">
+            <button class="v16-shot-btn" type="button" data-lightbox-src="./assets/v1016_real_lan_fw_ok.webp" data-lightbox-cap="Sau khi bấm Mở tường lửa, trạng thái chuyển sang chữ xanh Đã mở Tường lửa Windows — bạn bè có thể vào ngay.">
+              <img src="./assets/v1016_real_lan_fw_ok.webp" alt="Trạng thái xanh Đã mở Tường lửa Windows sẵn sàng kết nối" width="1024" height="606" loading="lazy" />
+            </button>
+            <figcaption class="v16-shot-cap"><strong>Sau khi bấm Mở tường lửa</strong>Dòng chữ xanh báo sẵn sàng — điện thoại và PC khác vào được ngay.</figcaption>
+          </figure>
+        </div>
+
+        <div class="v16-callout is-warn" style="margin-top:20px;" data-reveal>
+          <strong>Nếu bị lag hoặc lỗi sau khi đóng phòng LAN / thao tác sai:</strong> Sau khi bấm <strong>Đóng phòng</strong> LAN hoặc lỡ thao tác nhầm khiến game bị đứng, lag hay không tìm thấy nhân vật/phòng — bạn hãy <strong>tắt hẳn cửa sổ game (client), đợi khoảng 10 giây rồi khởi động lại game</strong>. Máy sẽ làm mới sạch kết nối và vào lại bình thường (hoàn toàn không mất nhân vật).
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="co-op-an-toan">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">Phần 5 · Chơi hết mình, giữ đồ trọn vẹn</span>
+            <h2 class="sec-title">Trải Nghiệm Co-op &amp; Cam Kết An Toàn 100% Nhân Vật</h2>
+          </div>
+        </div>
+
+        <div class="lan-grid-2" data-reveal>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Những Gì Làm Được Khi Chơi Chung</h3>
+            <ul>
+              <li><strong>Đánh quái &amp; săn Boss thời gian thực:</strong> Cùng nhau hạ Boss Hoàng Kim, Boss Ông Già Noel hoặc quét sạch bãi quái tinh anh.</li>
+              <li><strong>Đi chung Phó Bản:</strong> Lập tổ đội vào Phó Bản; phần thưởng và vật phẩm rớt được <strong>chia công bằng cho từng thành viên</strong>.</li>
+              <li><strong>Hưởng đủ 14 vòng sáng đồng đội:</strong> Chỉ cần đứng gần nhau trong tổ đội là nhận đủ hiệu ứng cộng hưởng môn phái.</li>
+              <li><strong>Giao lưu PK &amp; Tỷ thí:</strong> Thử sức so chiêu công bằng ngay giữa nhóm bạn bè.</li>
+            </ul>
+          </article>
+          <article class="bento-card">
+            <div class="bento-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+            <h3>An Toàn Dữ Liệu Tuyệt Đối</h3>
+            <ul>
+              <li><strong>Tự trả nhân vật về máy gốc:</strong> Toàn bộ kinh nghiệm (EXP), vàng, trang bị và vật phẩm bạn cày được trong lúc chơi chung đều tự động lưu trả về máy gốc khi rời phòng.</li>
+              <li><strong>Rớt mạng vẫn không mất đồ:</strong> Dù Chủ Phòng tắt máy hay điện thoại bị mất Wi-Fi giữa chừng, dữ liệu nhân vật của bạn vẫn được giữ an toàn — <strong>không bao giờ ghi đè mất nhân vật</strong>.</li>
+              <li>Muốn yên tâm tuyệt đối hơn nữa? Xem thêm <a class="v16-inline-link" href="./v1-0-15.html">Hướng Dẫn Sao Lưu Cloud &amp; Chuyển Máy</a>.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="v16-callout is-jade" style="margin-top:20px;" data-reveal>
+          <strong>Mẹo cho Chủ Phòng:</strong> Trước khi rời game để tắt phòng, hãy báo bạn bè bấm thoát phòng trước hoặc kiểm tra mọi người đã nhận xong phần thưởng Boss để ai cũng mang đủ chiến lợi phẩm về máy mình. Sau khi đóng phòng LAN (hoặc khi thao tác nhầm), nếu thấy lag hoặc lỗi kết nối, hãy <strong>tắt hẳn game, đợi 10 giây rồi mở lại</strong> để máy chạy mượt như ban đầu.
+        </div>
+
+        <nav class="v16-subnav-bar" aria-label="Điều hướng giữa các phần Ver. 1.0.16">
+          <a class="v16-subnav-btn" href="./su-kien-giang-sinh.html">
+            <span class="v16-subnav-dir">← Phần trước</span>
+            <span class="v16-subnav-title">Sự Kiện Giáng Sinh</span>
+          </a>
+          <a class="v16-subnav-btn is-home" href="./index.html">
+            <span class="v16-subnav-dir">Trung tâm</span>
+            <span class="v16-subnav-title">Trang Chủ 1.0.16</span>
+          </a>
+          <a class="v16-subnav-btn is-next" href="./chuyen-sinh-6-ky-nang-noel.html">
+            <span class="v16-subnav-dir">Phần tiếp theo →</span>
+            <span class="v16-subnav-title">Chuyển Sinh 6 &amp; 4 Bí Kíp</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Phiên bản Offline PC &amp; Android.</div>
+      <div class="footer-links">
+        <a href="./index.html">Trang Chủ</a>
+        <a href="./su-kien-giang-sinh.html">Sự Kiện Noel</a>
+        <a href="./lan-choi-chung.html">Chơi Chung LAN</a>
+        <a href="./chuyen-sinh-6-ky-nang-noel.html">CS6 &amp; 4 Bí Kíp</a>
+        <a href="./dieu-chinh-1-0-16.html">Cân Bằng 1.0.16</a>
+        <a href="./v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./patch-notes.html">Cập Nhật 1.0.14</a>
+        <a href="../guide/index.html">Cẩm Nang Tân Thủ</a>
+        <a href="../privacy-policy.html">Chính sách quyền riêng tư</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="align-self:center;font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=20261206b" defer></script>
+</body>
+</html>
