@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thợ Rèn Thần Bí (Huyền Bí) — Rút &amp; Khắc Dòng, Bảo Thạch &amp; 23 Vật Phẩm — Cẩm Nang KVGH</title>
+  <meta name="description" content="Hướng dẫn chuẩn Ver. 1.0.16 về 6 tính năng Thợ Rèn Thần Bí (hủy khóa, đổi hệ, Kết Tinh rút &amp; khắc dòng, Bảo Thạch ×2, Lò Bát Quái, đặt lại Ấn), kèm 2 video thực chiến và kệ 23 nhóm vật phẩm." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Thợ Rèn Thần Bí (Huyền Bí) — Rút &amp; Khắc Dòng, Bảo Thạch &amp; 23 Vật Phẩm — Cẩm Nang KVGH" />
+  <meta property="og:description" content="6 tính năng Thợ Rèn Thần Bí, 2 video thao tác thực tế &amp; kệ 23 nhóm vật phẩm cập nhật chuẩn Ver. 1.0.16." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/guide/assets/guide_forge_items_real.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./guide.css?v=20261206b" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../updates/" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="../updates/">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="../updates/index.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge is-new">BETA</span></a>
+              <a class="nav-ver-sub" href="../updates/su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="../updates/chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="../updates/dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="../updates/patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Sự Kiện &amp; Tiện Ích</div>
+                <a class="has-tag" href="../updates/su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../updates/chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="../updates/v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+                <a href="../updates/dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+                <a href="./simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="./cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="./tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag active" href="./tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="./tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="./vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss &amp; Cày Cuốc</div>
+                <a href="./san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="./da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="./cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="./hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a href="./tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="./pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="./index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="../updates/#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+  <main class="detail-backdrop">
+    <div class="wrap">
+      <div class="detail-bar">
+        <nav class="detail-crumbs" aria-label="Breadcrumb">
+          <a href="../updates/">Trang Chủ</a><span>›</span>
+          <a href="./index.html">Cẩm Nang</a><span>›</span>
+          <span>Trang Bị &amp; Rèn</span><span>›</span>
+          <span style="color:#f4eee3;">Thợ Rèn Huyền Bí &amp; Vật Phẩm</span>
+        </nav>
+        <a class="detail-back-link" href="./index.html">← Danh Mục Cẩm Nang</a>
+      </div>
+
+      <div class="detail-grid">
+        <article class="paper-sheet">
+          <span class="paper-kicker">Thợ Rèn Thần Bí · Có Video Hướng Dẫn · Ver. 1.0.16</span>
+          <h1>Thợ Rèn Thần Bí (Huyền Bí) — Rút &amp; Khắc Dòng, Bảo Thạch &amp; 23 Vật Phẩm</h1>
+          <div class="paper-meta">
+            <span>Chuyên mục: <strong>Trang Bị, Đá &amp; Rèn</strong></span>
+            <span>Áp dụng: <strong>PC &amp; Android Offline</strong></span>
+            <span>Bản Tam Giới · Ver. 1.0.16</span>
+          </div>
+
+          <p><strong>Thợ Rèn Thần Bí</strong> (đứng cạnh <a class="inline-link" href="./tho-ren.html">Thợ Rèn thường</a> ở Vân Mộc, Thanh Khê, Thiên Nguyên) lo 6 mảng chuyên sâu: <strong>hủy khóa, đổi hệ đồ, Kết Tinh, Bảo Thạch, Lò Bát Quái</strong> và <strong>đặt lại Ấn/Trang Sức</strong>.</p>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/guide_forge_items_real.webp" alt="Nhận diện Thủy Tinh, Ngọc 3 hệ và vật phẩm rèn tại Thợ Rèn Huyền Bí" width="1280" height="720" loading="eager" />
+            <figcaption><span>Thủy Tinh, Ngọc 3 hệ &amp; đá nâng cấp tại Thợ Rèn Thần Bí.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <div class="callout">
+            <strong class="co-title">Mục Lục Nhanh</strong>
+            <strong>Phần I:</strong> <a class="inline-link" href="#huy-khoa">1. Hủy Khóa</a> · <a class="inline-link" href="#chuyen-doi">2. Đổi Đồ</a> · <a class="inline-link" href="#ket-tinh">3. Kết Tinh</a> · <a class="inline-link" href="#bao-thach">4. Bảo Thạch</a> · <a class="inline-link" href="#lo-bat-quai">5. Lò Bát Quái</a> · <a class="inline-link" href="#dat-lai-an">6. Đặt Lại Ấn</a><br />
+            <strong>Phần II:</strong> <a class="inline-link" href="#ke-vat-pham">★ Kệ 23 Nhóm Vật Phẩm</a> · <a class="inline-link" href="#bang-cong-thuc-nhanh">Bảng Tra Nhanh</a> · <a class="inline-link" href="./san-boss-vat-pham-quy.html">Săn 65 Vật Phẩm Quý</a>
+          </div>
+
+          <div class="callout is-jade">
+            <strong class="co-title">Mua Rẻ Bằng Xu Ở Thợ Rèn Thường Kế Bên</strong>
+            Thủy Tinh (3k–12k Xu), Ngọc C1–7 (5k–35k Xu), 5 Đèn (10k Xu), Nguyên Thạch &amp; Mảnh TS 5G (50 viên = 2v Xu) đều bán ở <strong>Thợ Rèn thường → Mua Vật Phẩm</strong>.
+          </div>
+
+          <h2 id="huy-khoa">Phần I · 1. Hủy Khóa Vĩnh Viễn (0 Xu)</h2>
+          <ul>
+            <li>Chọn lọc (1–5 món) hoặc <strong>Hủy Khóa Nhanh</strong> để mở giao dịch/bày Sạp; <strong>không tự giám định</strong> Tọa Kỵ hay Ngọc đóng kín.</li>
+          </ul>
+
+          <h2 id="chuyen-doi">Phần I · 2. Đổi Vũ Khí · Ngựa · An Bang · Định Quốc</h2>
+          <div class="table-wrap"><table class="data-table">
+            <thead>
+              <tr><th>Dịch Vụ</th><th>Phí</th><th>Quy Tắc</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Đổi 10 Loại Thần Binh</strong></td><td class="txt-jade"><strong>0 Xu</strong></td><td>Giữ 100% +cường hóa, tiềm năng, Ngũ Hành, lỗ, ngọc &amp; Kết Tinh (Linh/Tiên Giới; Thần Long khóa bảo vệ).</td></tr>
+              <tr><td><strong>Đổi Kỹ Năng Tọa Kỵ</strong></td><td><strong>10v Xu</strong></td><td>Ngựa đã giám định — quay lại dòng +Kỹ Năng theo môn phái hiện tại.</td></tr>
+              <tr><td><strong>Đổi Ngũ Hành An Bang / TS</strong></td><td><strong>10v Xu</strong></td><td>Chọn thẳng Kim/Mộc/Thủy/Hỏa/Thổ cho đồ đang mặc (<a class="inline-link" href="./simbot-pk.html#ngu-hanh">bảng Ngũ Hành</a>).</td></tr>
+              <tr><td><strong>Đổi Chỉ Số Định Quốc</strong></td><td><strong>10v Xu</strong></td><td>Chọn hướng Sức Mạnh / Thân Pháp / Sinh Khí / Nội Công cho đồ đang mặc.</td></tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="ket-tinh">Phần I · 3. Kết Tinh — Rút &amp; Khắc Dòng ★</h2>
+          <div class="card-grid-2">
+            <div class="info-card">
+              <span class="card-badge">Bước 1 · Chiết Xuất</span>
+              <p><strong>1 Đồ phôi</strong> + <strong>3 <a class="inline-link" href="#vp-ket-tinh-5-10">Kết Tinh bậc ≥ phôi</a></strong> + <strong>1 <a class="inline-link" href="#vp-chat-tach-1-6">Chất Tách</a></strong>. Đồ phôi còn nguyên; Kết Tinh giữ dấu <strong>★</strong>.</p>
+            </div>
+            <div class="info-card">
+              <span class="card-badge is-jade">Bước 2 · Khắc Kết</span>
+              <p><strong>1 Đồ chính</strong> + <strong>Kết Tinh đã rút</strong>. Kết Tinh B5–10 vẫn <strong>khắc lên HKMP, Bạch Kim, Ám &amp; Thần Long</strong>! <em>(Phàm Giới tối đa dòng 1–6.)</em></p>
+            </div>
+          </div>
+          <article class="kv-video-card is-inline">
+            <div class="kv-video-stage" data-yt-id="b3J0otiR4vc" data-yt-title="Chiết Xuất &amp; Khắc Dòng Thuộc Tính Tại Thợ Rèn Thần Bí">
+              <button class="kv-video-trigger" type="button" aria-label="Phát video: Chiết Xuất &amp; Khắc Dòng Thuộc Tính Tại Thợ Rèn Thần Bí">
+                <img src="https://i.ytimg.com/vi/b3J0otiR4vc/maxresdefault.jpg" alt="Chiết Xuất &amp; Khắc Dòng Thuộc Tính Tại Thợ Rèn Thần Bí" width="1280" height="720" loading="lazy" />
+                <span class="kv-video-scrim" aria-hidden="true"></span>
+                <span class="kv-play-btn" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .77.84 1.24 1.5.84l10.6-6.86a1 1 0 0 0 0-1.68L9.5 4.3A1 1 0 0 0 8 5.14z"/></svg>
+                </span>
+                <span class="kv-video-dur">2:02</span>
+              </button>
+            </div>
+            <div class="kv-video-body">
+              <span class="kv-video-kicker">Video Thao Tác · Rút &amp; Khắc Dòng</span>
+              <h3 class="kv-video-title">Chiết Xuất &amp; Khắc Dòng Thuộc Tính (Không Mất Phôi)</h3>
+              <p class="kv-video-desc">Xem thao tác trực tiếp tại Thợ Rèn Thần Bí: đồ phôi còn nguyên vẹn, giữ nguyên +cường hóa &amp; dấu ★ khi khắc sang đồ chính.</p>
+              <div class="kv-video-actions">
+                <a class="kv-yt-ext" href="https://youtu.be/b3J0otiR4vc" target="_blank" rel="noopener noreferrer">Xem trên YouTube</a>
+                <a class="kv-guide-jump" href="./kham-tach-da.html#bang-14-dong">Bảng 14 Chất Tách →</a>
+              </div>
+            </div>
+          </article>
+          <div class="table-wrap"><table class="data-table">
+            <thead>
+              <tr><th>Dòng</th><th>Chất Tách</th><th>Nguồn Kiếm (Ver. 1.0.16)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1–6</strong></td><td><a class="inline-link" href="#vp-chat-tach-1-6">Sáng/Tối 1–3</a></td><td class="txt-jade"><strong>80 Điểm Dã Tẩu = 6 lọ</strong> · Boss &amp; Rương PB</td></tr>
+              <tr><td><strong>13 (☯ 1)</strong></td><td><a class="inline-link" href="#vp-chat-tach-13">Đặc Biệt 1</a></td><td class="txt-jade"><strong>Rồng Sa Mạc 2</strong> (~6,4%) + <strong>1%</strong> Boss 70+ / PB</td></tr>
+              <tr><td><strong>7–12 &amp; 14</strong></td><td><a class="inline-link" href="#vp-chat-tach-7-14">Sáng/Tối 4–6 &amp; ĐB 2</a></td><td class="txt-jade"><strong>1% cố định:</strong> Boss HK Map ≥70 &amp; PB (<a class="inline-link" href="./san-boss-vat-pham-quy.html">65 món quý</a>)</td></tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="bao-thach">Phần I · 4. Bảo Thạch — Đục Lỗ, Mạ ×2 &amp; Gỡ 100%</h2>
+          <div class="table-wrap"><table class="data-table">
+            <thead>
+              <tr><th>Lỗ</th><th>Trang Bị</th><th>Đục + Xu</th><th>Đổi Màu</th><th>Khảm</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1</strong></td><td>Tất cả</td><td><a class="inline-link" href="#vp-hoang-thuy-tinh">Mảnh Hoàng</a> + 5v</td><td><a class="inline-link" href="#vp-tu-thuy-tinh">Mảnh Tử</a></td><td><a class="inline-link" href="#vp-luc-thuy-tinh">Mảnh Lục</a></td></tr>
+              <tr><td><strong>2</strong></td><td>Tất cả (max Áo/Mũ/TS)</td><td><a class="inline-link" href="#vp-hoang-thuy-tinh">Hoàng TT</a> + 10v</td><td><a class="inline-link" href="#vp-tu-thuy-tinh">Tử TT</a></td><td><a class="inline-link" href="#vp-luc-thuy-tinh">Lục TT</a></td></tr>
+              <tr><td><strong>3</strong></td><td>Chỉ <strong>VK &amp; Ngựa</strong></td><td><a class="inline-link" href="#vp-hoang-thuy-tinh">Hoàng BT</a> + 15v</td><td><a class="inline-link" href="#vp-tu-thuy-tinh">Tử BT</a></td><td><a class="inline-link" href="#vp-luc-thuy-tinh">Lục BT</a></td></tr>
+              <tr><td><strong>4</strong></td><td>Chỉ <strong>VK &amp; Ngựa</strong></td><td><a class="inline-link" href="#vp-hoang-thuy-tinh">Hoàng Bích Tỳ</a> + 20v</td><td><a class="inline-link" href="#vp-tu-thuy-tinh">Tử Bích Tỳ</a></td><td><a class="inline-link" href="#vp-luc-thuy-tinh">Lục Bích Tỳ</a></td></tr>
+            </tbody>
+          </table></div>
+          <ul>
+            <li><strong>Mạ lỗ ×2 &amp; Gỡ ngọc 0 Xu:</strong> <a class="inline-link" href="#vp-thuy-ngan">Thủy Ngân</a> nâng Cực Phẩm ×2 (đổi màu vẫn giữ ×2); <a class="inline-link" href="#vp-bat-quai-bi-ngan">Bát Quái Bí Ngân</a> hóa Ngũ Sắc. Đặt <strong>DUY NHẤT 1 món có ngọc</strong> vào mục <em>Khảm &amp; Gỡ</em> để tháo sạch ngọc miễn phí 100%.</li>
+            <li><strong>Hợp ngọc &amp; Di truyền:</strong> Ghép 3 ngọc (kẹp <a class="inline-link" href="#vp-phu-hop-ngoc">Phù</a> = 100%); soi lại bằng <a class="inline-link" href="#vp-quy-chan-kinh">Quy Chân Kính</a> + <a class="inline-link" href="#vp-chieu-dang">Đèn</a>; dời sang đồ mới bằng <a class="inline-link" href="#vp-da-truyen-thua-ngoc">Đá Truyền Thừa</a> (+5v Xu/lỗ).</li>
+          </ul>
+          <article class="kv-video-card is-inline">
+            <div class="kv-video-stage" data-yt-id="jdjFE5bG9Hk" data-yt-title="Đục Lỗ Cực Phẩm ×2, Khảm &amp; Gỡ Bảo Thạch 100%">
+              <button class="kv-video-trigger" type="button" aria-label="Phát video: Đục Lỗ Cực Phẩm ×2, Khảm &amp; Gỡ Bảo Thạch 100%">
+                <img src="https://i.ytimg.com/vi/jdjFE5bG9Hk/maxresdefault.jpg" alt="Đục Lỗ Cực Phẩm ×2, Khảm &amp; Gỡ Bảo Thạch 100%" width="1280" height="720" loading="lazy" />
+                <span class="kv-video-scrim" aria-hidden="true"></span>
+                <span class="kv-play-btn" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .77.84 1.24 1.5.84l10.6-6.86a1 1 0 0 0 0-1.68L9.5 4.3A1 1 0 0 0 8 5.14z"/></svg>
+                </span>
+                <span class="kv-video-dur">3:12</span>
+              </button>
+            </div>
+            <div class="kv-video-body">
+              <span class="kv-video-kicker">Video Thao Tác · Đục Lỗ &amp; Bảo Thạch</span>
+              <h3 class="kv-video-title">Đục Lỗ Cực Phẩm ×2, Khảm &amp; Gỡ Bảo Thạch 100%</h3>
+              <p class="kv-video-desc">Xem trọn quy trình đục 4 lỗ, đổi màu Tử Thủy Tinh, mạ Thủy Ngân ×2 / Bát Quái Bí Ngân, soi đèn, khảm &amp; tháo ngọc 0 Xu.</p>
+              <div class="kv-video-actions">
+                <a class="kv-yt-ext" href="https://youtu.be/jdjFE5bG9Hk" target="_blank" rel="noopener noreferrer">Xem trên YouTube</a>
+                <a class="kv-guide-jump" href="./kham-tach-da.html#cac-loai-lo">Xem đủ 32 nguyên liệu →</a>
+              </div>
+            </div>
+          </article>
+
+          <details class="mat-extra-fold">
+            <summary>Xem bảng Cộng Hưởng Lỗ Thường vs Cực Phẩm ×2 (Ngọc C1–7)</summary>
+            <div class="table-wrap"><table class="data-table">
+              <thead>
+                <tr><th>Chỉ Số Ngọc</th><th>Lỗ Thường (C1 → C7)</th><th>Cực Phẩm ×2 (C1 → C7)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Sinh / Nội Lực</strong></td><td>+50 · +100 · +150 · +200 · +300 · +400 · +500</td><td class="txt-jade"><strong>+100 · +200 · +300 · +400 · +600 · +800 · +1.000</strong></td></tr>
+                <tr><td><strong>Công / Kháng 5 Hệ / TN / Xuyên Kháng</strong></td><td>+5 · +10 · +15 · +25 · +40 · +60 · +80</td><td class="txt-jade"><strong>+10 · +20 · +30 · +50 · +80 · +120 · +160</strong></td></tr>
+                <tr><td><strong>Chính Xác / Né / Hóa Giải / Kháng All</strong></td><td>+10 · +20 · +30 · +40 · +50 · +60 · +70</td><td class="txt-jade"><strong>+20 · +40 · +60 · +80 · +100 · +120 · +150</strong></td></tr>
+                <tr><td><strong>Giảm Bị Thương</strong></td><td>-1 · -1 · -1 · -2 · -2 · -2 · -3</td><td class="txt-jade"><strong>-1 · -2 · -2 · -3 · -4 · -5 · -6</strong></td></tr>
+              </tbody>
+            </table></div>
+          </details>
+
+          <h2 id="lo-bat-quai">Phần I · 5. Lò Bát Quái (5 Công Thức)</h2>
+          <details class="mat-extra-fold">
+            <summary>Mở xem 5 công thức Lò Bát Quái (Ghép Hoàng Kim, Lên Bạch Kim, Đổi Hệ, Ép Thủy Tinh)</summary>
+            <div class="recipe-grid" style="margin-top:8px;">
+              <div class="recipe-card">
+                <h4>1. Ghép 3 → 1 Hoàng Kim</h4>
+                <div class="recipe-formula">3 Đồ Hoàng Kim giống nhau → Bậc cao hơn (+20%)</div>
+                <p>Phỏng Chế C5 → Tinh Xảo C8 → Cực Phẩm C10 (giữ mức + cao nhất; Linh/Tiên Giới).</p>
+              </div>
+              <div class="recipe-card">
+                <h4>2. Thăng Bạch Kim</h4>
+                <div class="recipe-formula">1 Hoàng Kim + 1 Trân Phẩm Thạch (+2 Cổ Thần)</div>
+                <p>Nâng thẳng lên phẩm <strong>Bạch Kim (+20%)</strong> (Linh/Tiên Giới).</p>
+              </div>
+              <div class="recipe-card">
+                <h4>3. Đổi Ngũ Hành Đồ</h4>
+                <div class="recipe-formula">1 Đồ + 1 Chuyển Sinh Đan → Xoay 5 Hệ</div>
+                <p>Tự chặn trên đồ <strong>Ám</strong> tránh tụt hệ.</p>
+              </div>
+              <div class="recipe-card">
+                <h4>4. Ép 6 → 1 Thủy Tinh &amp; Đa Năng</h4>
+                <div class="recipe-formula">6 Thủy Tinh cùng bậc → 1 Bậc kế (100%)</div>
+                <p>Quên nhánh cứ dùng <strong>Lò Bát Quái Đa Năng</strong> (5 ô).</p>
+              </div>
+            </div>
+          </details>
+
+          <h2 id="dat-lai-an">Phần I · 6. Đặt Lại Ấn &amp; Trang Sức</h2>
+          <ul>
+            <li><strong>Ấn:</strong> 2 <a class="inline-link" href="#vp-ngu-hanh-nguyen-thach">Nguyên Thạch</a> + 10v Xu · <strong>Trang Sức (B5–10):</strong> 2 <a class="inline-link" href="#vp-manh-trang-suc-5g">Mảnh TS 5G</a> + 10v Xu.</li>
+            <li>Dòng đạt <strong>Max Sao ★</strong> (nổ 20%) <strong>tự khóa miễn phí 100%</strong>; dùng <a class="inline-link" href="#vp-hua-nguyen-chau">Hứa Nguyện Châu</a> nếu muốn giữ dòng thường.</li>
+          </ul>
+
+          <h2 id="ke-vat-pham">Phần II · Kệ 23 Nhóm Vật Phẩm</h2>
+          <div id="danh-sach-vat-pham-than-bi" class="mat-shelf-wrap">
+            <div class="mat-shelf-head">
+              <h3>Kệ 23 Nhóm Vật Phẩm Thợ Rèn Thần Bí</h3>
+              <p>Ô xanh ngọc là vật phẩm hiếm thuộc bảng <a class="inline-link" href="./san-boss-vat-pham-quy.html">65 Vật Phẩm Quý</a> (xem chi tiết nguồn Boss / Tháp / Map 130+). Gõ tìm hoặc bấm ảnh.</p>
+            </div>
+          <label class="mat-shelf-search" aria-label="Tìm nhanh vật phẩm trên kệ">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" data-mat-search placeholder="Tìm nhanh nguyên liệu..." autocomplete="off" />
+          </label>
+            <div class="mat-filter-bar" role="toolbar" aria-label="Lọc nhóm vật phẩm">
+              <button class="mat-filter-btn active" type="button" data-mat-filter="all" aria-pressed="true">Tất Cả (23)</button><button class="mat-filter-btn" type="button" data-mat-filter="bat-quai-an" aria-pressed="false">Bát Quái &amp; Ấn (6)</button><button class="mat-filter-btn" type="button" data-mat-filter="duc-ma-lo" aria-pressed="false">Đục &amp; Mạ Lỗ (4)</button><button class="mat-filter-btn" type="button" data-mat-filter="ngoc-dao-cu" aria-pressed="false">Khảm &amp; Ngọc (8)</button><button class="mat-filter-btn" type="button" data-mat-filter="ket-tinh-tach" aria-pressed="false">Kết Tinh &amp; Tách (5)</button>
+            </div>
+            <div class="mat-shelf-grid">
+        <a class="mat-tile is-boss-new" href="#vp-tran-pham-thach" data-mat-group="bat-quai-an" data-mat-kw="tran pham thach bach kim thap 40 map 130 2% ruong thuy tac"><span class="mat-icon-slot"><img src="./assets/mats/mat_332.webp" alt="Trân Phẩm Thạch" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Trân Phẩm Thạch</strong><span class="mat-tile-sub">Bạch Kim · 2% Tháp 40+/130+</span></a>
+        <a class="mat-tile" href="#vp-manh-co-than" data-mat-group="bat-quai-an" data-mat-kw="manh co than tach do hoang kim"><span class="mat-icon-slot"><img src="./assets/mats/mat_209.webp" alt="Mảnh Cổ Thần" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Mảnh Cổ Thần</strong><span class="mat-tile-sub">Lên Bạch Kim &amp; rèn</span></a>
+        <a class="mat-tile" href="#vp-chuyen-sinh-dan" data-mat-group="bat-quai-an" data-mat-kw="chuyen sinh dan hoa son doi ngu hanh"><span class="mat-icon-slot"><img src="./assets/mats/mat_237.webp" alt="Chuyển Sinh Đan" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Chuyển Sinh Đan</strong><span class="mat-tile-sub">Đổi Ngũ Hành &amp; CS</span></a>
+        <a class="mat-tile" href="#vp-ngu-hanh-nguyen-thach" data-mat-group="bat-quai-an" data-mat-kw="ngu hanh nguyen thach an thong thien thap"><span class="mat-icon-slot"><img src="./assets/mats/mat_184.webp" alt="Ngũ Hành Nguyên Thạch" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Ngũ Hành Nguyên Thạch</strong><span class="mat-tile-sub">Quay Ngũ Hành Ấn</span></a>
+        <a class="mat-tile" href="#vp-manh-trang-suc-5g" data-mat-group="bat-quai-an" data-mat-kw="manh trang suc 5 giai thong thien thap"><span class="mat-icon-slot"><img src="./assets/mats/mat_360.webp" alt="Mảnh Trang Sức (5G)" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Mảnh Trang Sức (5G)</strong><span class="mat-tile-sub">Quay Trang Sức</span></a>
+        <a class="mat-tile is-boss-new" href="#vp-hua-nguyen-chau" data-mat-group="bat-quai-an" data-mat-kw="hua nguyen chau khoa dong an trang suc thap 40 map 130 2%"><span class="mat-icon-slot"><img src="./assets/gems/gem_336.webp" alt="Hứa Nguyện Châu" width="56" height="56" loading="eager" /></span><strong class="mat-tile-name">Hứa Nguyện Châu</strong><span class="mat-tile-sub">Khóa dòng · 2% Tháp 40+/130+</span></a>
+        <a class="mat-tile" href="#vp-hoang-thuy-tinh" data-mat-group="duc-ma-lo" data-mat-kw="hoang thuy tinh bao thach bich ty duc lo"><span class="mat-icon-slot"><img src="./assets/gems/gem_255.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Bộ 4 Hoàng Thủy Tinh</strong><span class="mat-tile-sub">Đục Lỗ 1→4 (+5..20v)</span></a>
+        <a class="mat-tile" href="#vp-tu-thuy-tinh" data-mat-group="duc-ma-lo" data-mat-kw="tu thuy tinh bao thach bich ty doi mau"><span class="mat-icon-slot"><img src="./assets/gems/gem_295.webp" alt="Bộ 4 Tử Thủy Tinh" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Bộ 4 Tử Thủy Tinh</strong><span class="mat-tile-sub">Đổi Màu Lỗ 1→4</span></a>
+        <a class="mat-tile" href="#vp-thuy-ngan" data-mat-group="duc-ma-lo" data-mat-kw="thuy ngan ruc ro cuc pham x2"><span class="mat-icon-slot"><img src="./assets/gems/gem_333.webp" alt="Thủy Ngân Rực Rỡ" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Thủy Ngân Rực Rỡ</strong><span class="mat-tile-sub">Lỗ Cực Phẩm (×2)</span></a>
+        <a class="mat-tile is-boss-new" href="#vp-bat-quai-bi-ngan" data-mat-group="duc-ma-lo" data-mat-kw="bat quai bi ngan lo ngu sac thap 40 map 130 2%"><span class="mat-icon-slot"><img src="./assets/gems/gem_334.webp" alt="Bát Quái Bí Ngân" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Bát Quái Bí Ngân</strong><span class="mat-tile-sub">Lỗ Ngũ Sắc · 2% Tháp 40+/130+</span></a>
+        <a class="mat-tile" href="#vp-luc-thuy-tinh" data-mat-group="ngoc-dao-cu" data-mat-kw="luc thuy tinh bao thach bich ty kham ngoc"><span class="mat-icon-slot"><img src="./assets/gems/gem_250.webp" alt="Bộ 4 Lục Thủy Tinh" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Bộ 4 Lục Thủy Tinh</strong><span class="mat-tile-sub">Khảm Ngọc Lỗ 1→4</span></a>
+        <a class="mat-tile" href="#vp-ngoc-thanh-minh" data-mat-group="ngoc-dao-cu" data-mat-kw="ngoc thanh minh lam mau xuyen khang"><span class="mat-icon-slot"><img src="./assets/gems/gem_266.webp" alt="Ngọc Thanh Minh (1–7)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Ngọc Thanh Minh (1–7)</strong><span class="mat-tile-sub">Lỗ Lam · Máu · Xuyên Kháng</span></a>
+        <a class="mat-tile" href="#vp-ngoc-xich-viem" data-mat-group="ngoc-dao-cu" data-mat-kw="ngoc xich viem do cong bao kich"><span class="mat-icon-slot"><img src="./assets/gems/gem_276.webp" alt="Ngọc Xích Viêm (1–7)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Ngọc Xích Viêm (1–7)</strong><span class="mat-tile-sub">Lỗ Đỏ · Công · % ST</span></a>
+        <a class="mat-tile" href="#vp-ngoc-tu-ha" data-mat-group="ngoc-dao-cu" data-mat-kw="ngoc tu ha tim khang ne choang"><span class="mat-icon-slot"><img src="./assets/gems/gem_286.webp" alt="Ngọc Tử Hà (1–7)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Ngọc Tử Hà (1–7)</strong><span class="mat-tile-sub">Lỗ Tím · Kháng · Né</span></a>
+        <a class="mat-tile" href="#vp-chieu-dang" data-mat-group="ngoc-dao-cu" data-mat-kw="cuu tieu ngoc chieu dang den giam dinh"><span class="mat-icon-slot"><img src="./assets/gems/gem_335.webp" alt="Cửu Tiêu Ngọc Chiếu Đăng" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Cửu Tiêu Ngọc Chiếu Đăng</strong><span class="mat-tile-sub">Giám Định (1–7 cây)</span></a>
+        <a class="mat-tile" href="#vp-quy-chan-kinh" data-mat-group="ngoc-dao-cu" data-mat-kw="ngoc thach quy chan kinh"><span class="mat-icon-slot"><img src="./assets/gems/gem_330.webp" alt="Ngọc Thạch Quy Chân Kính" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Ngọc Thạch Quy Chân Kính</strong><span class="mat-tile-sub">Quay lại dòng ngọc</span></a>
+        <a class="mat-tile" href="#vp-phu-hop-ngoc" data-mat-group="ngoc-dao-cu" data-mat-kw="phu bao ho hop thanh ngoc 100%"><span class="mat-icon-slot"><img src="./assets/gems/gem_331.webp" alt="Phù Bảo Hộ Hợp Thành Ngọc" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Phù Bảo Hộ Hợp Thành Ngọc</strong><span class="mat-tile-sub">Hợp Ngọc 100%</span></a>
+        <a class="mat-tile" href="#vp-da-truyen-thua-ngoc" data-mat-group="ngoc-dao-cu" data-mat-kw="da truyen thua bao thach di truyen"><span class="mat-icon-slot"><img src="./assets/gems/gem_221.webp" alt="Đá Truyền Thừa Bảo Thạch" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Đá Truyền Thừa Bảo Thạch</strong><span class="mat-tile-sub">Dời lỗ &amp; ngọc</span></a>
+        <a class="mat-tile" href="#vp-ket-tinh-5-10" data-mat-group="ket-tinh-tach" data-mat-kw="ket tinh chiet xuat bac 5 6 7 8 9 10"><span class="mat-icon-slot"><img src="./assets/gems/gem_300.webp" alt="Kết Tinh (B5–10)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Kết Tinh (B5–10)</strong><span class="mat-tile-sub">Rút B5–10 (×3)</span></a>
+        <a class="mat-tile is-boss-new" href="#vp-ket-tinh-11-14" data-mat-group="ket-tinh-tach" data-mat-kw="ket tinh chiet xuat bac 11 12 13 14 hkmp boss 100 pho ban 1%"><span class="mat-icon-slot"><img src="./assets/gems/gem_300.webp" alt="Kết Tinh (B11–14)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Kết Tinh (B11–14)</strong><span class="mat-tile-sub">HKMP · 1% Boss 100+</span></a>
+        <a class="mat-tile" href="#vp-chat-tach-1-6" data-mat-group="ket-tinh-tach" data-mat-kw="chat tach sang toi 1 2 3 4 5 6 da tau"><span class="mat-icon-slot"><img src="./assets/gems/gem_315.webp" alt="Bộ 6 Chất Tách (D1–6)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Bộ 6 Chất Tách (D1–6)</strong><span class="mat-tile-sub">Sáng/Tối 1–3</span></a>
+        <a class="mat-tile" href="#vp-chat-tach-13" data-mat-group="ket-tinh-tach" data-mat-kw="chat tach dac biet 1 dong 13 thai cuc boss rong"><span class="mat-icon-slot"><img src="./assets/gems/gem_323.webp" alt="Chất Tách ĐB 1 (☯ 1)" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Chất Tách ĐB 1 (☯ 1)</strong><span class="mat-tile-sub">Rồng 2 &amp; 1% Boss</span></a>
+        <a class="mat-tile is-boss-new" href="#vp-chat-tach-7-14" data-mat-group="ket-tinh-tach" data-mat-kw="chat tach dong 7 8 9 10 11 12 14 sang toi 4 5 6 dac biet 2 boss 70 pho ban 1%"><span class="mat-icon-slot"><img src="./assets/gems/gem_321.webp" alt="Chất Tách 7–12 &amp; ☯ 2" width="56" height="56" loading="lazy" /></span><strong class="mat-tile-name">Chất Tách 7–12 &amp; ☯ 2</strong><span class="mat-tile-sub">1% Boss 70+ / PB</span></a>
+            </div>
+          </div>
+
+          <h3 id="nhom-bat-quai-an" style="margin-top:22px;">Nhóm 1: Lò Bát Quái &amp; Đặt Lại Ấn / Trang Sức</h3>
+          <section id="vp-tran-pham-thach" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/mats/mat_332.webp" alt="Trân Phẩm Thạch" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Trân Phẩm Thạch</h3>
+                  <span class="card-badge is-boss">Bạch Kim · 2% Tháp 40+/130+</span>
+                </div>
+                <p class="mat-detail-use">Đặt + 1 đồ Hoàng Kim vào <em>Lò Bát Quái → Thăng Bạch Kim</em> (+2 Mảnh Cổ Thần) để lên phẩm <strong>Bạch Kim (+20%)</strong> (Linh/Tiên Giới).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li><strong>Rương Thủy Tặc + Chìa Vạn Năng:</strong> ~<strong>8,3%</strong>/rương (rủ 3 SimBot đi Phong Lăng Độ).</li><li><strong>Boss Tháp Tầng 40+ &amp; Boss Map 130+ (2%):</strong> Rớt trực tiếp, không rớt ở map &lt;130 hay Quét Nhanh (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li>Chưa bán shop — mở Rương Thủy Tặc &amp; săn Boss Tháp 40+ / Map 130+.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-manh-co-than" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/mats/mat_209.webp" alt="Mảnh Cổ Thần" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Mảnh Cổ Thần</h3>
+                  <span class="card-badge">Quan Trọng</span>
+                </div>
+                <p class="mat-detail-use">Tiêu <strong>2 viên</strong> khi lên Bạch Kim, cường hóa đồ HK/BK và Đổi ☯.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Boss HK ≥100 (+2) · Tách đồ HK thừa (+3) · Mốc 500 Dã Tẩu (+20) · Vòng Quay (+10) · Rương Thủy Tặc (35%).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Sạp Ảo</strong> (10v=8v Xu) · <strong>Tạp Hóa</strong> (5v=10v Xu) · <strong>Long Ngũ</strong> (200đ=5v) · <strong>KTC</strong> (100v=30v Vàng Khóa).</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-chuyen-sinh-dan" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/mats/mat_237.webp" alt="Chuyển Sinh Đan" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Chuyển Sinh Đan</h3>
+                  <span class="card-badge">Đổi Hệ &amp; CS</span>
+                </div>
+                <p class="mat-detail-use">Đổi Ngũ Hành 5 hệ ở Lò Bát Quái (tự chặn đồ Ám), lên Ám &amp; Chuyển Sinh cấp 200.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li><strong>Cổ Địa Hoa Sơn:</strong> 2 chuỗi chính tặng <strong>100 viên</strong> + hằng ngày <strong>18 viên/ngày</strong> (mở tự do cả 3 Thế Giới). · Boss/Rương PB · Dã Tẩu.</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>KTC:</strong> <strong>15.800 Vàng Khóa</strong>/viên · <strong>Tạp Hóa:</strong> 10v Xu/viên.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-ngu-hanh-nguyen-thach" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/mats/mat_184.webp" alt="Ngũ Hành Nguyên Thạch" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Ngũ Hành Nguyên Thạch</h3>
+                  <span class="card-badge">Ngũ Hành Ấn</span>
+                </div>
+                <p class="mat-detail-use">Tốn <strong>2 viên + 10v Xu</strong>/lượt <strong>Đặt lại</strong> Ấn (20% nổ ★ tự khóa miễn phí).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li><strong>Thông Thiên Tháp:</strong> 1–4 viên/tầng (Quét Nhanh) · Đạo Tặc · Vòng Quay (+30).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>50 viên = 2v Xu</strong> · Long Ngũ: 100 Công Huân = 10v.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-manh-trang-suc-5g" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/mats/mat_360.webp" alt="Mảnh Trang Sức (5 Giai)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Mảnh Trang Sức (5 Giai)</h3>
+                  <span class="card-badge">Trang Sức B5–10</span>
+                </div>
+                <p class="mat-detail-use">Tốn <strong>2 viên + 10v Xu</strong>/lượt <strong>Đặt lại</strong> Trang Sức B5–10 (dòng ★ tự khóa miễn phí).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li><strong>Thông Thiên Tháp &amp; Quét Nhanh</strong> · Tách Trang Sức B5+ · Vòng Quay (+30).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>50 viên = 2v Xu</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-hua-nguyen-chau" class="mat-detail-card" data-mat-card="bat-quai-an">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_336.webp" alt="Hứa Nguyện Châu" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Hứa Nguyện Châu</h3>
+                  <span class="card-badge is-boss">Tháp 40+ / Map 130+ · 2%</span>
+                </div>
+                <p class="mat-detail-use">Khóa <strong>dòng thường chưa Max Sao</strong> khi Đặt lại Ấn / Trang Sức (1 viên/dòng).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Nguồn Rớt Chuyên Biệt (2%)</h4>
+                <ul><li><strong>Boss Tháp Tầng 40+ &amp; Boss Map 130+ (2%):</strong> Rớt trực tiếp, không rớt ở map &lt;130 hay Quét Nhanh (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mẹo Quay Đồ ★</h4>
+                <ul><li><strong>Mẹo:</strong> Dòng <strong>★</strong> tự khóa miễn phí 100%, chỉ dùng Hứa Nguyện Châu cho dòng thường hiếm.</li></ul>
+              </div>
+            </div>
+          </section>
+          
+          <h3 id="nhom-duc-ma-lo" style="margin-top:22px;">Nhóm 2: Đá Đục Lỗ, Đổi Màu &amp; Cực Phẩm ×2</h3>
+          <section id="vp-hoang-thuy-tinh" class="mat-detail-card" data-mat-card="duc-ma-lo">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_255.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Bộ 4 Hoàng Thủy Tinh</h3>
+                  <span class="card-badge">Đục Lỗ 1–4</span>
+                </div>
+                <p class="mat-detail-use"><strong>Mảnh</strong> (L1 +5v) → <strong>Thủy Tinh</strong> (L2 +10v) → <strong>Bảo Thạch</strong> (L3 +15v) → <strong>Bích Tỳ</strong> (L4 +20v). Ghép 6→1.</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_255.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_256.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_257.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_258.webp" alt="Bộ 4 Hoàng Thủy Tinh" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Quái Xanh/Tím ≥100 (12–18%) · Rồng Sa Mạc (30%) · Vòng Quay (+3 Hoàng TT).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>3.000 · 6.000 · 9.000 · 12.000 Xu</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-tu-thuy-tinh" class="mat-detail-card" data-mat-card="duc-ma-lo">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_295.webp" alt="Bộ 4 Tử Thủy Tinh" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Bộ 4 Tử Thủy Tinh</h3>
+                  <span class="card-badge">Mạ Lỗ 1–4</span>
+                </div>
+                <p class="mat-detail-use">Xoay Đỏ → Lam → Tím (giữ nguyên Lỗ Cực Phẩm ×2); kẹp cùng Thủy Ngân để chọn đích danh lỗ.</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_295.webp" alt="Bộ 4 Tử Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_296.webp" alt="Bộ 4 Tử Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_297.webp" alt="Bộ 4 Tử Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_298.webp" alt="Bộ 4 Tử Thủy Tinh" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Sa Mạc Tử Vong (+2 Mảnh) · Vòng Quay (+3) · Ghép 6→1.</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>3.000 · 6.000 · 9.000 · 12.000 Xu</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-thuy-ngan" class="mat-detail-card" data-mat-card="duc-ma-lo">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_333.webp" alt="Thủy Ngân Rực Rỡ" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Thủy Ngân Rực Rỡ</h3>
+                  <span class="card-badge">×2 Cộng Hưởng</span>
+                </div>
+                <p class="mat-detail-use">Nâng Lỗ Cực Phẩm, <strong>×2 cộng hưởng</strong> (C7 từ +500 lên <strong>+1.000 Sinh/Nội</strong>).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Siêu Cấp Đạo Tặc (1%) · Rương Thủy Tặc + Chìa (~1,4%).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>KTC (Tab Hot):</strong> <strong>8.000.000 Vàng</strong> không khóa (<a class='inline-link' href='./cay-vang.html'>cày vàng</a>).</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-bat-quai-bi-ngan" class="mat-detail-card" data-mat-card="duc-ma-lo">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_334.webp" alt="Bát Quái Bí Ngân" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Bát Quái Bí Ngân</h3>
+                  <span class="card-badge is-boss">Tháp 40+ / Map 130+ · 2%</span>
+                </div>
+                <p class="mat-detail-use">Hóa thành <strong>Lỗ Ngũ Sắc</strong> (khảm mọi hệ ngọc đều ăn cộng hưởng).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Nguồn Rớt Chuyên Biệt (2%)</h4>
+                <ul><li><strong>Boss Tháp Tầng 40+ &amp; Boss Map 130+ (2%):</strong> Rớt trực tiếp, không rớt ở map &lt;130 hay Quét Nhanh (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mẹo Thực Chiến</h4>
+                <ul><li><strong>Thay thế:</strong> Mua <strong>Tử Thủy Tinh</strong> (3k–12k Xu) xoay màu khớp ngọc.</li></ul>
+              </div>
+            </div>
+          </section>
+          
+          <h3 id="nhom-ngoc-dao-cu" style="margin-top:22px;">Nhóm 3: Đá Khảm, Ngọc 3 Hệ &amp; Đạo Cụ</h3>
+          <section id="vp-luc-thuy-tinh" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_250.webp" alt="Bộ 4 Lục Thủy Tinh" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Bộ 4 Lục Thủy Tinh</h3>
+                  <span class="card-badge">Khảm Lỗ 1–4</span>
+                </div>
+                <p class="mat-detail-use">Kẹp khảm ngọc theo bậc lỗ 1–4 (ngọc cũ tự trả nguyên về túi).</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_250.webp" alt="Bộ 4 Lục Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_251.webp" alt="Bộ 4 Lục Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_252.webp" alt="Bộ 4 Lục Thủy Tinh" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_253.webp" alt="Bộ 4 Lục Thủy Tinh" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Bán Nguyệt (+2 Mảnh) · Boss Thủy Tặc (100% Lục TT) · Vòng Quay (+3).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>3.000 · 6.000 · 9.000 · 12.000 Xu</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-ngoc-thanh-minh" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_266.webp" alt="Ngọc Thanh Minh (C1–7)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Ngọc Thanh Minh (C1–7)</h3>
+                  <span class="card-badge">Hệ Lam</span>
+                </div>
+                <p class="mat-detail-use"><strong>Sinh/Nội</strong> (+10.000), Tiềm Năng/Công (+170). C5–7 mở <strong>Xuyên Kháng Đơn / Toàn Kháng</strong>.</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_260.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_261.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_262.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_263.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_264.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_265.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_266.webp" alt="Ngọc Thanh Minh (C1–7)" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Phó Bản, Lạc Bắc, Đạo Tặc · Hộp/Gói Ngọc C1–7 nhận <strong>mỗi ngày tại NPC Lễ Quan</strong> (không rớt Boss/PB).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>5k–35k Xu/viên</strong> (mua lẻ lấy Sinh Lực max; 2+ viên soi Xuyên Kháng).</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-ngoc-xich-viem" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_276.webp" alt="Ngọc Xích Viêm (C1–7)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Ngọc Xích Viêm (C1–7)</h3>
+                  <span class="card-badge">Hệ Đỏ</span>
+                </div>
+                <p class="mat-detail-use"><strong>Công Ngoại/Nội 5 Hệ</strong> (+650), Chính Xác (+4.500). C5–7 mở <strong>% Công Ngũ Hành (+40%..+100%) &amp; ST Bạo (+5%..+30%)</strong>.</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_270.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_271.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_272.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_273.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_274.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_275.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_276.webp" alt="Ngọc Xích Viêm (C1–7)" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Phó Bản, Đạo Tặc · Hộp/Gói Ngọc C1–7 nhận <strong>mỗi ngày tại NPC Lễ Quan</strong> (không rớt Boss/PB).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>5k–35k Xu/viên</strong> (Quy Chân + Đèn quay Nội Công / % Ngũ Hành).</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-ngoc-tu-ha" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_286.webp" alt="Ngọc Tử Hà (C1–7)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Ngọc Tử Hà (C1–7)</h3>
+                  <span class="card-badge">Hệ Tím</span>
+                </div>
+                <p class="mat-detail-use"><strong>Thủ &amp; Kháng 5 Hệ</strong> (+220), Né (+900), Hóa Giải (+420). C5–7 mở <strong>Giảm Thương/Độc/Chậm/Choáng</strong>.</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_280.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_281.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_282.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_283.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_284.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_285.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_286.webp" alt="Ngọc Tử Hà (C1–7)" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Phó Bản, Đạo Tặc · Hộp/Gói Ngọc C1–7 nhận <strong>mỗi ngày tại NPC Lễ Quan</strong> (không rớt Boss/PB).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>5k–35k Xu/viên</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-chieu-dang" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_335.webp" alt="Cửu Tiêu Ngọc Chiếu Đăng" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Cửu Tiêu Ngọc Chiếu Đăng</h3>
+                  <span class="card-badge">Giám Định</span>
+                </div>
+                <p class="mat-detail-use">Mở chỉ số ngọc: <strong>ngọc cấp mấy tốn bấy nhiêu cây đèn</strong> (C1 = 1, C7 = 7).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Thẻ Dã Tẩu · Long Ngũ (7.500 điểm VIP/cây).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Thợ Rèn:</strong> <strong>10.000 Xu / 5 cây</strong> (rẻ hơn KTC gấp nghìn lần!).</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-quy-chan-kinh" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_330.webp" alt="Ngọc Thạch Quy Chân Kính" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Ngọc Thạch Quy Chân Kính</h3>
+                  <span class="card-badge">Đổi Dòng Ngọc</span>
+                </div>
+                <p class="mat-detail-use">Hoàn nguyên ngọc về trạng thái chưa mở để soi lại dòng VIP.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Siêu Cấp Đạo Tặc (<strong>20%</strong>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>KTC (Tab Hot):</strong> <strong>980.000 Vàng Khóa</strong>/chiếc.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-phu-hop-ngoc" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_331.webp" alt="Phù Bảo Hộ Hợp Thành Ngọc" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Phù Bảo Hộ Hợp Thành Ngọc</h3>
+                  <span class="card-badge">Hợp 100%</span>
+                </div>
+                <p class="mat-detail-use">Kẹp ghép 3 ngọc (gốc 75%/60%/50%) để <strong>đậu 100%</strong>.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Siêu Cấp Đạo Tặc (5%). <em>Mẹo:</em> Thợ Rèn bán thẳng C7 giá 35k Xu!</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>KTC (Tab Hot):</strong> <strong>2.380.000 Vàng</strong> không khóa.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-da-truyen-thua-ngoc" class="mat-detail-card" data-mat-card="ngoc-dao-cu">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_221.webp" alt="Đá Truyền Thừa Bảo Thạch" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Đá Truyền Thừa Bảo Thạch</h3>
+                  <span class="card-badge">Di Truyền Ngọc</span>
+                </div>
+                <p class="mat-detail-use">Dời hết <strong>lỗ, màu, Cực Phẩm ×2 &amp; ngọc</strong> sang đồ mới trống ngọc (<strong>1 viên + 5v Xu/lỗ</strong>).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Cày Vàng Khóa từ Lịch Trình (580v/ngày), Điểm Danh (mở mọi nhân vật, 3 ngày nhận 1 cặp 4 VIP 7 ngày) &amp; Long Ngũ.</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>KTC (Tab Hot):</strong> <strong>21.800.000 Vàng Khóa</strong>/viên.</li></ul>
+              </div>
+            </div>
+          </section>
+          
+          <h3 id="nhom-ket-tinh-tach" style="margin-top:22px;">Nhóm 4: Kết Tinh &amp; 14 Chất Tách</h3>
+          <section id="vp-ket-tinh-5-10" class="mat-detail-card" data-mat-card="ket-tinh-tach">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_300.webp" alt="Kết Tinh Chiết Xuất (B5–10)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Kết Tinh Chiết Xuất (B5–10)</h3>
+                  <span class="card-badge">6 Bậc · Dễ Kiếm</span>
+                </div>
+                <p class="mat-detail-use">Cần <strong>3 viên bậc ≥ đồ phôi</strong> + 1 Chất Tách. Viên rút ra khắc lên <strong>mọi đồ</strong> (kể cả HKMP/Thần Long) và giữ dấu <strong>★</strong>.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Quái Tím ≥100 (12%) · Boss Phó Bản (35–40% rớt <strong>3 viên B8–10</strong>) · Đạo Tặc (B9–10).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Dã Tẩu (LỜI NHẤT):</strong> <strong>150đ = 6 viên B10</strong> · Long Ngũ: 500đ Năng Động/viên.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-ket-tinh-11-14" class="mat-detail-card" data-mat-card="ket-tinh-tach">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_300.webp" alt="Kết Tinh Chiết Xuất (B11–14)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Kết Tinh Chiết Xuất (B11–14)</h3>
+                  <span class="card-badge is-boss">Boss 100+ / PB · 1%</span>
+                </div>
+                <p class="mat-detail-use">Rút dòng trực tiếp từ trang bị bậc 11+ (bộ Hoàng Kim Môn Phái).</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Nguồn Mới (1% Cố Định)</h4>
+                <ul><li><strong>Boss HK Map ≥100 &amp; Vượt Phó Bản (1% cố định):</strong> B11–14 mỗi bậc quay 1% (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mẹo Thay Thế</h4>
+                <ul><li><strong>Mẹo nhanh:</strong> Rút dòng ★ từ đồ B5–10 bằng <strong>Kết Tinh B10</strong> vẫn khắc thẳng lên đồ HKMP &amp; Thần Long.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-chat-tach-1-6" class="mat-detail-card" data-mat-card="ket-tinh-tach">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_315.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Bộ 6 Chất Tách Dòng 1 → 6</h3>
+                  <span class="card-badge">Đủ 6 Lọ</span>
+                </div>
+                <p class="mat-detail-use">Gồm <strong>Sáng 1–3</strong> (Hiện 1–3) &amp; <strong>Tối 1–3</strong> (Ẩn 1–3; Dòng 6 hay có +Kỹ năng).</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_315.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_316.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_317.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_318.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_319.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_320.webp" alt="Bộ 6 Chất Tách Dòng 1 → 6" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-farm">
+                <h4>Cày Miễn Phí</h4>
+                <ul><li>Boss Phong Lăng Độ (50%) · Rồng Sa Mạc (45%) · Boss Bán Nguyệt (28–45%) · Rương PB (25%) · Thẻ Dã Tẩu.</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li><strong>Dã Tẩu:</strong> <strong>80 Điểm = trọn bộ 6 lọ</strong>.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-chat-tach-13" class="mat-detail-card" data-mat-card="ket-tinh-tach">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_323.webp" alt="Chất Tách Đặc Biệt 1 (☯ 1)" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Chất Tách Đặc Biệt 1 (☯ 1)</h3>
+                  <span class="card-badge is-boss">Rồng 2 &amp; 1% Boss</span>
+                </div>
+                <p class="mat-detail-use">Rút <strong>Dòng Thái Cực ☯ 1</strong> trên đồ HK/Bạch Kim/Ám (TN ≥100). Chỉ khắc ở <strong>Linh/Tiên Giới</strong>.</p>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Nguồn Săn Miễn Phí</h4>
+                <ul><li><strong>Boss Rồng Sa Mạc 2:</strong> ~6,4%/lượt · <strong>Boss HK Map ≥70 &amp; PB:</strong> thêm <strong>1% cố định</strong> (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mua / Đổi Nhanh</h4>
+                <ul><li>Chưa bán shop — săn Boss hoặc dùng <strong>Đổi ☯</strong> ở Thợ Rèn.</li></ul>
+              </div>
+            </div>
+          </section>
+          <section id="vp-chat-tach-7-14" class="mat-detail-card" data-mat-card="ket-tinh-tach">
+            <div class="mat-detail-top">
+              <div class="mat-detail-icon"><img src="./assets/gems/gem_321.webp" alt="Chất Tách Dòng 7–12 &amp; ☯ 2" width="68" height="68" loading="lazy" /></div>
+              <div class="mat-detail-title">
+                <div class="mat-detail-row">
+                  <h3>Chất Tách Dòng 7–12 &amp; ☯ 2</h3>
+                  <span class="card-badge is-boss">Boss 70+ / PB · 1%</span>
+                </div>
+                <p class="mat-detail-use">Gồm <strong>Sáng/Tối 4–6</strong> (dòng 7–12) và <strong>Đặc Biệt 2</strong> (dòng 14 · ☯ 2).</p>
+              <div class="mat-extra-strip"><img src="./assets/gems/gem_321.webp" alt="Chất Tách Dòng 7–12 &amp; ☯ 2" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_322.webp" alt="Chất Tách Dòng 7–12 &amp; ☯ 2" width="40" height="40" loading="lazy" /><img src="./assets/gems/gem_323.webp" alt="Chất Tách Dòng 7–12 &amp; ☯ 2" width="40" height="40" loading="lazy" /></div>
+              </div>
+              <a class="mat-back-top" href="#danh-sach-vat-pham-than-bi" title="Quay lại kệ ảnh">↑ Kệ</a>
+            </div>
+            <div class="mat-detail-cols">
+              <div class="mat-col-box is-boss">
+                <h4>Nguồn Mới (1% Cố Định)</h4>
+                <ul><li><strong>Boss HK Map ≥70 &amp; Vượt Phó Bản (1% cố định):</strong> Đủ 8 lọ D7–14 quay độc lập <strong>1%</strong> (<a class='inline-link' href='./san-boss-vat-pham-quy.html'>65 món quý</a>).</li></ul>
+              </div>
+              <div class="mat-col-box is-shop">
+                <h4>Mẹo Thay Thế</h4>
+                <ul><li><strong>Thay thế:</strong> Dòng 7–8 dùng <a class='inline-link' href='./tay-luyen.html'>Tẩy Luyện</a>; dòng ☯ dùng <strong>Đổi ☯</strong> (5 Mảnh Cổ Thần) ở Thợ Rèn.</li></ul>
+              </div>
+            </div>
+          </section>
+
+          <h2 id="bang-cong-thuc-nhanh">Bảng Tra Nhanh: Làm Gì — Kiếm Ở Đâu?</h2>
+          <div class="table-wrap"><table class="data-table">
+            <thead>
+              <tr><th>Mục Tiêu</th><th>Nguyên Liệu &amp; Phí</th><th>Nơi Kiếm Nhanh</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Hủy khóa / Đổi Thần Binh</strong></td><td><strong>0 Xu</strong></td><td>Thợ Rèn Thần Bí</td></tr>
+              <tr><td><strong>Đổi Ngựa / An Bang / Định Quốc</strong></td><td><strong>10v Xu</strong></td><td>Nhiệm vụ, phó bản, sạp</td></tr>
+              <tr><td><strong>Đục 4 lỗ &amp; đổi màu</strong></td><td><a class="inline-link" href="#vp-hoang-thuy-tinh">Hoàng TT</a> + 5..20v · <a class="inline-link" href="#vp-tu-thuy-tinh">Tử TT</a></td><td><strong>Thợ Rèn thường</strong> (3k–12k Xu)</td></tr>
+              <tr><td><strong>Lỗ Cực Phẩm ×2 / Ngũ Sắc</strong></td><td><a class="inline-link" href="#vp-thuy-ngan">Thủy Ngân</a> · <a class="inline-link" href="#vp-bat-quai-bi-ngan">Bí Ngân</a></td><td>Đạo Tặc / Thủy Tặc / KTC · Bí Ngân (<strong>2%</strong> Tháp 40+/Map 130+)</td></tr>
+              <tr><td><strong>Giám định &amp; Khảm Ngọc C7</strong></td><td><a class="inline-link" href="#vp-ngoc-thanh-minh">Ngọc</a> + <a class="inline-link" href="#vp-chieu-dang">Đèn</a> + <a class="inline-link" href="#vp-luc-thuy-tinh">Lục TT</a></td><td><strong>Thợ Rèn thường</strong> (5k–35k Xu · 5 đèn=10k)</td></tr>
+              <tr><td><strong>Quay Ngọc / Dời lỗ &amp; ngọc</strong></td><td><a class="inline-link" href="#vp-quy-chan-kinh">Quy Chân</a> · <a class="inline-link" href="#vp-da-truyen-thua-ngoc">Truyền Thừa</a></td><td>Kỳ Trân Các (<strong>Vàng Khóa</strong>)</td></tr>
+              <tr><td><strong>Kết Tinh (1–14 &amp; ☯)</strong></td><td>3× <a class="inline-link" href="#vp-ket-tinh-5-10">KT</a> + 1× <a class="inline-link" href="#vp-chat-tach-1-6">Chất Tách</a></td><td>Dã Tẩu (150đ=6 KT10 · 80đ=6 lọ) · <a class="inline-link" href="./san-boss-vat-pham-quy.html">Boss/PB 1%</a></td></tr>
+              <tr><td><strong>Lên Bạch Kim &amp; Đổi Hệ</strong></td><td><a class="inline-link" href="#vp-tran-pham-thach">Trân Phẩm</a> + <a class="inline-link" href="#vp-manh-co-than">Cổ Thần</a> · <a class="inline-link" href="#vp-chuyen-sinh-dan">CS Đan</a></td><td>Rương Thủy Tặc · Hoa Sơn · Tháp 40+ / Map 130+ (2%)</td></tr>
+              <tr><td><strong>Quay ★ Ấn &amp; Trang Sức</strong></td><td><a class="inline-link" href="#vp-ngu-hanh-nguyen-thach">Nguyên Thạch</a> / <a class="inline-link" href="#vp-manh-trang-suc-5g">Mảnh TS</a> (+ <a class="inline-link" href="#vp-hua-nguyen-chau">Hứa Nguyện</a>)</td><td>Tháp · <strong>Thợ Rèn</strong> (50v=2v Xu) · Hứa Nguyện Châu (2% Tháp 40+/130+)</td></tr>
+            </tbody>
+          </table></div>
+
+          <div class="callout">
+            <strong class="co-title">Xem thêm</strong>
+            <a class="inline-link" href="./tho-ren.html">← Thợ Rèn (7 Tính Năng)</a> ·
+            <a class="inline-link" href="./kham-tach-da.html">Khảm Đá &amp; Tách 1–14</a> ·
+            <a class="inline-link" href="./san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a> ·
+            <a class="inline-link" href="./cuong-hoa.html">Cường Hóa</a> ·
+            <a class="inline-link" href="./simbot-pk.html#ngu-hanh">Tra Ngũ Hành</a>
+          </div>
+
+          <nav class="chapter-pager" aria-label="Bài trước và bài tiếp theo">
+            <a class="pager-card" href="./tho-ren.html"><span class="pager-dir">← Bài trước</span><span class="pager-title">Hướng Dẫn NPC Thợ Rèn (7 Tính Năng)</span></a>
+            <a class="pager-card is-next" href="./cuong-hoa.html"><span class="pager-dir">Bài tiếp theo →</span><span class="pager-title">Cường Hóa &amp; 28 Nguyên Liệu</span></a>
+          </nav>
+        </article>
+
+        <aside class="related-rail" aria-label="Bài viết liên quan">
+          <h2 class="rail-heading">Bài Viết Liên Quan</h2>
+          <div id="related-rail" class="rail-list"></div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid #e2dacb;text-align:center;">
+            <a class="inline-link" style="font-size:0.86rem;" href="./index.html">Xem tất cả 19 hướng dẫn →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Cẩm Nang Chính Thức.</div>
+      <div class="footer-links">
+        <a href="../updates/">Trang Chủ</a>
+        <a href="../updates/index.html">Ver. 1.0.16</a>
+        <a href="../updates/v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./index.html">Danh Mục Cẩm Nang</a>
+        <a href="./the-gioi.html">Cổng 3 Thế Giới</a>
+        <a href="../privacy-policy.html">Chính sách</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./guide.js?v=20261206b" defer></script>
+</body>
+</html>
