@@ -296,6 +296,11 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   color: #8df2c8;
   flex-shrink: 0;
 }
+.nav-mini-tag.is-gold {
+  background: rgba(212, 175, 90, 0.2);
+  border-color: rgba(242, 213, 134, 0.6);
+  color: #f7dc88;
+}
 .nav-dropdown.nav-dropdown-sm {
   width: 304px;
   padding: 10px 12px;
