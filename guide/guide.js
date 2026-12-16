@@ -123,10 +123,10 @@
       catLabel: 'Trang Bị, Đá & Rèn',
       tag: 'Mới · Dòng ☯',
       hasVideo: true,
-      keywords: 'bát quái thái cực ☯ dòng 13 dòng 14 đặc biệt 1 đặc biệt 2 ngũ hành ám tiềm năng 100 ấn ký môn phái boss mốc dã tẩu đổi tạo kết tinh chất tách',
-      title: 'Trang Bị Dòng Thuộc Tính Bát Quái (☯): 6 Cách Sở Hữu & 8 Lưu Ý',
-      desc: 'Giải thích dễ hiểu 2 dòng Bát Quái (☯) tự kích hoạt 100%, 6 cách sở hữu từ Thợ Rèn, Boss Mốc Dã Tẩu, Ấn Ký Môn Phái đến Kết Tinh, bảng bể chỉ số quay 5 Mảnh Cổ Thần và 8 lưu ý sống còn tránh mất dòng ngon.',
-      img: './assets/guide_forge_items_real.webp',
+      keywords: 'bát quái thái cực ☯ dòng 13 dòng 14 đặc biệt 1 đặc biệt 2 ngũ hành ám tiềm năng 100 ấn ký môn phái boss mốc dã tẩu đổi tạo kết tinh chất tách thợ rèn thần bí',
+      title: 'Trang Bị Dòng Bát Quái (☯): 4 Cách Lấy & 4 Lưu Ý',
+      desc: 'Giải thích gọn 2 dòng Bát Quái (☯) tự kích hoạt 100%: 4 cách lấy tại Thợ Rèn, Boss Mốc Dã Tẩu, Ấn Ký Môn Phái & Thợ Rèn Thần Bí, bảng dòng quay 5 Mảnh cổ thần và 4 lưu ý tránh mất dòng ngon.',
+      img: './assets/bq_tooltip_real.webp',
       date: 'Mới nhất'
     },
     {
@@ -571,34 +571,6 @@
       stage.replaceChildren(iframe);
       stage.classList.add('is-playing');
       iframe.focus();
-    });
-  });
-
-  /* 11. Accessible Tab Switcher for Scoped Guide Panels ([data-bq-tabs]) */
-  document.querySelectorAll('[data-bq-tabs]').forEach((root) => {
-    const tabs = Array.from(root.querySelectorAll('[data-bq-tab]'));
-    const panels = Array.from(root.querySelectorAll('[data-bq-panel]'));
-    if (!tabs.length || !panels.length) return;
-    const activate = (key) => {
-      tabs.forEach((btn) => {
-        const on = btn.getAttribute('data-bq-tab') === key;
-        btn.classList.toggle('active', on);
-        btn.setAttribute('aria-selected', String(on));
-        btn.setAttribute('tabindex', on ? '0' : '-1');
-      });
-      panels.forEach((panel) => {
-        panel.hidden = panel.getAttribute('data-bq-panel') !== key;
-      });
-    };
-    tabs.forEach((btn, idx) => {
-      btn.addEventListener('click', () => activate(btn.getAttribute('data-bq-tab')));
-      btn.addEventListener('keydown', (e) => {
-        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-        e.preventDefault();
-        const next = tabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
-        activate(next.getAttribute('data-bq-tab'));
-        next.focus();
-      });
     });
   });
 })();
