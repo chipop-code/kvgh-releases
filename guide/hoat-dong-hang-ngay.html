@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoạt Động Hằng Ngày &amp; Giờ Vàng (Ver. 1.0.16) — Cẩm Nang KVGH</title>
+  <meta name="description" content="Lịch trình hằng ngày chuẩn Ver. 1.0.16 (PC &amp; Android): đồng hồ reset 00:00, lịch Phong Lăng Độ Sân Vàng ×2, Boss Hoàng Kim, 3 Giờ Vàng ×1,5, bảng giới hạn lượt và 3 NPC dễ quên (Lễ Quan, Long Ngũ, Kỳ Tiên)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hoạt Động Hằng Ngày &amp; Giờ Vàng (Ver. 1.0.16) — Cẩm Nang KVGH" />
+  <meta property="og:description" content="Lịch trình hằng ngày chuẩn Ver. 1.0.16 (PC &amp; Android): đồng hồ reset 00:00, lịch Phong Lăng Độ Sân Vàng ×2, Boss Hoàng Kim, 3 Giờ Vàng ×1,5, bảng giới hạn lượt và 3 NPC dễ quên (Lễ Quan, Long Ngũ, Kỳ Tiên)." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/guide/assets/hd_lich_trinh_real.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./guide.css?v=20261217v1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../updates/" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="../updates/">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="../updates/index.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge is-new">BETA</span></a>
+              <a class="nav-ver-sub" href="../updates/su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="../updates/chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="../updates/dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="../updates/patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Sự Kiện &amp; Tiện Ích</div>
+                <a class="has-tag active" href="./hoat-dong-hang-ngay.html"><span>Hoạt Động Hằng Ngày</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="../updates/su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../updates/chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="../updates/v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+                <a href="../updates/dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+                <a href="./simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="./cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="./tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag" href="./tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./trang-bi-bat-quai.html"><span>Trang Bị Dòng Bát Quái (☯)</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a href="./tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="./vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss &amp; Cày Cuốc</div>
+                <a href="./san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="./da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="./cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="./hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a class="has-tag" href="./nhiem-vu-long-de.html"><span>Nhiệm Vụ Long Đế</span><span class="nav-mini-tag is-gold">SẮP RA MẮT</span></a>
+                <a href="./tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="./pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="./index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="../updates/#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="detail-backdrop">
+    <div class="wrap">
+      <div class="detail-bar">
+        <nav class="detail-crumbs" aria-label="Breadcrumb">
+          <a href="../updates/">Trang Chủ</a><span>›</span>
+          <a href="./index.html">Cẩm Nang</a><span>›</span>
+          <span>Sự Kiện &amp; Tiện Ích</span><span>›</span>
+          <span style="color:#f4eee3;">Hoạt Động Hằng Ngày</span>
+        </nav>
+        <a class="detail-back-link" href="./index.html">← Danh Mục Cẩm Nang</a>
+      </div>
+
+      <div class="detail-grid">
+        <article class="paper-sheet">
+          <span class="paper-kicker">Lịch Trình · Ver. 1.0.16</span>
+          <h1>Hoạt Động Hằng Ngày &amp; Giờ Vàng</h1>
+          <div class="paper-meta">
+            <span><strong>Sự Kiện, Phó Bản &amp; PK</strong></span>
+            <span><strong>PC &amp; Android</strong></span>
+            <span><strong>Ver. 1.0.16</strong></span>
+          </div>
+
+          <p>Game làm mới theo 3 mốc khóa đồng hồ chuẩn (không lùi giờ máy): <strong>00:00 ngày</strong>, <strong>Thứ Hai 00:00</strong> (tuần) và <strong>Mùng 1 lúc 00:00</strong> (tháng). Mọi giờ vàng, lượt chơi và NPC dễ quên gom gọn trong 1 màn hình.</p>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hd_lich_trinh_real.webp" alt="Ảnh trong game bảng Lịch Trình Giang Hồ Ver. 1.0.16 hiển thị 6 việc hằng ngày, 5 rương mốc 20 đến 100 điểm và Rương Tuần 500 Vạn Vàng Khóa" width="1280" height="720" loading="eager" fetchpriority="high" />
+            <figcaption><span>Lịch Trình Giang Hồ: 6 việc/ngày, 5 rương 20–100đ và Rương Tuần 500 Vạn Vàng Khóa (VK) · 20 Khí Vận (KV).</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <h2 id="dong-ho">1. Đồng Hồ Reset &amp; Khung Giờ Cố Định</h2>
+          <div class="table-wrap">
+            <table class="data-table guide-stack-table">
+              <thead>
+                <tr><th>Khung giờ</th><th>Hoạt động</th><th>Cách vào &amp; Thưởng chính</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Khung giờ"><strong>00:00 ngày</strong></td>
+                  <td data-label="Hoạt động">Reset ngày</td>
+                  <td data-label="Cách vào &amp; Thưởng chính">Làm mới 6 việc Lịch Trình (từ 9 việc), VIP Tháng, 3 NPC nhanh, Tháp, Vận Tiêu, 2 NV Hoa Sơn, Võ Lâm Đại Hội, 10 lượt Boss Noel &amp; 10 lượt sao lưu Cloud.</td>
+                </tr>
+                <tr>
+                  <td data-label="Khung giờ"><strong>Giờ lẻ (01h–23h)</strong></td>
+                  <td data-label="Hoạt động"><strong>Linh Chu</strong> (Phong Lăng Độ)</td>
+                  <td data-label="Cách vào &amp; Thưởng chính">Báo danh <code>:00–:05</code>, đánh <code>:05–:30</code> (Thần Hành Phù ⑤). 3 Boss rớt 50% Bản Đồ Kho Báu Cao &amp; Chìa Vạn Năng; <strong>Sân Vàng ×2 lúc 11:00, 19:00, 23:00</strong>.</td>
+                </tr>
+                <tr>
+                  <td data-label="Khung giờ"><strong>12:00 · 18:00 · 21:00</strong></td>
+                  <td data-label="Hoạt động"><strong>Boss Hoàng Kim (HK)</strong></td>
+                  <td data-label="Cách vào &amp; Thưởng chính">Tối đa 3 Boss/bản đồ: đồ HK/Ám, +1 KV, 5–10 Hộp Noel; bản đồ 130+ rớt 2% Nhóm 4.</td>
+                </tr>
+                <tr>
+                  <td data-label="Khung giờ"><strong>20:00–21:00 · 20:30–21:30</strong></td>
+                  <td data-label="Hoạt động"><strong>Giờ Vàng Tối</strong></td>
+                  <td data-label="Cách vào &amp; Thưởng chính"><span class="guide-item">• <strong>20:00–21:00:</strong> ×1,5 thưởng Vận Tiêu.</span><span class="guide-item">• <strong>20:30–21:30:</strong> ×1,5 Công Huân (CH) Tống Kim (mở mỗi 30p; trận đầu tự <strong>×2 CH</strong>).</span></td>
+                </tr>
+                <tr>
+                  <td data-label="Khung giờ"><strong>T7–CN 20:00–22:00 · T2 00:00</strong></td>
+                  <td data-label="Hoạt động"><strong>Cuối &amp; Chốt Tuần</strong></td>
+                  <td data-label="Cách vào &amp; Thưởng chính"><span class="guide-item">• <strong>T7–CN 20:00–22:00:</strong> ×1,5 EXP toàn server.</span><span class="guide-item">• <strong>T2 00:00:</strong> chốt Rương Tuần, Top Tống Kim (Top 1: 2.000 CH + 500v VK + 10 KV; ≥3 trận: 200 CH) &amp; Phong Vân Bảng (Top 10 danh hiệu 7 ngày). Mùng 1 reset VIP Tháng.</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="bang-luot">2. Bảng Giới Hạn Lượt &amp; NPC Nhanh Dễ Quên</h2>
+          <div class="table-wrap">
+            <table class="data-table guide-stack-table">
+              <thead>
+                <tr><th>Hoạt động / NPC</th><th>Giới hạn</th><th>Lối vào &amp; Thưởng chính</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Lịch Trình</strong></td>
+                  <td data-label="Giới hạn">5 rương ngày · 1 tuần</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Ngày: +130 Điểm Năng Động (NĐ), <strong>580v VK</strong>, 10 KV, 2 Thiên Duyên Thạch, Đá tẩy luyện. Tuần (5/7 ngày): +100 NĐ, <strong>500v VK</strong>, 20 KV, 3 Đá lớn/xa hoa.</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Phúc Lợi VIP</strong></td>
+                  <td data-label="Giới hạn">1/ngày · 5 mốc</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Thường 20v VK; VIP cộng dồn <strong>+50v/+100v/+600v/+1.000v VK</strong>, Song Thẻ thêm Gói Ngọc; mỗi 3 lượt tặng cặp Thẻ VIP 7 ngày. 5 mốc tháng tổng <strong>3.300v VK + 75 KV + 6 Đá tẩy luyện</strong> (<a class="inline-link" href="./pho-ban.html">Phúc Lợi →</a>).</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>3 NPC Dễ Quên</strong></td>
+                  <td data-label="Giới hạn">1/ngày mỗi NPC</td>
+                  <td data-label="Lối vào &amp; Thưởng chính"><span class="guide-item">• <strong>Lễ Quan</strong> (Vân Mộc / Thiên Nguyên): Quà Ngọc Thạch bậc cao.</span><span class="guide-item">• <strong>Long Ngũ / Hoạt Động Đại Sứ:</strong> 1 NĐ → <strong>100v VK</strong>.</span><span class="guide-item">• <strong>Kỳ Tiên</strong> (Vân Mộc / Thiên Nguyên): Đề Tứ Kỳ nhận 5% EXP + 10v VK (không gợi ý <strong>15v</strong>).</span></td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Thông Thiên Tháp</strong></td>
+                  <td data-label="Giới hạn">3 leo · 1 Quét/ngày</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Vượt ≥T1 mới Quét được. Boss T40+ 2% Nhóm 4, T50+ 1% Mảnh Trang Sức B6–10 (<a class="inline-link" href="./pho-ban.html">5 Phó Bản →</a>).</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Vận Tiêu</strong></td>
+                  <td data-label="Giới hạn">3 chuyến/ngày</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Lv.30+, 15p: 10–35% EXP, 5–40v VK, 0–2 KV + 5 Hộp Noel (đội ≤30m hưởng 50% miễn cọc; <a class="inline-link" href="./tong-kim.html">Chiến Trường →</a>).</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Cổ Địa Hoa Sơn</strong></td>
+                  <td data-label="Giới hạn">Tự do · 2 NV/ngày</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Mở 3 Thế Giới, giữ tiến độ tới 00:00: Thông Quan (8 Chuyển Sinh Đan + 1 Hồn Tinh + kho 48 món 1%) &amp; Kiếm Linh (10 Chuyển Sinh Đan + 1 Đá Xa Hoa; <a class="inline-link" href="./hoa-son.html">Hoa Sơn →</a>).</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Boss Noel</strong></td>
+                  <td data-label="Giới hạn">10 lượt/ngày</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">5p/trận: 1 Mật Thư Chuyển Sinh 6 + 20% Bí Kíp + 20% Ấn/Trang Sức Cấp 8. Hộp Quà thêm ở Dã Tẩu (+3), Bí Cảnh/Vận Tiêu (+5), Tống Kim (+10) (<a class="inline-link" href="../updates/su-kien-giang-sinh.html">Giáng Sinh →</a>).</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Võ Lâm Đại Hội</strong></td>
+                  <td data-label="Giới hạn">1 lượt/ngày</td>
+                  <td data-label="Lối vào &amp; Thưởng chính">Lv.30+, mở cả ngày (<em>Giang Hồ Lục → Phong Vân</em> hoặc <code>/daihoi</code>, 4 vòng): vô địch nhận <em>Thiên Hạ Đệ Nhất (7 ngày)</em> + 50v VK + 20 KV + 1 Đá xa hoa.</td>
+                </tr>
+                <tr>
+                  <td data-label="Hoạt động / NPC"><strong>Hoạt Động 24/7</strong></td>
+                  <td data-label="Giới hạn">Tự do</td>
+                  <td data-label="Lối vào &amp; Thưởng chính"><strong>Tống Kim</strong> &amp; <strong>Liên Đấu</strong> (<a class="inline-link" href="./tong-kim.html">chi tiết →</a>), <strong>Dã Tẩu</strong> (Boss Mốc 10 NV, <a class="inline-link" href="./da-tau.html">Dã Tẩu →</a>), <strong>Bán Nguyệt</strong>, <strong>Tử Vong Hoang Mạc</strong> &amp; <strong>Vòng Quay</strong> (10 KV, <a class="inline-link" href="./san-boss-vat-pham-quy.html">65 Món Quý →</a>).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hd_phuc_loi_vip_real.webp" alt="Ảnh trong game bảng Phúc Lợi Giang Hồ mục Điểm Danh VIP Tháng Ver. 1.0.16 hiển thị cộng dồn 50v đến 1000v Vàng Khóa mỗi ngày và 5 mốc tháng" width="1280" height="720" loading="lazy" />
+            <figcaption><span>Điểm Danh VIP Tháng: cộng dồn +1.000 Vạn VK/ngày, 5 mốc tới 1.500 Vạn.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <h2 id="lo-trinh">3. Lịch Chơi Gọn Mỗi Ngày (15 Phút)</h2>
+          <figure class="zoomable-fig">
+            <img src="../updates/assets/v1014_hud_moi.webp" alt="Ảnh giao diện màn hình chính trong game hiển thị dãy nút Thư, Lịch Trình có đếm ngược Linh Chu, Phúc Lợi, Vòng Quay và nút Chiến Trường" width="1280" height="720" loading="lazy" />
+            <figcaption><span>Góc phải: Thư · Lịch Trình (đếm ngược Linh Chu) · Phúc Lợi · Vòng Quay; đáy: Chiến Trường.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <div class="callout is-jade">
+            <ol style="margin:0;">
+              <li><strong>5 phút đầu:</strong> Điểm Danh VIP → Lễ Quan, Long Ngũ, Kỳ Tiên → Quét Tháp nếu bận.</li>
+              <li><strong>Khung rảnh:</strong> 6 việc Lịch Trình (5/7 ngày), 2 NV Hoa Sơn, leo Tháp / Boss Noel / Dã Tẩu / Đại Hội.</li>
+              <li><strong>Tối 19:00–21:30:</strong> Thuyền 19:00 → Vận Tiêu 20:00–21:00 (×1,5) → Tống Kim 20:30–21:30 (×1,5 &amp; ×2 trận đầu) → Boss HK 21:00.</li>
+            </ol>
+          </div>
+
+          <h2 id="luu-y">4. Những Hiểu Nhầm Hay Gặp (Tránh Hụt Thưởng)</h2>
+          <ul>
+            <li><strong>Quét Tháp không rơi đồ Boss hiếm:</strong> Chỉ Tháp có Quét Nhanh; Quét bỏ qua Nhóm 4 (Boss T40+) &amp; Mảnh Trang Sức B6–10 (Boss T50+) — phải leo đánh.</li>
+            <li><strong>Tử Vong Hoang Mạc không hồi lượt 00:00:</strong> Hết 5 lượt đầu phải dùng <em>Vé Sa Mạc Tử Vong</em>.</li>
+            <li><strong>Liên Đấu dùng đồ thật:</strong> Mở 24/7, giữ nguyên chỉ số, kỹ năng, thuốc dù phụ đề cũ ghi “đồng đều”; SimBot có <strong>150% máu</strong> &amp; <strong>85% kháng</strong>.</li>
+            <li><strong>09:30 &amp; 20:30 Sa Mạc chỉ là lối tắt:</strong> Tống Kim mở mỗi 30p 24/7; giờ vàng ×1,5 thật là <strong>20:30–21:30</strong>.</li>
+            <li><strong>Cổ Địa Hoa Sơn mở cả 3 Thế Giới:</strong> Phàm · Linh · Tiên đều vào được, không khóa cấp 200.</li>
+          </ul>
+
+          <nav class="chapter-pager" aria-label="Bài trước và bài tiếp theo">
+            <a class="pager-card" href="./pho-ban.html"><span class="pager-dir">← Bài trước</span><span class="pager-title">5 Phó Bản, Phúc Lợi &amp; Quà Hồi Hương</span></a>
+            <a class="pager-card is-next" href="./nhiem-vu-long-de.html"><span class="pager-dir">Bài tiếp theo →</span><span class="pager-title">Chuỗi Nhiệm Vụ Long Đế · Sắp Ra Mắt</span></a>
+          </nav>
+        </article>
+
+        <aside class="related-rail" aria-label="Bài viết liên quan">
+          <h2 class="rail-heading">Bài Viết Liên Quan</h2>
+          <div id="related-rail" class="rail-list"></div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid #e2dacb;text-align:center;">
+            <a class="inline-link" style="font-size:0.86rem;" href="./index.html">Xem tất cả 22 hướng dẫn →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Cẩm Nang Tân Thủ Chính Thức (PC &amp; Android Offline).</div>
+      <div class="footer-links">
+        <a href="../updates/">Trang Chủ</a>
+        <a href="../updates/index.html">Ver. 1.0.16</a>
+        <a href="../updates/v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./index.html">Danh Mục Cẩm Nang</a>
+        <a href="./the-gioi.html">Cổng 3 Thế Giới</a>
+        <a href="../privacy-policy.html">Chính sách</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./guide.js?v=20261217v1" defer></script>
+</body>
+</html>

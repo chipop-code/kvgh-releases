@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 19 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 22 Focused Guide Pages */
   const GUIDE_ARTICLES = [
     {
       slug: 'su-kien-giang-sinh',
@@ -53,6 +53,28 @@
       desc: 'Đồng bộ đủ 14 vòng sáng & chiêu hỗ trợ đồng đội, chọn 6 mức AI SimBot theo phe, bỏ dịch chuyển phục kích, thêm bảng Liên Trảm F→SSS và 5 thẻ lọc kênh chat mới.',
       img: '../updates/assets/v1016_dieu_chinh_combat.webp',
       date: 'Ver. 1.0.16'
+    },
+    {
+      slug: 'hoat-dong-hang-ngay.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Mới · Ver. 1.0.16',
+      keywords: 'hoạt động hằng ngày lịch trình giang hồ điểm danh vip tháng giờ vàng vận tiêu tống kim phong lăng độ linh chu độ hải boss hoàng kim thông thiên tháp quét tháp lễ quan long ngũ kỳ tiên võ lâm đại hội phong vân bảng hoa sơn giáng sinh 00:00 reset',
+      title: 'Hoạt Động Hằng Ngày & Giờ Vàng (Ver. 1.0.16)',
+      desc: 'Đồng hồ reset 00:00, lịch Phong Lăng Độ · Boss Hoàng Kim · 3 Giờ Vàng ×1,5, bảng giới hạn lượt toàn bộ phó bản và 3 NPC nhanh dễ quên (Lễ Quan, Long Ngũ, Kỳ Tiên).',
+      img: './assets/hd_lich_trinh_real.webp',
+      date: 'Mới nhất'
+    },
+    {
+      slug: 'nhiem-vu-long-de.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Sắp ra mắt',
+      keywords: 'long đế tiên đình truyện hoàng kim long đế phi thăng lộ bộ tiên đình long đế 9 món long hồn tinh phách dưỡng long khí kỳ thánh phế vật ván cờ máu côn bằng huyền thiên thần kiếm nam thiên môn khiêu chiến boss sắp ra mắt',
+      title: 'Chuỗi Nhiệm Vụ Long Đế: Tiên Đình Truyện & Bộ 9 Món (Sắp Ra Mắt)',
+      desc: 'Xem trước chuỗi Tiên Đình Truyện (7 chặng) sau Phi Thăng Lộ: giải Phế Vật, đánh Hoàng Kim Long Đế, Bộ Tiên Đình · Long Đế 9 món, Long Hồn cấp 5 và 9 bước Dưỡng Long Khí.',
+      img: './assets/ld_bo_long_de_real.webp',
+      date: 'Sắp ra mắt'
     },
     {
       slug: 'the-gioi.html',
@@ -288,7 +310,7 @@
         return tokens.every((tk) => hay.includes(tk));
       });
       if (!rows.length) {
-        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>video</code>, <code>chiết xuất</code>, <code>đục lỗ</code>, <code>giáng sinh</code>, <code>lan</code>, <code>chuyển sinh 6</code>, <code>vòng sáng</code>, <code>sao lưu</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>.</div>`;
+        feedMount.innerHTML = `<div class="feed-card" style="display:block;text-align:center;padding:28px;">Không tìm thấy bài hướng dẫn khớp. Hãy thử từ khóa ngắn như <code>hằng ngày</code>, <code>long đế</code>, <code>video</code>, <code>chiết xuất</code>, <code>đục lỗ</code>, <code>giáng sinh</code>, <code>lan</code>, <code>chuyển sinh 6</code>, <code>vòng sáng</code>, <code>sao lưu</code>, <code>cường hóa</code>, <code>dã tẩu</code>, <code>vàng</code>.</div>`;
         return;
       }
       feedMount.innerHTML = rows.map((a) => `
