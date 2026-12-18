@@ -259,11 +259,34 @@
       else if (e.key === 'ArrowRight') stepLb(1);
     });
   }
-  /* 6. Video Hướng Dẫn: Click-to-Embed YouTube Player */
+  /* 6. Video Hướng Dẫn & Khu Vực: Click-to-Embed YouTube / Direct MP4 Player */
   document.querySelectorAll('.kv-video-trigger').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const stage = btn.closest('.kv-video-stage[data-yt-id]');
+      const stage = btn.closest('.kv-video-stage[data-yt-id], .kv-video-stage[data-mp4-src]');
       if (!stage || stage.classList.contains('is-playing')) return;
+      const mp4 = (stage.dataset.mp4Src || '').trim();
+      if (mp4) {
+        document.querySelectorAll('.kv-video-stage video').forEach((v) => { try { v.pause(); } catch (_) {} });
+        const poster = btn.querySelector('img')?.getAttribute('src') || '';
+        const video = document.createElement('video');
+        video.controls = true;
+        video.autoplay = true;
+        video.muted = true;
+        video.loop = true;
+        video.playsInline = true;
+        video.preload = 'metadata';
+        if (poster) video.poster = poster;
+        video.setAttribute('aria-label', stage.dataset.mp4Title || 'Video giới thiệu khu vực mới');
+        const srcEl = document.createElement('source');
+        srcEl.src = mp4;
+        srcEl.type = 'video/mp4';
+        video.appendChild(srcEl);
+        stage.replaceChildren(video);
+        stage.classList.add('is-playing');
+        video.play().catch(() => {});
+        video.focus();
+        return;
+      }
       const id = (stage.dataset.ytId || '').trim();
       if (!id) return;
       const title = stage.dataset.ytTitle || 'Video hướng dẫn Kiếm Võng Giang Hồ';

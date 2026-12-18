@@ -540,31 +540,49 @@
     searchInput?.addEventListener('input', applyFilter);
   });
 
-  /* 9. Accessible Lightbox for All Clickable Figures */
+  /* 9. Accessible Lightbox for All Clickable Figures & Zoom Triggers */
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
   const lbCap = document.getElementById('lightbox-cap');
   const lbCount = document.getElementById('lightbox-count');
+  const lbItems = [];
+  const lbIndexBySrc = new Map();
+  const addLbItem = (src, alt, cap) => {
+    if (!src) return -1;
+    if (lbIndexBySrc.has(src)) return lbIndexBySrc.get(src);
+    const idx = lbItems.length;
+    lbItems.push({ src, alt: alt || cap || '', cap: cap || alt || '' });
+    lbIndexBySrc.set(src, idx);
+    return idx;
+  };
   const figs = Array.from(document.querySelectorAll('.zoomable-fig'));
+  figs.forEach((f) => {
+    const img = f.querySelector('img');
+    const cap = f.querySelector('figcaption span');
+    const idx = img ? addLbItem(img.getAttribute('src'), img.getAttribute('alt'), cap ? cap.textContent.trim() : '') : -1;
+    if (idx < 0) return;
+    f.setAttribute('tabindex', '0'); f.setAttribute('role', 'button');
+    f.addEventListener('click', () => showLb(idx));
+    f.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showLb(idx); } });
+  });
+  document.querySelectorAll('[data-lightbox-src]').forEach((el) => {
+    const idx = addLbItem(el.dataset.lightboxSrc, el.dataset.lightboxCap, el.dataset.lightboxCap);
+    if (idx < 0) return;
+    el.addEventListener('click', () => showLb(idx));
+  });
   let lbIdx = 0;
-  const showLb = (i) => {
-    if (!lb || !figs.length) return;
-    lbIdx = (i + figs.length) % figs.length;
-    const img = figs[lbIdx].querySelector('img');
-    const cap = figs[lbIdx].querySelector('figcaption span');
-    lbImg.src = img.getAttribute('src');
-    lbImg.alt = img.getAttribute('alt') || '';
-    lbCap.textContent = cap ? cap.textContent.trim() : img.alt;
-    lbCount.textContent = `${lbIdx + 1} / ${figs.length}`;
+  function showLb(i) {
+    if (!lb || !lbItems.length) return;
+    lbIdx = (i + lbItems.length) % lbItems.length;
+    const item = lbItems[lbIdx];
+    lbImg.src = item.src;
+    lbImg.alt = item.alt;
+    lbCap.textContent = item.cap;
+    lbCount.textContent = `${lbIdx + 1} / ${lbItems.length}`;
     lb.hidden = false;
     document.body.style.overflow = 'hidden';
-  };
+  }
   const closeLb = () => { if (!lb) return; lb.hidden = true; document.body.style.overflow = ''; };
-  figs.forEach((f, i) => {
-    f.setAttribute('tabindex', '0'); f.setAttribute('role', 'button');
-    f.addEventListener('click', () => showLb(i));
-    f.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showLb(i); } });
-  });
   if (lb) {
     lb.querySelector('.lb-close')?.addEventListener('click', closeLb);
     lb.querySelector('.lb-prev')?.addEventListener('click', () => showLb(lbIdx - 1));
@@ -577,11 +595,34 @@
       else if (e.key === 'ArrowLeft') showLb(lbIdx - 1);
     });
   }
-  /* 10. Video Hướng Dẫn: Click-to-Embed YouTube Player */
+  /* 10. Video Hướng Dẫn & Khu Vực: Click-to-Embed YouTube / Direct MP4 Player */
   document.querySelectorAll('.kv-video-trigger').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const stage = btn.closest('.kv-video-stage[data-yt-id]');
+      const stage = btn.closest('.kv-video-stage[data-yt-id], .kv-video-stage[data-mp4-src]');
       if (!stage || stage.classList.contains('is-playing')) return;
+      const mp4 = (stage.dataset.mp4Src || '').trim();
+      if (mp4) {
+        document.querySelectorAll('.kv-video-stage video').forEach((v) => { try { v.pause(); } catch (_) {} });
+        const poster = btn.querySelector('img')?.getAttribute('src') || '';
+        const video = document.createElement('video');
+        video.controls = true;
+        video.autoplay = true;
+        video.muted = true;
+        video.loop = true;
+        video.playsInline = true;
+        video.preload = 'metadata';
+        if (poster) video.poster = poster;
+        video.setAttribute('aria-label', stage.dataset.mp4Title || 'Video giới thiệu khu vực mới');
+        const srcEl = document.createElement('source');
+        srcEl.src = mp4;
+        srcEl.type = 'video/mp4';
+        video.appendChild(srcEl);
+        stage.replaceChildren(video);
+        stage.classList.add('is-playing');
+        video.play().catch(() => {});
+        video.focus();
+        return;
+      }
       const id = (stage.dataset.ytId || '').trim();
       if (!id) return;
       const title = stage.dataset.ytTitle || 'Video hướng dẫn Kiếm Võng Giang Hồ';
