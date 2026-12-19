@@ -2,14 +2,51 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 22 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 25 Focused Guide Pages */
   const GUIDE_ARTICLES = [
+    {
+      slug: 'phai-kiem-vu',
+      href: '../updates/phai-kiem-vu.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Sắp ra mắt · 1.0.17',
+      keywords: 'phái kiếm vũ môn phái thứ 11 hàn tuyết thái đao thư giới thiệu vòng quay tiên cô vô ảnh thức thần nguyên sơn đảo huyền bi không hồi chiêu xuyên kháng',
+      title: 'Phái Thứ 11 Kiếm Vũ & Vòng Quay Mới (Ver. 1.0.17 · Sắp Ra Mắt)',
+      desc: 'Hướng dẫn săn Thư Giới Thiệu Kiếm Vũ, nhập phái tại Thần Nguyên Sơn, 6 chiêu Thái Đao không hồi chiêu xuyên Kháng, 5 Học Sĩ Đảo Huyền Bi, Mặt Nạ Tiên Cô làm lại và Bí Tịch Vô Ảnh Thức.',
+      img: '../updates/assets/v1017_banner_kiem_vu.webp',
+      featured: true,
+      date: 'Ver. 1.0.17'
+    },
+    {
+      slug: 'ngu-dai-thanh-thi-ban-do-lon',
+      href: '../updates/ngu-dai-thanh-thi-ban-do-lon.html',
+      cat: 'the-gioi',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Sắp ra mắt · 1.0.17',
+      keywords: 'ngũ đại thành thị đại lý phượng tường biện kinh tương dương dương châu lâm an bản đồ lớn phím N cổng dịch chuyển vltk hiện quái tiên cảnh',
+      title: '6 Thành Thị 3D Mới, 5 Tiên Cảnh & Bản Đồ Lớn Phím N (Ver. 1.0.17)',
+      desc: 'Khám phá Đại Lý Cổ Thành cùng 5 Đại Thành Thị kinh điển VLTK, 5 Tiên Cảnh nâng cấp cây cỏ đá rồng, Bản Đồ Lớn phím N phóng x4 · Hiện Quái và mạng lưới 64 cổng dịch chuyển liền mạch.',
+      img: '../updates/assets/v1017_banner_ngu_dai_thanh.webp',
+      date: 'Ver. 1.0.17'
+    },
+    {
+      slug: 'san-quai-va-cong-thanh',
+      href: '../updates/san-quai-va-cong-thanh.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Sắp ra mắt · 1.0.17',
+      keywords: 'công thành đại lý long kỳ bảng truy nã hung đồ kim thử bảo bối bách thú phổ liên trảm săn quái sổ nhiệm vụ v2 tiên lục cất nhiệm vụ lên kệ bình lộ android macos',
+      title: '5 Hoạt Động Săn Quái, Công Thành Đại Lý & Sổ Nhiệm Vụ Mới (Ver. 1.0.17)',
+      desc: 'Thủ Long Kỳ Công Thành Đại Lý mỗi giờ, săn Hung Đồ Truy Nã, bắt Kim Thử Bảo Bối, sưu tầm 89 loài Bách Thú Phổ cộng chỉ số vĩnh viễn, Liên Trảm Săn Quái và Sổ Nhiệm Vụ mới giữ tiến độ.',
+      img: '../updates/assets/v1017_banner_cong_thanh.webp',
+      date: 'Ver. 1.0.17'
+    },
     {
       slug: 'su-kien-giang-sinh',
       href: '../updates/su-kien-giang-sinh.html',
       cat: 'phoban-pk',
       catLabel: 'Sự Kiện, Phó Bản & PK',
-      tag: 'Mới 1.0.16',
+      tag: 'Ver. 1.0.16',
       hasVideo: true,
       keywords: 'video clip youtube giáng sinh noel người tuyết boss ông già noel',
       title: 'Sự Kiện Giáng Sinh 2026: Người Tuyết Khăn Đỏ & Boss Ông Già Noel',
@@ -23,11 +60,10 @@
       href: '../updates/lan-choi-chung.html',
       cat: 'the-gioi',
       catLabel: 'Nhập Môn & Kết Nối',
-      tag: 'Mới 1.0.16',
+      tag: 'Ver. 1.0.16',
       title: 'Chơi Chung Mạng LAN (PC ↔ Android): Tạo Phòng 6 Người & PIN 111111',
       desc: 'Cách tạo phòng LAN, quét phòng hoặc nhập IP thủ công, mở tường lửa Windows 1 chạm cho bạn bè vào chung PC & Android và giữ nguyên 100% nhân vật khi rời phòng.',
       img: '../updates/assets/v1016_lan_choi_chung.webp',
-      featured: true,
       date: 'LAN Co-op'
     },
     {
