@@ -2,8 +2,55 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 25 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 29 Focused Guide Pages */
   const GUIDE_ARTICLES = [
+    /* ban moi 12/2026 */
+    {
+      slug: 'hoi-vien.html',
+      cat: 'the-gioi',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Hội viên',
+      keywords: 'hội viên 38k 38000 gia hạn điểm danh 30 ngày pháp thiên tượng địa kiếm trận vạn kiếm tiên trận shift dịch chuyển cánh bạch liên dạ hành',
+      title: 'Hội Viên 30 Ngày: Quà Điểm Danh & Tính Năng Riêng',
+      desc: 'Quyền lợi gói Hội viên 38.000đ / 30 ngày: quà điểm danh ngày 1 tới ngày 30, bí tịch Pháp Thiên Tượng Địa, kiếm trận tự lao vào địch, Shift dịch chuyển, Hảo Hữu thông minh và Giáng Trần Ký.',
+      img: '../updates/assets/kv_map60_toalong_thietdai.webp',
+      date: '12/2026'
+    },
+    {
+      slug: 'giang-tran-ky.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Hội viên · 126 bước',
+      keywords: 'giáng trần ký hội viên thiên binh rượt đuổi vân mộc thanh khê phượng tường biện kinh dương châu lâm an thiên nguyên tương dương đại lý nam thiên môn tiên pháp côn bằng',
+      title: 'Giáng Trần Ký: Chuỗi Hội Viên 10 Nơi, 126 Bước',
+      desc: 'Hướng dẫn Giáng Trần Ký: điều kiện nhận, nhận ở Sổ Nhiệm Vụ, 10 nơi từ Vân Mộc tới Nam Thiên Môn, cách qua màn rượt đuổi của thiên binh, mốc học tiên pháp và quà.',
+      img: '../updates/assets/kv_map62_namthienmon.webp',
+      featured: true,
+      date: '12/2026'
+    },
+    {
+      slug: 'hao-huu.html',
+      cat: 'the-gioi',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Hội viên',
+      keywords: 'hảo hữu thông minh hảo cảm tri kỷ bênh vực truyền thụ chân truyền vô ảnh thức hủy hình kiếm vũ mặc cánh haohuu',
+      title: 'Hảo Hữu Thông Minh: Hảo Cảm, Bênh Vực & Truyền Thụ',
+      desc: 'Cách tăng hảo cảm với hảo hữu, được bênh vực khi bị SimBot trêu, học Vô Ảnh Thức Chân Truyền, học hủy hình Kiếm Vũ và xem hảo hữu mặc cánh. Dành cho Hội viên.',
+      img: '../updates/assets/v1017_kiemvu_combat.webp',
+      date: '12/2026'
+    },
+    {
+      slug: 'simbot-ultra.html',
+      cat: 'the-gioi',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Mức Ultra',
+      keywords: 'simbot ultra trí thông minh né kháng huyết sát đường chủ tuyệt thế cao thủ khó quá chỉnh thông minh',
+      title: 'SimBot Mức Ultra & Huyết Sát Đường Chủ',
+      desc: 'Mức Ultra trong bảng Trí Thông Minh SimBot: chọn riêng Đồng Minh và Đối Thủ, cách SimBot Ultra né chiêu, đỡ đòn chí tử, chữ Né và Kháng, Huyết Sát Đường Chủ và cách chỉnh về Thông Minh.',
+      img: '../updates/assets/kv_map53_liendau.webp',
+      date: '12/2026'
+    },
+    /* het */
     {
       slug: 'phai-kiem-vu',
       href: '../updates/phai-kiem-vu.html',
@@ -120,7 +167,6 @@
       title: 'Chọn Thế Giới Phù Hợp: Phàm Giới · Linh Giới · Tiên Giới',
       desc: 'Phàm Giới nhẹ nhàng chơi đồ Tím & thú cưỡi Tím; Linh Giới cân bằng săn Hoàng Kim, Bạch Kim & Ngũ Hành Ám; Tiên Giới mở trọn Bộ 7 Vũ Khí Thần Long, 8 Tuyệt Kỹ Tiên Nhân, Cổ Địa Hoa Sơn & Hư Vô Chi Địa.',
       img: './assets/tamgioi_tien_gioi.webp',
-      featured: true,
       date: 'Tam Giới'
     },
     {
