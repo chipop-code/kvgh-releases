@@ -2,9 +2,21 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 29 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 30 Focused Guide Pages */
   const GUIDE_ARTICLES = [
     /* ban moi 12/2026 */
+    {
+      slug: 'phim-tat.html',
+      cat: 'the-gioi',
+      catLabel: 'Nhập Môn & Kết Nối',
+      tag: 'Mới · PC & Android',
+      keywords: 'phím tắt hotkey biểu tượng ẩn hiện nút auto nhanh cài đặt hệ thống đổi phím chiêu thức chuột 4 chuột 5 numpad về phím mặc định hiện lại tất cả',
+      title: 'Setup Phím Tắt, Ẩn Hiện Biểu Tượng & Auto Nhanh',
+      desc: 'Hướng dẫn tự đổi toàn bộ phím ra chiêu và mở bảng nhanh trên PC, ẩn/hiện gọn từng biểu tượng trên PC & Android, kèm nút Auto nhanh 1 chạm.',
+      img: './assets/hk_02_chien_dau.webp',
+      featured: true,
+      date: '25/12/2026'
+    },
     {
       slug: 'hoi-vien.html',
       cat: 'the-gioi',
@@ -33,10 +45,10 @@
       cat: 'the-gioi',
       catLabel: 'Nhập Môn & Kết Nối',
       tag: 'Hội viên',
-      keywords: 'hảo hữu thông minh hảo cảm tri kỷ bênh vực truyền thụ chân truyền vô ảnh thức hủy hình kiếm vũ mặc cánh haohuu',
+      keywords: 'hảo hữu thông minh hảo cảm tri kỷ bênh vực tặng quà giao dịch bạch liên song mã quan kim hoa y ngọc diệp lý cánh lưu ly tiên dực bạch vũ thiên dực huyết lôi ma dực truyền thụ chân truyền vô ảnh thức hủy hình kiếm vũ mặc cánh haohuu',
       title: 'Hảo Hữu Thông Minh: Hảo Cảm, Bênh Vực & Truyền Thụ',
-      desc: 'Cách tăng hảo cảm với hảo hữu, được bênh vực khi bị SimBot trêu, học Vô Ảnh Thức Chân Truyền, học hủy hình Kiếm Vũ và xem hảo hữu mặc cánh. Dành cho Hội viên.',
-      img: '../updates/assets/v1017_kiemvu_combat.webp',
+      desc: 'Cách tăng hảo cảm, tặng đúng bộ Bạch Liên cho Hảo Hữu Nữ & 3 đôi Cánh cho Hảo Hữu Nam (kèm hình vật phẩm thực tế), học Vô Ảnh Thức Chân Truyền và hủy hình Kiếm Vũ.',
+      img: './assets/hh_panel_real.webp',
       date: '12/2026'
     },
     {
