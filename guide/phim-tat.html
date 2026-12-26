@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hướng Dẫn Setup Phím Tắt, Ẩn Hiện Biểu Tượng &amp; Auto Nhanh | Cẩm Nang KVGH</title>
+  <meta name="description" content="Hướng dẫn chi tiết cài đặt Phím Tắt &amp; Biểu Tượng trong Kiếm Võng Giang Hồ: đổi phím ra chiêu (PC), gán phím mở bảng nhanh, ẩn/hiện từng nút cho màn hình gọn (PC &amp; Android) và nút Auto nhanh 1 chạm." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hướng Dẫn Setup Phím Tắt, Ẩn Hiện Biểu Tượng &amp; Auto Nhanh | Cẩm Nang KVGH" />
+  <meta property="og:description" content="Tự gán lại toàn bộ phím ra chiêu, mở bảng chỉ với 1 phím, ẩn/hiện gọn từng biểu tượng trên PC &amp; Android và bật/tắt Auto nhanh 1 chạm." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/guide/assets/hk_02_chien_dau.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./guide.css?v=20261217v1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../updates/" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="../updates/">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="../updates/index.html"><span>Ver. 1.0.17 · Đại Phiên Bản</span><span class="nav-ver-badge is-new">ĐÃ PHÁT HÀNH</span></a>
+              <a class="nav-ver-sub" href="../updates/phai-kiem-vu.html">Phái Kiếm Vũ &amp; Vòng Quay Mới</a>
+              <a class="nav-ver-sub" href="../updates/ngu-dai-thanh-thi-ban-do-lon.html">6 Thành Thị &amp; Bản Đồ Lớn (N)</a>
+              <a class="nav-ver-sub" href="../updates/san-quai-va-cong-thanh.html">5 Hoạt Động Săn Quái &amp; Sổ NV v2</a>
+              <a class="nav-ver-sub" href="./nhiem-vu-long-de.html">Tiên Đình Truyện &amp; Bộ Long Đế</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-16.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge">1.0.16</span></a>
+              <a class="nav-ver-sub" href="../updates/su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="../updates/chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="../updates/dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="../updates/patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Bản Mới 1.0.17 &amp; Tiện Ích</div>
+                <a class="has-tag active" href="./phim-tat.html"><span>Phím Tắt &amp; Ẩn Hiện Nút</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./hoi-vien.html"><span>Hội Viên: Quà &amp; Tính Năng Riêng</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./giang-tran-ky.html"><span>Giáng Trần Ký (126 Bước)</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./hao-huu.html"><span>Hảo Hữu &amp; Tặng Quà</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="../updates/phai-kiem-vu.html"><span>Phái Kiếm Vũ &amp; Vòng Quay</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a class="has-tag" href="../updates/ngu-dai-thanh-thi-ban-do-lon.html"><span>6 Thành Thị &amp; Bản Đồ Lớn (N)</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a class="has-tag" href="../updates/san-quai-va-cong-thanh.html"><span>Săn Quái, Công Thành &amp; Sổ NV v2</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a href="./hoat-dong-hang-ngay.html">Hoạt Động Hằng Ngày</a>
+                <a class="has-tag" href="../updates/su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../updates/chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="../updates/v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="./cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="./tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag" href="./tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./trang-bi-bat-quai.html"><span>Trang Bị Dòng Bát Quái (☯)</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a href="./tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="./vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+                <a href="../updates/dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss, Chiến Trường &amp; PK</div>
+                <a class="has-tag" href="./nhiem-vu-long-de.html"><span>Nhiệm Vụ Long Đế &amp; Bộ 9 Món</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a href="./san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="./da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="./cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="./hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a href="./tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="./pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+                <a href="./simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+                <a class="has-tag" href="./simbot-ultra.html"><span>SimBot Mức Ultra</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="./index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="../updates/#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+  <main class="detail-backdrop">
+    <div class="wrap">
+      <div class="detail-bar">
+        <nav class="detail-crumbs" aria-label="Breadcrumb">
+          <a href="../updates/">Trang Chủ</a><span>›</span>
+          <a href="./index.html">Cẩm Nang</a><span>›</span>
+          <span>Nhập Môn &amp; Kết Nối</span><span>›</span>
+          <span style="color:#f4eee3;">Phím Tắt &amp; Biểu Tượng</span>
+        </nav>
+        <a class="detail-back-link" href="./index.html">← Trở Về Danh Mục Cẩm Nang</a>
+      </div>
+
+      <div class="detail-grid">
+        <article class="paper-sheet">
+          <span class="paper-kicker">Tiện Ích Giao Diện · PC &amp; Android</span>
+          <h1>Hướng Dẫn Setup Phím Tắt, Ẩn Hiện Biểu Tượng &amp; Auto Nhanh</h1>
+          <div class="paper-meta">
+            <span>Chuyên mục: <strong>Nhập Môn &amp; Kết Nối</strong></span>
+            <span>Áp dụng: <strong>PC (4 thẻ) · Android (Ẩn hiện nút + Auto nhanh)</strong></span>
+            <span>Cập nhật · 25/12/2026</span>
+          </div>
+
+          <p>Từ bản cập nhật mới nhất, bạn có thể <strong>tự đổi toàn bộ phím ra chiêu</strong> theo thói quen tay, <strong>gán phím mở nhanh mọi bảng chức năng</strong> mà khỏi cần rê chuột, đồng thời <strong>ẩn bớt các nút ít dùng</strong> để màn hình rộng rãi hơn. Thiết lập được <strong>lưu chung cho mọi nhân vật trên máy</strong>, cài 1 lần dùng mãi.</p>
+
+          <h2>1. Cách Mở Bảng Phím Tắt &amp; Dùng Nút Auto Nhanh</h2>
+          <ol>
+            <li>Bấm biểu tượng <strong>Cài đặt</strong> (hình bánh răng ở thanh giữa phía dưới) để mở <strong>Cài Đặt Hệ Thống</strong>.</li>
+            <li>Bấm nút <strong>Phím Tắt &amp; Biểu Tượng</strong> nằm ngay góc trên bên phải (cạnh nút <em>Phòng LAN</em>).</li>
+            <li>Ở góc dưới bên trái màn hình có thêm nút <strong>Auto nhanh</strong> (cạnh nút Khóa máy quay / Nhảy múa) — bấm 1 chạm để bật hoặc tắt treo máy, hiện chữ <strong>Auto: Bật / Tắt</strong> cực rõ.</li>
+          </ol>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hk_01_cai_dat.webp" alt="Nút Phím Tắt và Biểu Tượng trong Cài Đặt Hệ Thống cùng nút Auto nhanh góc dưới trái" width="1280" height="720" loading="eager" fetchpriority="high" />
+            <figcaption><span>Mở Cài Đặt Hệ Thống → bấm “Phím Tắt &amp; Biểu Tượng”. Góc dưới trái có sẵn nút Auto nhanh 1 chạm.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <div class="callout is-jade">
+            <strong class="co-title">Khác biệt giữa PC và Android</strong>
+            Trên <strong>PC / macOS</strong>, bảng có đủ <strong>4 thẻ</strong> (<em>Chiến đấu · Mở bảng nhanh · Thao tác khác · Ẩn hiện biểu tượng</em>). Trên <strong>Android</strong>, bảng tự gọn lại chỉ hiện thẻ <strong>Ẩn hiện biểu tượng</strong> để dọn màn hình điện thoại cho thoáng, kèm nút <strong>Auto nhanh</strong> 1 chạm.
+          </div>
+
+          <h2>2. Thẻ “Chiến đấu” — Đổi Phím Ra Chiêu &amp; Uống Máu (PC)</h2>
+          <p>Cách đổi phím cực đơn giản: <strong>bấm vào ô phím muốn đổi → nhấn phím bất kỳ trên bàn phím (hoặc Chuột 4 / Chuột 5, phím Numpad, F1–F12)</strong>. Muốn hủy lúc đang chọn thì nhấn <code>Esc</code>. Khi đổi phím, <strong>chữ phím trên nút chiêu ngoài màn hình tự cập nhật ngay</strong> và phím cũ tự hủy gọn để không bị trùng.</p>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hk_02_chien_dau.webp" alt="Thẻ Chiến đấu trong bảng Phím Tắt và Biểu Tượng" width="1280" height="720" loading="lazy" />
+            <figcaption><span>Thẻ Chiến đấu: đổi trọn bộ ô chiêu chính, ô chiêu phụ, chiêu đặc biệt, né tránh, khinh công, vật phẩm 1–5 và nhặt đồ.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <div class="table-wrap"><table class="data-table">
+            <thead><tr><th>Nhóm thao tác</th><th>Mục đổi được</th><th>Phím mặc định</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Chiêu thức chính</strong></td><td>Ô chiêu chính (ô to) · Ô chiêu 1 → 4</td><td><code>Q</code> · <code>E</code> <code>R</code> <code>C</code> <code>V</code></td></tr>
+              <tr><td><strong>Chiêu phụ &amp; Đặc biệt</strong></td><td>Ô chiêu thêm 1 → 4 · Ô chiêu đặc biệt 1 → 2</td><td><code>6</code> <code>7</code> <code>8</code> <code>9</code> · chưa gán</td></tr>
+              <tr><td><strong>Di chuyển &amp; Chiến thuật</strong></td><td>Né tránh · Khinh công · Bật/tắt Auto · Đổi mục tiêu</td><td><code>Shift</code> · <code>Space</code> · <code>Z</code> · <code>Tab</code></td></tr>
+              <tr><td><strong>Vật phẩm &amp; Nhặt đồ</strong></td><td>Ô vật phẩm 1 → 5 · Nhặt đồ</td><td><code>1</code> → <code>5</code> · <code>F</code></td></tr>
+            </tbody>
+          </table></div>
+
+          <div class="callout is-warn">
+            <strong class="co-title">Các phím cố định không gán đè được</strong>
+            Để tránh kẹt điều khiển, game giữ cố định: <code>W A S D</code>, <strong>4 phím Mũi tên</strong>, <code>Esc</code>, <code>Enter</code>, <code>Ctrl</code>, <code>~</code>, <code>PgUp</code> và <code>PgDn</code>. Nếu lỡ chỉnh rối tay, bấm <strong>Về phím mặc định</strong> ở đáy bảng để đưa toàn bộ về chuẩn ban đầu.
+          </div>
+
+          <h2>3. Thẻ “Mở bảng nhanh” — 1 Phím Mở Mọi Cửa Sổ (PC)</h2>
+          <p>Không cần rê chuột lên hàng biểu tượng góc trên nữa: gán phím tắt một lần là mở thẳng <strong>Balo, Nhân vật, Kỹ năng, Bản đồ lớn, Sổ Nhiệm Vụ, Thư, Vòng Quay, Hảo Hữu, Chiến Trường, SimBot…</strong></p>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hk_03_mo_bang.webp" alt="Thẻ Mở bảng nhanh với phím mặc định F1, F2, N và 20 ô gán tùy chọn" width="1280" height="720" loading="lazy" />
+            <figcaption><span>Mặc định sẵn F1 (Balo), F2 (Nhân vật), N (Bản đồ lớn) — bấm vào ô dấu gạch ngang “—” để gán thêm cho bất kỳ bảng nào hay dùng.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <ul>
+            <li><strong>Mặc định có sẵn:</strong> <code>F1</code> (Balo / túi đồ), <code>F2</code> (Nhân vật), <code>N</code> (Bản đồ lớn).</li>
+            <li><strong>20 bảng tùy chọn gán thêm:</strong> Kỹ năng, Bang, Sổ Nhiệm Vụ, Tổ đội, Bảng Auto, Cài đặt hệ thống, Bảng Phím Tắt, Thư, Phúc Lợi, Lịch Trình, Vòng Quay, Chiến Trường, Giang Hồ, Hội Viên, Ưu đãi / Lệnh GM, Kẻ Thù, Hảo Hữu, Độ khó thế giới, Trí thông minh SimBot và Hỗ trợ.</li>
+            <li><strong>Mẹo cực hay:</strong> Kể cả khi bạn đã <strong>Ẩn biểu tượng</strong> của bảng đó ở thẻ 4 (hoặc bấm thu gọn thanh Hoạt động), nhấn phím tắt <strong>vẫn mở bảng bình thường</strong> — nhấn phím tắt thêm lần nữa là đóng bảng gọn gàng!</li>
+          </ul>
+
+          <h2>4. Thẻ “Thao tác khác” — Tiện Ích Chơi Game &amp; Quay Phim (PC)</h2>
+          <div class="table-wrap"><table class="data-table">
+            <thead><tr><th>Thao tác</th><th>Phím mặc định</th><th>Công dụng nhanh</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Lên / xuống ngựa</strong></td><td><code>M</code></td><td>Lên/xuống thú cưỡi tức thì</td></tr>
+              <tr><td><strong>Đả tọa</strong></td><td><code>X</code></td><td>Ngồi thiền hồi sinh lực &amp; nội lực</td></tr>
+              <tr><td><strong>Nói chuyện NPC gần</strong></td><td><code>T</code></td><td>Mở đối thoại với NPC ngay cạnh khỏi click chuột</td></tr>
+              <tr><td><strong>Tới chỗ trong thông báo</strong></td><td><code>G</code></td><td>Chạy thẳng tới Boss / sự kiện đang báo trên màn hình</td></tr>
+              <tr><td><strong>Hiện tên / Hiện thanh máu</strong></td><td><code>F7</code> · <code>F8</code></td><td>Bật/tắt tên trên đầu &amp; thanh máu khi bãi quá đông</td></tr>
+              <tr><td><strong>Khác (tùy chọn gán)</strong></td><td>Chưa gán (<code>—</code>)</td><td>Chế độ PK, Khóa máy quay, Nhảy múa, Ẩn/hiện UI, Hiệu ứng tuyết, Quay Video, Thu gọn thanh Hoạt động</td></tr>
+            </tbody>
+          </table></div>
+
+          <h2>5. Thẻ “Ẩn hiện biểu tượng” — Dọn Gọn Màn Hình (PC &amp; Android)</h2>
+          <p>Đặc biệt hữu ích cho anh em chơi điện thoại màn hình nhỏ hoặc thích góc nhìn rộng rãi khi săn Boss / quay clip:</p>
+
+          <figure class="zoomable-fig">
+            <img src="./assets/hk_04_an_hien.webp" alt="Thẻ Ẩn hiện biểu tượng cho phép tắt bớt nút ít dùng và tự dồn hàng khít" width="1280" height="720" loading="lazy" />
+            <figcaption><span>Bấm thẳng vào từng ô “Hiện” để đổi sang “Ẩn”. Các nút còn lại tự dồn khít đẹp mắt, không bị chừa lỗ trống.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+          </figure>
+
+          <div class="card-grid-2">
+            <div class="info-card">
+              <span class="card-badge is-jade">Tự dồn hàng khít</span>
+              <h4>Ẩn 28 nút tùy chọn</h4>
+              <p>Ẩn được từ hàng Hoạt động trên cùng, thanh giữa, cụm góc trái (ngựa, đả tọa, tuyết, quay video) cho tới khung Liên trảm, Kẻ Thù hay Hảo Hữu — các nút còn lại tự xếp khít gọn.</p>
+            </div>
+            <div class="info-card">
+              <span class="card-badge is-red">Không sợ mất nút mở lại</span>
+              <h4>Nút Cài đặt luôn hiện</h4>
+              <p>Biểu tượng <strong>Cài đặt</strong> được khóa luôn hiện để bạn lúc nào cũng vào lại bảng được. Cần trả toàn bộ nút về như cũ chỉ việc bấm <strong>Hiện lại tất cả</strong>.</p>
+            </div>
+          </div>
+
+          <nav class="chapter-pager" aria-label="Bài trước và bài tiếp theo">
+            <a class="pager-card" href="./hao-huu.html"><span class="pager-dir">← Bài trước</span><span class="pager-title">Hảo Hữu Thông Minh &amp; Cách Tặng Quà</span></a>
+            <a class="pager-card is-next" href="./simbot-ultra.html"><span class="pager-dir">Bài tiếp theo →</span><span class="pager-title">SimBot Mức Ultra</span></a>
+          </nav>
+        </article>
+
+        <aside class="related-rail" aria-label="Bài viết liên quan">
+          <h2 class="rail-heading">Bài Viết Liên Quan</h2>
+          <div id="related-rail" class="rail-list"></div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid #e2dacb;text-align:center;">
+            <a class="inline-link" style="font-size:0.86rem;" href="./index.html">Xem tất cả 30 hướng dẫn →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Cẩm Nang Tân Thủ Chính Thức (PC &amp; Android Offline).</div>
+      <div class="footer-links">
+        <a href="../updates/">Trang Chủ</a>
+        <a href="../updates/index.html">Ver. 1.0.17</a>
+        <a href="../updates/v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./index.html">Danh Mục Cẩm Nang</a>
+        <a href="./the-gioi.html">Cổng 3 Thế Giới</a>
+        <a href="../privacy-policy.html">Chính sách</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./guide.js?v=20261225v1" defer></script>
+</body>
+</html>
