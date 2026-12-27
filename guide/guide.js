@@ -2,9 +2,21 @@
 (() => {
   'use strict';
 
-  /* 1. Single Source of Truth: All 30 Focused Guide Pages */
+  /* 1. Single Source of Truth: All 31 Focused Guide Pages */
   const GUIDE_ARTICLES = [
     /* ban moi 12/2026 */
+    {
+      slug: 'te-dan-boss.html',
+      cat: 'phoban-pk',
+      catLabel: 'Sự Kiện, Phó Bản & PK',
+      tag: 'Mới · Tiên Giới',
+      keywords: 'tế đàn boss 7 ải đá bát quái công thủ trấn thủ tế đàn nhị lang hiển thánh tề thiên đại thánh côn bằng cang kim bạch long băng lân cự long tinh vân long kết giới vòng đỏ vạch vàng long hồn tinh phách',
+      title: 'Tế Đàn Boss 7 Ải & Cách Săn, Khảm Đá Bát Quái',
+      desc: 'Hướng dẫn khai đàn tại 5 Tiên Cảnh, bảng chiêu riêng của cả 11 Boss, cách né vòng đỏ · vạch vàng · Kết Giới và cách săn, khảm Đá Bát Quái Công/Thủ đạt 100% chỉ số trần từ Ải 5–7.',
+      img: './assets/tdb_07_tinh_van_long_tran_do.webp',
+      featured: true,
+      date: '27/12/2026'
+    },
     {
       slug: 'phim-tat.html',
       cat: 'the-gioi',
@@ -22,11 +34,11 @@
       cat: 'the-gioi',
       catLabel: 'Nhập Môn & Kết Nối',
       tag: 'Hội viên',
-      keywords: 'hội viên 38k 38000 gia hạn điểm danh 30 ngày pháp thiên tượng địa kiếm trận vạn kiếm tiên trận shift dịch chuyển cánh bạch liên dạ hành',
-      title: 'Hội Viên 30 Ngày: Quà Điểm Danh & Tính Năng Riêng',
-      desc: 'Quyền lợi gói Hội viên 38.000đ / 30 ngày: quà điểm danh ngày 1 tới ngày 30, bí tịch Pháp Thiên Tượng Địa, kiếm trận tự lao vào địch, Shift dịch chuyển, Hảo Hữu thông minh và Giáng Trần Ký.',
-      img: '../updates/assets/kv_map60_toalong_thietdai.webp',
-      date: '12/2026'
+      keywords: 'hội viên 38k 38000 gia hạn điểm danh 30 ngày pháp thiên tượng địa kiếm trận vạn kiếm tiên trận shift dịch chuyển cánh bạch liên bích dao vân hạc dạ hành hiệu ứng bộ cấp tiên tẩy luyện 12 dòng kết tinh bay linh hoạt ngự kiếm',
+      title: 'Hội Viên 30 Ngày: Quà Điểm Danh, Hiệu Ứng Bộ & Đồ Cấp Tiên',
+      desc: 'Quyền lợi gói Hội viên 38.000đ / 30 ngày: quà 30 ngày, Pháp Thiên Tượng Địa, Kiếm Trận & Shift dịch chuyển, Hiệu ứng 4 Bộ Cấp Tiên (3 món +100% ST Boss Tiên Giới), đổi 12 dòng Mũ/Áo/Giày và bay linh hoạt.',
+      img: './assets/hv_phap_tuong_real.webp',
+      date: '27/12/2026'
     },
     {
       slug: 'giang-tran-ky.html',
@@ -167,9 +179,9 @@
       tag: 'Đã phát hành · 1.0.17',
       keywords: 'long đế tiên đình truyện hoàng kim long đế phi thăng lộ bộ tiên đình long đế 9 món long hồn tinh phách dưỡng long khí kỳ thánh phế vật ván cờ máu côn bằng huyền thiên thần kiếm nam thiên môn khiêu chiến boss 1.0.17 đã phát hành',
       title: 'Chuỗi Nhiệm Vụ Long Đế: Tiên Đình Truyện & Bộ 9 Món (Ver. 1.0.17)',
-      desc: 'Hướng dẫn trọn bộ chuỗi Tiên Đình Truyện (7 chặng) sau Phi Thăng Lộ: giải Phế Vật, đánh Hoàng Kim Long Đế, Bộ Tiên Đình · Long Đế 9 món, Long Hồn cấp 5 và 9 bước Dưỡng Long Khí.',
+      desc: 'Hướng dẫn trọn bộ chuỗi Tiên Đình Truyện (7 chặng) sau Phi Thăng Lộ: giải Phế Vật, hạ Hoàng Kim Long Đế, Hiệu ứng Bộ Long Đế 5 mốc mới (4/5/6/7/9 món), Long Hồn cấp 5 và 9 bước Dưỡng Long Khí.',
       img: './assets/ld_bo_long_de_real.webp',
-      date: 'Ver. 1.0.17'
+      date: '27/12/2026'
     },
     {
       slug: 'the-gioi.html',
@@ -240,10 +252,10 @@
       tag: 'Mới · Dòng ☯',
       hasVideo: true,
       keywords: 'bát quái thái cực ☯ dòng 13 dòng 14 đặc biệt 1 đặc biệt 2 ngũ hành ám tiềm năng 100 ấn ký môn phái boss mốc dã tẩu đổi tạo kết tinh chất tách thợ rèn thần bí',
-      title: 'Trang Bị Dòng Bát Quái (☯): 4 Cách Lấy & 4 Lưu Ý',
-      desc: 'Giải thích gọn 2 dòng Bát Quái (☯) tự kích hoạt 100%: 4 cách lấy tại Thợ Rèn, Boss Mốc Dã Tẩu, Ấn Ký Môn Phái & Thợ Rèn Thần Bí, bảng dòng quay 5 Mảnh cổ thần và 4 lưu ý tránh mất dòng ngon.',
+      title: 'Trang Bị Dòng Bát Quái (☯): 5 Cách Lấy & 5 Lưu Ý',
+      desc: 'Giải thích gọn 2 dòng Bát Quái (☯) tự kích hoạt 100%: 5 cách lấy gồm Thợ Rèn, Boss Mốc Dã Tẩu, Ấn Ký Môn Phái, Thợ Rèn Thần Bí & Đá Bát Quái từ Tế Đàn Boss 7 Ải, kèm bảng dòng và lưu ý khóa ô.',
       img: './assets/bq_tooltip_real.webp',
-      date: 'Mới nhất'
+      date: '27/12/2026'
     },
     {
       slug: 'cuong-hoa.html',
