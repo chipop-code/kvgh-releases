@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tế Đàn Boss 7 Ải &amp; Cách Săn, Khảm Đá Bát Quái | Cẩm Nang KVGH</title>
+  <meta name="description" content="Hướng dẫn Tế Đàn Boss 7 Ải tại 5 Tiên Cảnh (Tiên Giới): cách khai đàn, bảng chiêu riêng của cả 11 Boss, cách né vòng đỏ · vạch vàng · Kết Giới và cách săn, khảm Đá Bát Quái Công/Thủ 100% trần." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tế Đàn Boss 7 Ải &amp; Cách Săn, Khảm Đá Bát Quái | Cẩm Nang KVGH" />
+  <meta property="og:description" content="Thử thách 7 Boss liên hoàn 2 tỷ máu tại 5 Tiên Cảnh: chiêu AOE riêng từng Boss, Kết Giới và phần thưởng Đá Bát Quái + Long Hồn Tinh Phách mỗi ải." />
+  <meta property="og:image" content="https://chipop-code.github.io/kvgh-releases/guide/assets/tdb_07_tinh_van_long_tran_do.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./guide.css?v=20261217v1" />
+  <style>
+    .quick-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 18px 0 22px; }
+    .qstat { background: linear-gradient(180deg, #f5f0e4 0%, #ede6d6 100%); border: 1px solid #dfd6c3; border-top: 2px solid var(--gold-main); border-radius: 9px; padding: 12px 13px; }
+    .qstat-k { display: block; font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); margin-bottom: 3px; }
+    .qstat-v { display: block; font-family: var(--font-display); font-size: 1.02rem; font-weight: 700; color: var(--ink-dark); line-height: 1.3; }
+    .stage-block { margin: 22px 0 26px; padding-top: 18px; border-top: 1px dashed #ddd3bf; scroll-margin-top: 84px; }
+    .stage-block:first-of-type { border-top: none; padding-top: 4px; }
+    .stage-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .stage-head h3 { margin: 0; font-family: var(--font-display); font-size: 1.18rem; color: var(--ink-dark); }
+    .stage-num { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #1b212d; color: var(--gold-bright); border: 1px solid rgba(212, 175, 90, 0.55); font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; }
+    .boss-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .boss-pair .zoomable-fig { margin: 0; }
+    .stone-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 20px; }
+    .stone-card { background: linear-gradient(160deg, #171c26 0%, #10141c 100%); border: 1px solid rgba(212, 175, 90, 0.34); border-radius: 12px; padding: 16px; color: #eee7d8; }
+    .stone-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid rgba(212, 175, 90, 0.22); }
+    .stone-icon { width: 52px; height: 52px; border-radius: 10px; background: radial-gradient(circle, rgba(242,213,134,0.18), rgba(10,13,19,0.9)); border: 1px solid rgba(242, 213, 134, 0.45); padding: 4px; flex-shrink: 0; }
+    .paper-sheet .stone-card .stone-head h4 { margin: 0 0 2px; font-family: var(--font-display); font-size: 1.04rem; color: var(--gold-bright); }
+    .paper-sheet .stone-card .stone-slot { font-size: 0.82rem; color: #d6cebe; margin: 0; line-height: 1.45; }
+    .paper-sheet .stone-card .stone-slot strong { color: #fff3d1; }
+    .paper-sheet .stone-card .stone-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 0.86rem; }
+    .paper-sheet .stone-card .stone-list li { display: flex; justify-content: space-between; gap: 8px; margin: 0; padding: 6px 9px; border-radius: 6px; background: rgba(255, 255, 255, 0.055); color: #f0e9db; }
+    .paper-sheet .stone-card .stone-list strong { color: #8df2c8; font-family: var(--font-mono); white-space: nowrap; }
+    .paper-sheet .stone-card.is-cong .stone-list strong { color: #ffba7a; }
+    h2[id] { scroll-margin-top: 84px; }
+    @media (max-width: 720px) { .quick-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .boss-pair, .stone-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../updates/" aria-label="Kiếm Võng Giang Hồ Trang Chủ">
+        <span class="brand-seal" aria-hidden="true">劍</span>
+        <span>Kiếm Võng Giang Hồ</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <div class="nav-item"><a class="nav-link" href="../updates/">Trang Chủ</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn" type="button" aria-haspopup="true">Cập Nhật ▾</button>
+          <div class="nav-dropdown nav-dropdown-sm">
+            <div class="nav-drop-col">
+              <div class="nav-drop-head">Các Bản Cập Nhật</div>
+              <a class="nav-ver-row" href="../updates/index.html"><span>Ver. 1.0.17 · Đại Phiên Bản</span><span class="nav-ver-badge is-new">ĐÃ PHÁT HÀNH</span></a>
+              <a class="nav-ver-sub" href="../updates/phai-kiem-vu.html">Phái Kiếm Vũ &amp; Vòng Quay Mới</a>
+              <a class="nav-ver-sub" href="../updates/ngu-dai-thanh-thi-ban-do-lon.html">6 Thành Thị &amp; Bản Đồ Lớn (N)</a>
+              <a class="nav-ver-sub" href="../updates/san-quai-va-cong-thanh.html">5 Hoạt Động Săn Quái &amp; Sổ NV v2</a>
+              <a class="nav-ver-sub" href="./nhiem-vu-long-de.html">Tiên Đình Truyện &amp; Bộ Long Đế</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-16.html"><span>Ver. 1.0.16 · Giáng Sinh</span><span class="nav-ver-badge">1.0.16</span></a>
+              <a class="nav-ver-sub" href="../updates/su-kien-giang-sinh.html">Sự Kiện Giáng Sinh 2026</a>
+              <a class="nav-ver-sub" href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN</a>
+              <a class="nav-ver-sub" href="../updates/chuyen-sinh-6-ky-nang-noel.html">Chuyển Sinh 6 &amp; 4 Bí Kíp</a>
+              <a class="nav-ver-sub" href="../updates/dieu-chinh-1-0-16.html">Cân Bằng, 14 Vòng Sáng &amp; AI</a>
+              <div class="nav-ver-sep" role="separator"></div>
+              <a class="nav-ver-row" href="../updates/v1-0-15.html"><span>Ver. 1.0.15 · Sao Lưu</span><span class="nav-ver-badge">02/12</span></a>
+              <a class="nav-ver-row" href="../updates/patch-notes.html"><span>Ver. 1.0.14 · Liên Đấu</span><span class="nav-ver-badge">01/12</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./the-gioi.html">3 Thế Giới</a></div>
+        <div class="nav-item">
+          <button class="nav-drop-btn active" type="button" aria-haspopup="true">Hướng Dẫn Tính Năng ▾</button>
+          <div class="nav-dropdown nav-dropdown-mega">
+            <div class="nav-drop-cols is-3col">
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Bản Mới 1.0.17 &amp; Tiện Ích</div>
+                <a class="has-tag" href="./phim-tat.html"><span>Phím Tắt &amp; Ẩn Hiện Nút</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./hoi-vien.html"><span>Hội Viên: Quà &amp; Tính Năng Riêng</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./giang-tran-ky.html"><span>Giáng Trần Ký (126 Bước)</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./hao-huu.html"><span>Hảo Hữu &amp; Tặng Quà</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="../updates/phai-kiem-vu.html"><span>Phái Kiếm Vũ &amp; Vòng Quay</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a class="has-tag" href="../updates/ngu-dai-thanh-thi-ban-do-lon.html"><span>6 Thành Thị &amp; Bản Đồ Lớn (N)</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a class="has-tag" href="../updates/san-quai-va-cong-thanh.html"><span>Săn Quái, Công Thành &amp; Sổ NV v2</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a href="./hoat-dong-hang-ngay.html">Hoạt Động Hằng Ngày</a>
+                <a class="has-tag" href="../updates/su-kien-giang-sinh.html"><span>Sự Kiện Noel &amp; Boss Tuyết</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="../updates/chuyen-sinh-6-ky-nang-noel.html"><span>Chuyển Sinh 6 &amp; 4 Bí Kíp</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a href="../updates/lan-choi-chung.html">Chơi Chung Mạng LAN (6 Người)</a>
+                <a href="../updates/v1-0-15.html">Sao Lưu &amp; Chuyển Máy (Cloud)</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Trang Bị, Đá &amp; Rèn</div>
+                <a href="./cuong-hoa.html">Đập Đồ &amp; 28 Nguyên Liệu</a>
+                <a href="./tho-ren.html">Thợ Rèn (Đập Đồ · Tẩy Luyện)</a>
+                <a class="has-tag" href="./tho-ren-huyen-bi.html"><span>Thợ Rèn Thần Bí (Rút Dòng)</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./kham-tach-da.html"><span>Đục Lỗ ×2, Khảm &amp; Tách Đá</span><span class="nav-mini-tag">VIDEO</span></a>
+                <a class="has-tag" href="./trang-bi-bat-quai.html"><span>Trang Bị Dòng Bát Quái (☯)</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a href="./tay-luyen.html">Tẩy Luyện &amp; Nâng Tiềm Năng</a>
+                <a href="./vat-pham-tieu-hao.html">Tiên Thảo Lộ &amp; Thuốc Bổ Trợ</a>
+                <a href="../updates/dieu-chinh-1-0-16.html">14 Vòng Sáng &amp; 6 Mức AI Mới</a>
+              </div>
+              <div class="nav-drop-col">
+                <div class="nav-drop-head">Săn Boss, Chiến Trường &amp; PK</div>
+                <a class="has-tag active" href="./te-dan-boss.html"><span>Tế Đàn Boss 7 Ải &amp; Đá Bát Quái</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+                <a class="has-tag" href="./nhiem-vu-long-de.html"><span>Nhiệm Vụ Long Đế &amp; Bộ 9 Món</span><span class="nav-mini-tag is-gold">1.0.17</span></a>
+                <a href="./san-boss-vat-pham-quy.html">Săn Boss &amp; 65 Vật Phẩm Quý</a>
+                <a href="./da-tau.html">Nhiệm Vụ Dã Tẩu &amp; Boss Mốc</a>
+                <a href="./cay-vang.html">Cách Cày Vàng Không Khóa</a>
+                <a href="./hoa-son.html">Cổ Địa Hoa Sơn &amp; Kiếm Thần Long</a>
+                <a href="./tong-kim.html">Chiến Trường Tống Kim 50v50</a>
+                <a href="./pho-ban.html">5 Phó Bản, Phúc Lợi &amp; Hồi Hương</a>
+                <a href="./simbot-pk.html">SimBot, PK &amp; Tra Ngũ Hành</a>
+                <a class="has-tag" href="./simbot-ultra.html"><span>SimBot Mức Ultra</span><span class="nav-mini-tag is-gold">MỚI</span></a>
+              </div>
+            </div>
+            <div class="nav-drop-foot">
+              <a href="./index.html">Xem Toàn Bộ Cẩm Nang, Tìm Kiếm &amp; Video Hướng Dẫn →</a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="./index.html">Cẩm Nang</a></div>
+      </nav>
+      <div class="topbar-right">
+        <button class="menu-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <a class="nav-cta-gold" href="../updates/#download">Tải Game</a>
+      </div>
+    </div>
+  </header>
+  <main class="detail-backdrop">
+    <div class="wrap">
+      <div class="detail-bar">
+        <nav class="detail-crumbs" aria-label="Breadcrumb">
+          <a href="../updates/">Trang Chủ</a><span>›</span>
+          <a href="./index.html">Cẩm Nang</a><span>›</span>
+          <span>Săn Boss &amp; Hoạt Động Tiên Giới</span><span>›</span>
+          <span style="color:#f4eee3;">Tế Đàn Boss 7 Ải &amp; Đá Bát Quái</span>
+        </nav>
+        <a class="detail-back-link" href="./index.html">← Trở Về Danh Mục Cẩm Nang</a>
+      </div>
+
+      <div class="detail-grid">
+        <article class="paper-sheet">
+          <span class="paper-kicker">Hoạt Động Tiên Giới · Đã Phát Hành (PC &amp; Android)</span>
+          <h1>Tế Đàn Boss 7 Ải &amp; Cách Săn, Khảm Đá Bát Quái</h1>
+          <div class="paper-meta">
+            <span>Chuyên mục: <strong>Săn Boss · Tiên Giới</strong></span>
+            <span>Áp dụng: <strong>Mọi người chơi (PC &amp; Android)</strong></span>
+            <span>Cập nhật · 27/12/2026</span>
+          </div>
+
+          <p><strong>Tế Đàn Boss 7 Ải</strong> là thử thách săn Boss liên hoàn hoàn toàn mới tại <strong>5 Tiên Cảnh</strong> ở Tiên Giới. Thay vì chỉ đứng tank chờ xả chiêu, cả 7 Boss đều đánh theo <strong>phần trăm sinh lực</strong> với vòng đỏ, vạch vàng và tường Kết Giới rõ ràng — đòi hỏi đọc chiêu, né đúng nhịp để rinh trọn <strong>Đá Bát Quái</strong> khảm thẳng vào 2 dòng Bát Quái (☯) của trang bị.</p>
+
+          <div class="quick-stats">
+            <div class="qstat"><span class="qstat-k">Lượt mỗi ngày</span><span class="qstat-v">5 Tế Đàn × 1 lượt</span></div>
+            <div class="qstat"><span class="qstat-k">Máu mỗi Boss</span><span class="qstat-v">2 Tỷ · 7 Ải nối tiếp</span></div>
+            <div class="qstat"><span class="qstat-k">Quà qua mỗi ải</span><span class="qstat-v">1 Đá ☯ + 1 Tinh Phách</span></div>
+            <div class="qstat"><span class="qstat-k">Mốc Đá 100% trần</span><span class="qstat-v">Từ Ải 5 → Ải 7</span></div>
+          </div>
+
+          <h2 id="khai-dan">1. Cách Khai Đàn &amp; Luật Trong Trận</h2>
+          <p>Cách vào đánh cực kỳ đơn giản:</p>
+          <ul>
+            <li>Sang thế giới <strong>Tiên Giới</strong> và đi tới một trong <strong>5 Tiên Cảnh</strong>: <em>Thiên Kính Huyết Hải · Cổ Long Vẫn Lạc · Tỏa Long Thiết Đài · Trúc Hải Kỳ Cục · Nam Thiên Môn</em>.</li>
+            <li>Đến gần khu vực trung tâm bản đồ, nói chuyện với tượng <strong>Trấn Thủ Tế Đàn</strong> → chọn <strong>Khai đàn</strong> (mỗi tế đàn <strong>1 lượt / ngày</strong>, đi đủ 5 bản đồ là <strong>5 lượt / ngày</strong>).</li>
+            <li><strong>7 Boss xuất hiện nối tiếp</strong>, nghỉ <strong>10 giây</strong> giữa mỗi ải để bạn hồi máu và chỉnh vị trí. <strong>Hạ ải nào ăn thưởng ngay ải đó</strong>, không cần thắng đủ 7 ải mới có quà.</li>
+            <li>Có thể đi <strong>solo hoặc tổ đội</strong>; khi đang đánh, <strong>quái thường quanh tế đàn tự né ra</strong> không chen vào phá trận.</li>
+          </ul>
+
+          <figure class="zoomable-fig">
+  <img src="./assets/tdb_15_bang_tran_thu.webp" alt="Hộp thoại Trấn Thủ Tế Đàn liệt kê 7 ải Boss tế đàn và phần thưởng" width="1600" height="400" loading="eager" fetchpriority="high" />
+  <figcaption><span>Trấn Thủ Tế Đàn: hiện đủ danh sách 7 ải, lượt còn lại trong ngày và quà thưởng mỗi Boss.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+
+          <div class="callout is-warn">
+            <strong class="co-title">Lưu ý quan trọng để không mất lượt oan</strong>
+            <ul>
+              <li><strong>Giữ chân trong vòng 30 m quanh tâm tế đàn:</strong> Rời vòng quá <strong>10 giây</strong>, chuyển bản đồ hoặc <strong>cả đội cùng ngã</strong> là tế đàn khép lại ngay (quà các ải đã hạ vẫn giữ nguyên).</li>
+              <li><strong>Lỡ thoát game / rớt mạng giữa chừng:</strong> Trong ngày bạn được nói chuyện lại với Trấn Thủ chọn <strong>Đánh tiếp ải… đúng 1 lần</strong>.</li>
+            </ul>
+          </div>
+
+          <h2 id="co-che">2. Bốn Tín Hiệu Sống Còn — “Cần Né, Không Chỉ Cần Trâu”</h2>
+          <p>Mỗi Boss có <strong>2 tỷ máu</strong>, ải sau đánh đau hơn và ra chiêu nhanh hơn ải trước (+10% tốc độ mỗi ải). Vì sát thương tính theo <strong>% sinh lực tối đa</strong>, hãy thuộc lòng 4 tín hiệu dưới đất sau đây:</p>
+
+          <div class="table-wrap"><table class="data-table guide-stack-table">
+            <thead><tr><th>Tín hiệu báo trước</th><th>Mức nguy hiểm</th><th>Cách xử lý nhanh</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Vòng đỏ 12 m (Nhị Lang · Ải 2)</strong></td><td>Nổ mất <strong>80% sinh lực</strong></td><td><strong>Vòng to nhất trong cả 7 ải</strong> (báo trước hơn 4 giây). Thấy Nhị Lang bay lên vung cây rìu khổng lồ là khinh công ra khỏi vòng ngay; chỉ chiêu bất tử mới đỡ nổi.</td></tr>
+              <tr><td><strong>Vòng đỏ 9 m (Boss thú) · 6 m (Boss dáng người)</strong></td><td>Nổ mất <strong>50% sinh lực</strong></td><td>Báo trước hơn 4 giây trước khi chiêu riêng của từng Boss bung ra. Chạy khỏi mép vòng đỏ là không tốn một giọt máu.</td></tr>
+              <tr><td><strong>Vạch vàng thẳng trên sàn</strong></td><td>Mỗi phát mất <strong>50% sinh lực</strong></td><td>Bước ngang khỏi vạch là né trọn. Riêng <strong>Ải 2 &amp; Ải 3</strong> có chiêu phóng vũ khí khổng lồ <strong>3 phát cách nhau 3 giây — dính đủ 3 phát là gục ngay!</strong></td></tr>
+              <tr><td><strong>Vòng đỏ nhỏ dưới chân (3,5 m)</strong></td><td>Hất tung &amp; chuỗi khống chế</td><td>Báo nhanh gần 1 giây: lách nhẹ khỏi vòng nhỏ là cắt gọn toàn bộ chuỗi hất tung sau đó.</td></tr>
+              <tr><td><strong>Vòm Kết Giới xanh trên đầu Boss</strong></td><td>Chặn sạch chiêu rơi từ trên cao</td><td>Có ở mọi <strong>Boss dáng người</strong> (Ải 1, 2, 3), cứ <strong>30 giây bật 1 lần, đứng 10 giây</strong>. Thấy vòm pha lê hiện lên thì chuyển sang chiêu đánh thẳng / áp sát chờ 10 giây.</td></tr>
+            </tbody>
+          </table></div>
+
+          <figure class="zoomable-fig">
+  <img src="./assets/tdb_14_ket_gioi.webp" alt="Vòm pha lê xanh Kết Giới lơ lửng trên đỉnh đầu Boss dáng người" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Kết giới: tường pha lê trên đầu Boss dáng người chặn toàn bộ chiêu môn phái rơi từ trên xuống (30 giây một lần, đứng 10 giây).</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+
+          <div class="callout is-warn">
+            <strong class="co-title">Chiêu môn phái bị Kết Giới chặn trong 10 giây vòm pha lê bật</strong>
+            Các chiêu rơi từ trên trời xuống như <em>Kiếm Phi Kinh Thiên</em> (Võ Đang), <em>Ngũ Lôi Chính Pháp / Lôi Động Cửu Thiên</em> (Côn Lôn), <em>Thiên Ngoại Lưu Tinh</em> (Thiên Nhẫn), <em>Vũ Đả Lê Hoa / Phù Vân Tán Tuyết / Phong Tuyết Băng Thiên / mưa băng Băng Tâm Tuyết Liên</em> (Thúy Yên) và <em>Mạn Thiên Hoa Vũ</em> (Đường Môn) sẽ nổ trên mặt tường pha lê, Boss không mất máu. <strong>Các đòn đánh ngang, chiêu Tiên Nhân, Pháp Tướng và sen băng dưới đất vẫn trúng bình thường!</strong>
+          </div>
+
+          <h2 id="bang-11-boss">3. Bảng Chiêu Riêng Của Cả 11 Boss Tế Đàn</h2>
+          <p><strong>Ải 1</strong> là Boss trấn thủ của chính bản đồ bạn khai đàn; từ <strong>Ải 2 đến Ải 7</strong> cả 5 tế đàn đi chung 6 đại Boss làm lại hình và động tác mới. Mỗi Boss sở hữu <strong>chiêu diện rộng (AOE) riêng biệt</strong>:</p>
+
+          <div class="table-wrap"><table class="data-table guide-stack-table">
+            <thead><tr><th>Ải &amp; Tên Boss</th><th>Vị trí &amp; Dáng Boss</th><th>Chiêu đặc trưng cần nhớ</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Ải 1 · Thiên Kính Huyết Ma</strong></td><td>Thiên Kính Huyết Hải · Dáng người</td><td>Vòng <strong>6 m (-50%)</strong>: xoay người quét <strong>vòng đao khí đỏ</strong> · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 1 · Cổ Long U Hồn</strong></td><td>Cổ Long Vẫn Lạc · Boss thú</td><td>Vòng <strong>9 m (-50%)</strong>: gọi <strong>bão cát &amp; rừng gai đá</strong>.</td></tr>
+              <tr><td><strong>Ải 1 · Tỏa Long Ma Tôn</strong></td><td>Tỏa Long Thiết Đài · Dáng người</td><td>Vòng <strong>6 m (-50%)</strong>: <strong>Hồ Lô khổng lồ</strong> lăn quanh rồi giáng xuống · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 1 · Trúc Hải Kỳ Thánh</strong></td><td>Trúc Hải Kỳ Cục · Dáng người</td><td>Vòng <strong>6 m (-50%)</strong>: <strong>Cự Kiếm từ trời</strong> giáng xuống · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 1 · Nam Thiên Thần Tướng</strong></td><td>Nam Thiên Môn · Dáng người</td><td>Vòng <strong>6 m (-50%)</strong>: phóng <strong>loạt kiếm khí</strong> · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 2 · Nhị Lang Hiển Thánh</strong></td><td>Chung 5 tế đàn · Dáng người</td><td><strong>Vòng to nhất 12 m (-80%)</strong>: duy nhất có <strong>cây rìu khổng lồ</strong> xen kẽ <strong>Mưa Tam Tiêm Đao</strong> · Phóng đao 3 phát · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 3 · Tề Thiên Đại Thánh</strong></td><td>Chung 5 tế đàn · Dáng người</td><td>Vòng <strong>6 m (-50%)</strong>: <strong>hóa khổng lồ giậm chân</strong> · Phóng <strong>Gậy Như Ý ×5</strong> 3 phát theo vạch vàng · Có Kết Giới.</td></tr>
+              <tr><td><strong>Ải 4 · Thương Hải Côn Bằng</strong></td><td>Chung 5 tế đàn · Boss thú</td><td>Vòng <strong>9 m (-50%)</strong>: <strong>vòi rồng → sóng thần</strong> · Trận đồ nước · <strong>Ngậm người bay</strong> (luôn chừa 5% máu).</td></tr>
+              <tr><td><strong>Ải 5 · Cang Kim Bạch Long</strong></td><td>Chung 5 tế đàn · Boss thú</td><td>Vòng <strong>9 m (-50%)</strong>: <strong>bãi sét tím / sét đỏ</strong> · Quắp người lên không trung · <strong>Bắt đầu rớt Đá 100% trần!</strong></td></tr>
+              <tr><td><strong>Ải 6 · Băng Lân Cự Long</strong></td><td>Chung 5 tế đàn · Boss thú</td><td>Vòng <strong>9 m (-50%)</strong>: <strong>bão tuyết &amp; rừng gai băng</strong> · Sét quanh thân · Quắp người · Tốc độ rất nhanh.</td></tr>
+              <tr><td><strong>Ải 7 · Trận Thạch Tinh Vân Long</strong></td><td>Ải cuối · Boss thú</td><td>Vòng <strong>9 m (-50%)</strong>: <strong>tường lửa &amp; thiên thạch</strong> · Trận đồ tinh tú · Lực đánh và nhịp ra chiêu cao nhất.</td></tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="bay-ai">4. Hình Ảnh Thực Chiến Từ Ải 2 Đến Ải 7</h2>
+          <p>Dưới đây là ảnh chụp thật trong game của các chiêu trọng yếu từ Ải 2 đến Ải 7 (bấm vào bất kỳ ảnh nào để phóng lớn xem rõ vùng né):</p>
+
+<section class="stage-block" id="ai-2">
+  <div class="stage-head"><span class="stage-num">Ải 2</span><h3>Nhị Lang Hiển Thánh</h3><span class="card-badge is-red">Vòng 12 m (-80%) · Có Kết Giới · Đá 80%</span></div>
+  <p><strong>Duy nhất Nhị Lang</strong> sở hữu <strong>cây rìu khổng lồ với vòng đỏ rộng nhất 12 m (-80% máu)</strong>, đánh xen kẽ <strong>Mưa Tam Tiêm Đao</strong> dày đặc và phóng đao 3 phát theo vạch vàng. Nhớ đổi sang chiêu đánh thẳng khi tường Kết Giới xanh bật trên đầu.</p>
+  <figure class="zoomable-fig">
+  <img src="./assets/tdb_08_nhi_lang_vung_riu.webp" alt="Nhị Lang Hiển Thánh bay lên vung cây rìu khổng lồ trên vòng đỏ 12 m" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 2 · Nhị Lang Hiển Thánh bay lên vung cây rìu khổng lồ — thấy vòng đỏ 12 m là khinh công ra ngoài ngay.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<div class="boss-pair">
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_09_nhi_lang_riu_bo_xuong.webp" alt="Cây rìu khổng lồ của Nhị Lang bổ xuống nổ vòng đỏ" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 2 · Rìu bổ xuống làm nổ tung vòng đỏ 12 m (mất 80% sinh lực).</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_13_nhi_lang_mua_dao.webp" alt="Mưa Tam Tiêm Đao của Nhị Lang rơi kín mặt đài" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 2 · Mưa Tam Tiêm Đao cắm kín mặt đài — giữ khinh công né gọn.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="stage-block" id="ai-3">
+  <div class="stage-head"><span class="stage-num">Ải 3</span><h3>Tề Thiên Đại Thánh</h3><span class="card-badge is-gold">Vòng 6 m (-50%) · Gậy Như Ý ×5 · Đá 90%</span></div>
+  <p>Bản mới đã đổi chiêu riêng cho Đại Thánh: <strong>hóa khổng lồ giậm chân xuống đất</strong> (vòng đỏ 6 m, -50% máu), kết hợp <strong>vạch vàng</strong> báo đường rồi phóng <strong>Gậy Như Ý phóng to gấp 5 bay ngang 3 phát cách nhau 3 giây</strong> (mỗi phát -50% máu — bước ngang ra khỏi vạch là né sạch) và có Kết Giới.</p>
+  <div class="boss-pair">
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_11_te_thien_vach_vang.webp" alt="Vạch vàng chữ nhật trên sàn báo đường phóng Gậy Như Ý của Tề Thiên" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 3 · Vạch vàng báo trước đường bay: bước ngang ra khỏi vạch là né trọn.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_12_te_thien_phong_gay.webp" alt="Gậy Như Ý phóng to gấp 5 quét ngang đấu đài kèm sóng khí vàng" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 3 · Gậy Như Ý phóng to gấp 5 bay ngang người, 3 phát cách nhau 3 giây (-50%/phát).</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="stage-block" id="ai-4">
+  <div class="stage-head"><span class="stage-num">Ải 4</span><h3>Thương Hải Côn Bằng</h3><span class="card-badge is-jade">Vòng 9 m (-50%) · Quắp bay · Đá 90%</span></div>
+  <p>Từ Ải 4 trở đi Boss tung chiêu đa hệ liên tục. Côn Bằng gọi <strong>vòi rồng rồi sóng thần</strong> (vòng 9 m, -50% máu), mở <strong>trận đồ nước trồi tinh thể băng</strong> và có đòn <strong>ngậm người chơi bay vòng quanh tế đàn</strong> — <strong>chiêu quắp luôn chừa lại 5% máu, vừa rớt xuống nhớ uống máu ngay!</strong></p>
+  <div class="boss-pair">
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_01_con_bang_bat_nguoi.webp" alt="Thương Hải Côn Bằng ngậm người chơi bay vòng quanh tế đàn" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 4 · Thương Hải Côn Bằng ngậm người chơi bay vòng quanh tế đàn (luôn chừa 5% sinh lực).</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_02_con_bang_tran_do.webp" alt="Thương Hải Côn Bằng mở trận đồ nước với các trụ băng trồi lên" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 4 · Thương Hải Côn Bằng mở trận đồ nước, tinh thể băng trồi lên quanh đài.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="stage-block" id="ai-5">
+  <div class="stage-head"><span class="stage-num">Ải 5</span><h3>Cang Kim Bạch Long</h3><span class="card-badge is-red">Vòng 9 m (-50%) · Đá 100% Trần!</span></div>
+  <p><strong>Cột mốc vàng săn Đá Bát Quái: từ Ải 5 trở đi viên đá rớt ra chạm đúng 100% chỉ số trần tối đa!</strong> Cang Kim Bạch Long gọi <strong>bãi sét tím / sét đỏ</strong> nổ vòng 9 m (-50% máu) và có đòn quắp lên không trung.</p>
+  <div class="boss-pair">
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_03_bach_long_set_do.webp" alt="Cang Kim Bạch Long gọi sét đánh vào vòng đỏ cảnh báo" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 5 · Cang Kim Bạch Long gọi sét đánh vào vòng đỏ — chạy khỏi vòng trước khi nổ.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_04_bach_long_tran_do.webp" alt="Cang Kim Bạch Long mở trận đồ sấm tím trên Tỏa Long Thiết Đài" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 5 · Cang Kim Bạch Long mở trận đồ sấm tím rực sáng khắp mặt đài.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="stage-block" id="ai-6">
+  <div class="stage-head"><span class="stage-num">Ải 6</span><h3>Băng Lân Cự Long</h3><span class="card-badge is-red">Vòng 9 m (-50%) · Đá 100% Trần</span></div>
+  <p>Nhịp đánh nhanh hơn Ải 1 tới <strong>+50%</strong>: liên tục chồm lên gọi <strong>bão tuyết &amp; rừng gai băng</strong>, giật sét quanh thân và quắp người. Hãy giữ sẵn né tránh / khinh công trước mỗi nhịp vòng đỏ 9 m.</p>
+  <div class="boss-pair">
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_05_bang_long_tran_do.webp" alt="Băng Lân Cự Long chồm lên gầm vang giữa trận đồ hoa băng" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 6 · Băng Lân Cự Long chồm lên giữa trận đồ băng tại Nam Thiên Môn.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+<figure class="zoomable-fig">
+  <img src="./assets/tdb_06_bang_long_set_do.webp" alt="Băng Lân Cự Long phóng sét nổ quanh thân" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 6 · Băng Lân Cự Long giật sét nổ quanh thân.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="stage-block" id="ai-7">
+  <div class="stage-head"><span class="stage-num">Ải 7 · Cuối</span><h3>Trận Thạch Tinh Vân Long</h3><span class="card-badge is-red">Ải Cuối · Tường Lửa & Thiên Thạch · Đá 100%</span></div>
+  <p>Trùm cuối của cả 7 ải: <strong>2 tỷ máu</strong>, lực đánh theo % sinh lực và tốc độ ra chiêu cao nhất, gọi <strong>tường lửa &amp; thiên thạch</strong> (vòng 9 m, -50% máu) giữa trận đồ tinh tú. Hạ xong Trận Thạch Tinh Vân Long là phá trọn tế đàn — 5 giây sau Boss bản đồ sẽ trở lại.</p>
+  <figure class="zoomable-fig">
+  <img src="./assets/tdb_07_tinh_van_long_tran_do.webp" alt="Trận Thạch Tinh Vân Long ải cuối giữa trận đồ tinh tú tím rực" width="1280" height="720" loading="lazy" />
+  <figcaption><span>Ải 7 · Trận Thạch Tinh Vân Long — ải cuối giữa trận đồ tinh tú pha lê tím.</span><span class="zoom-hint">Bấm phóng lớn</span></figcaption>
+</figure>
+</section>
+
+          <h2 id="da-bat-quai">5. Phần Thưởng &amp; Cách Khảm Đá Bát Quái (☯)</h2>
+          <p>Mỗi Boss tế đàn bị hạ sẽ trao ngay <strong>1 Đá Bát Quái</strong> (ngẫu nhiên <em>Công</em> hoặc <em>Thủ</em>) và <strong>1 Long Hồn Tinh Phách</strong> (dùng nâng cấp <a class="inline-link" href="./nhiem-vu-long-de.html#bo-long-de">Long Hồn bộ Long Đế</a>). Đi càng sâu, chỉ số trên viên đá càng cao:</p>
+
+          <div class="table-wrap"><table class="data-table guide-stack-table">
+            <thead><tr><th>Mốc ải vượt qua</th><th>Chỉ số dòng trên Đá Bát Quái</th><th>Ghi chú cho người săn đồ</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Ải 1 &amp; Ải 2</strong></td><td><strong>80%</strong> mức trần tối đa</td><td>Dễ ăn, tích Long Hồn Tinh Phách và lấy đá xài sớm.</td></tr>
+              <tr><td><strong>Ải 3 &amp; Ải 4</strong></td><td><strong>90%</strong> mức trần tối đa</td><td>Chỉ số đã rất cao cho đồ đang lên bộ.</td></tr>
+              <tr><td><strong>Ải 5 · Ải 6 · Ải 7</strong></td><td><strong>100% mức trần tối đa</strong></td><td>Chạm đúng mức đỉnh cao nhất của lò <em>Đổi Tạo Thuộc Tính Đặc Biệt (☯)</em> tại Thợ Rèn!</td></tr>
+            </tbody>
+          </table></div>
+
+          <div class="stone-grid">
+            <div class="stone-card is-cong">
+              <div class="stone-head">
+                <img class="stone-icon" src="./assets/tdb_da_cong.webp" alt="Icon Đá Bát Quái Công" width="64" height="64" loading="lazy" />
+                <div>
+                  <h4>Đá Bát Quái · Công</h4>
+                  <p class="stone-slot">Chỉ khảm vào <strong>Vũ khí đang mặc</strong> (từ Hoàng Kim trở lên)</p>
+                </div>
+              </div>
+              <ul class="stone-list">
+                <li><span>Gia tăng kỹ năng tấn công</span><strong>+28%</strong></li>
+                <li><span>STVL ngoại công %</span><strong>+45%</strong></li>
+                <li><span>Tốc độ tấn công · Ngoại công</span><strong>+35%</strong></li>
+                <li><span>Tốc độ tấn công · Nội công</span><strong>+35%</strong></li>
+                <li><span>Tỷ lệ chí mạng ngoại công</span><strong>+18%</strong></li>
+                <li><span>Tỷ lệ chí mạng nội công</span><strong>+18%</strong></li>
+                <li><span>Hút sinh lực</span><strong>+10%</strong></li>
+                <li><span>Hút nội lực</span><strong>+10%</strong></li>
+              </ul>
+            </div>
+
+            <div class="stone-card">
+              <div class="stone-head">
+                <img class="stone-icon" src="./assets/tdb_da_thu.webp" alt="Icon Đá Bát Quái Thủ" width="64" height="64" loading="lazy" />
+                <div>
+                  <h4>Đá Bát Quái · Thủ</h4>
+                  <p class="stone-slot">Khảm vào <strong>Vũ khí, Phòng cụ, Dây chuyền, Ngọc bội, Nhẫn</strong></p>
+                </div>
+              </div>
+              <ul class="stone-list">
+                <li><span>Sinh lực cơ bản tối đa</span><strong>+15%</strong></li>
+                <li><span>Nội lực cơ bản tối đa</span><strong>+15%</strong></li>
+                <li><span>Chuyển hóa sát thương thành nội lực</span><strong>+10%</strong></li>
+                <li><span>Xác suất đỡ đòn</span><strong>+5%</strong></li>
+                <li><span>Kháng sát thương phản đòn</span><strong>+18%</strong></li>
+                <li><span>Kháng trạng thái bất lợi</span><strong>+12%</strong></li>
+                <li><span>Giảm xác suất bị trọng kích</span><strong>+8%</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>Cách khảm nhanh (3 bước)</h3>
+          <ol>
+            <li>Sang <strong>Linh Giới</strong> hoặc <strong>Tiên Giới</strong> (Phàm Giới chưa khảm được Đá Bát Quái), mặc sẵn món đồ từ <strong>Hoàng Kim trở lên</strong> đã giám định.</li>
+            <li>Bấm dùng viên <strong>Đá Bát Quái</strong> trong túi → chọn món đồ đang mặc muốn khảm.</li>
+            <li>Chọn <strong>Bát Quái 1</strong> hoặc <strong>Bát Quái 2</strong> → đọc kỹ dòng cũ sẽ thay thế rồi bấm <strong>Khảm</strong>.</li>
+          </ol>
+
+          <div class="callout is-jade">
+            <strong class="co-title">4 Lưu ý quan trọng trước khi bấm Khảm Đá Bát Quái</strong>
+            <ul>
+              <li><strong>Khảm xong là KHÓA VĨNH VIỄN ô đó:</strong> Không rút viên đá ra được và không quay lại ô đó ở lò <em>Đổi Tạo ☯</em> — muốn đổi chỉ có cách <strong>khảm viên Đá Bát Quái khác đè lên</strong>.</li>
+              <li><strong>Hai dòng Bát Quái phải khác loại:</strong> Nếu Bát Quái 1 đã mang thuộc tính đó thì không khảm trùng loại vào Bát Quái 2.</li>
+              <li><strong>Cẩn thận Ấn Ký Môn Phái ở Bát Quái 2:</strong> Khảm đè vào Bát Quái 2 đang có Ấn Ký Môn Phái sẽ làm <strong>mất hẳn Ấn Ký</strong> (game có dòng báo đỏ trước khi xác nhận).</li>
+              <li><strong>Trang bị cấp Tiên của Hội Viên</strong> có dòng khắc hệ riêng ở ô Bát Quái nên không khảm Đá Bát Quái được (xem thêm cách đổi 12 dòng đồ cấp Tiên tại <a class="inline-link" href="./hoi-vien.html#hieu-ung-bo">Hội Viên</a>).</li>
+            </ul>
+          </div>
+
+          <nav class="chapter-pager" aria-label="Bài trước và bài tiếp theo">
+            <a class="pager-card" href="./nhiem-vu-long-de.html"><span class="pager-dir">← Bài trước</span><span class="pager-title">Nhiệm Vụ Long Đế &amp; Bộ 9 Món</span></a>
+            <a class="pager-card is-next" href="./trang-bi-bat-quai.html"><span class="pager-dir">Bài tiếp theo →</span><span class="pager-title">Trang Bị Dòng Bát Quái (☯)</span></a>
+          </nav>
+        </article>
+
+        <aside class="related-rail" aria-label="Bài viết liên quan">
+          <h2 class="rail-heading">Bài Viết Liên Quan</h2>
+          <div id="related-rail" class="rail-list"></div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid #e2dacb;text-align:center;">
+            <a class="inline-link" style="font-size:0.86rem;" href="./index.html">Xem tất cả 31 hướng dẫn →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 <strong>Kiếm Võng Giang Hồ · Chipop Studio</strong> — Cẩm Nang Tân Thủ Chính Thức (PC &amp; Android Offline).</div>
+      <div class="footer-links">
+        <a href="../updates/">Trang Chủ</a>
+        <a href="../updates/index.html">Ver. 1.0.17</a>
+        <a href="../updates/v1-0-15.html">Cập Nhật 1.0.15</a>
+        <a href="./index.html">Danh Mục Cẩm Nang</a>
+        <a href="./the-gioi.html">Cổng 3 Thế Giới</a>
+        <a href="../privacy-policy.html">Chính sách</a>
+        <a href="https://play.google.com/store/apps/details?id=com.chipop.kiemvongoffline" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kích thước lớn" hidden>
+    <div class="lb-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lightbox-cap"></span>
+        <div class="lb-controls">
+          <span id="lightbox-count" style="font-family:var(--font-mono);font-size:0.82rem;"></span>
+          <button class="lb-btn lb-prev" type="button" aria-label="Ảnh trước">←</button>
+          <button class="lb-btn lb-next" type="button" aria-label="Ảnh tiếp theo">→</button>
+          <button class="lb-btn lb-close" type="button" aria-label="Đóng xem ảnh">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./guide.js?v=20261227v1" defer></script>
+</body>
+</html>
