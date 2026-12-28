@@ -566,6 +566,8 @@ del.obsolete-txt,
 .platform-pill svg { width: 15px; height: 15px; flex-shrink: 0; color: var(--gold-main); }
 .platform-pill.pill-jade svg { color: var(--jade-text); }
 .platform-pill.pill-jade:hover { border-color: var(--jade-text); background: var(--jade-soft); color: #e2fff8; }
+.platform-pill.pill-ios svg { color: #b8dcff; }
+.platform-pill.pill-ios:hover { border-color: #9ecbff; background: rgba(120, 180, 255, 0.16); color: #eef6ff; }
 .btn {
   display: inline-flex;
   align-items: center;
@@ -894,6 +896,12 @@ del.obsolete-txt,
   gap: 20px;
   margin-bottom: 28px;
 }
+.dl-hub-grid.is-4col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 920px) {
+  .dl-hub-grid.is-4col { grid-template-columns: 1fr; }
+}
 .dl-card {
   display: flex;
   flex-direction: column;
@@ -914,6 +922,30 @@ del.obsolete-txt,
 .dl-card-play {
   border-color: rgba(140, 212, 197, 0.42);
   background: linear-gradient(155deg, rgba(16, 30, 30, 0.92), rgba(15, 20, 26, 0.96));
+}
+.dl-card-ios {
+  border-color: rgba(158, 203, 255, 0.44);
+  background: linear-gradient(155deg, rgba(19, 27, 42, 0.92), rgba(14, 18, 27, 0.96));
+}
+.dl-card-ios .dl-card-ico {
+  background: rgba(120, 180, 255, 0.18);
+  border-color: rgba(158, 203, 255, 0.42);
+  color: #b8dcff;
+}
+.dl-card-ios .dl-card-badge {
+  color: #c8e3ff;
+  background: rgba(120, 180, 255, 0.14);
+  border-color: rgba(158, 203, 255, 0.34);
+}
+.btn-ios {
+  background: linear-gradient(135deg, #d7ecff 0%, #98c7ff 100%);
+  color: #0e1a2b;
+  border: 1px solid rgba(215, 236, 255, 0.72);
+  font-weight: 700;
+}
+.btn-ios:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(120, 180, 255, 0.34);
 }
 .dl-card-head {
   display: flex;
